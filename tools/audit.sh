@@ -12,7 +12,21 @@ if ! command -v lake >/dev/null 2>&1; then
   done
 fi
 PY=$(command -v python3 || command -v python)
-lake build
+# Sequential per-module builds: parallel `lake build` OOMs on this 15GB
+# machine (bad_alloc in Generated.Laws.*, recorded 2026-12-11 in STATUS).
+for t in LeanSaligangBatas.Kernel.Text LeanSaligangBatas.Kernel.Provenance \
+         LeanSaligangBatas.Kernel.Scan LeanSaligangBatas.Kernel.Cite \
+         LeanSaligangBatas.Kernel.Search LeanSaligangBatas.Kernel.Examples \
+         LeanSaligangBatas.Model.Effectivity \
+         Generated.Laws.Eo209 Generated.Laws.Pd442 Generated.Laws.Act3815 \
+         Generated.Laws.Eo292 Generated.Laws.Ra7160 Generated.Laws.Rules \
+         Generated.Laws.Ra386 Generated.Inventory Charter.Structure \
+         Generated.Replay \
+         Generated.Refs.Eo292 Generated.Refs.Eo209 Generated.Refs.Pd442 \
+         Generated.Refs.Act3815 Generated.Refs.Ra7160 Generated.Refs.Rules \
+         Generated.Refs.Ra386 LeanSaligangBatas; do
+  lake build "$t"
+done
 fail=0
 for pat in 'sorry' 'native_decide' '\baxiom\b' 'TODO(unverified)'; do
   if grep -rnE "$pat" --include='*.lean' . --exclude-dir=.lake --exclude-dir=.git 2>/dev/null; then

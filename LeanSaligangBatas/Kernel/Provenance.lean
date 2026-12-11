@@ -75,7 +75,7 @@ private theorem foldl_atDay_of_forall_lt (d : Nat) :
       have hrest : ∀ x ∈ rest, d < x.day := fun x hx => h x (List.mem_cons_of_mem _ hx)
       simp only [List.foldl_cons]
       have hnd : ¬ s.day ≤ d := by omega
-      simp only [hnd, if_false]
+      simp only [hnd, ite_false]
       exact ih acc hrest
 
 /-- Before every snapshot day, `atDay` is `none`. -/

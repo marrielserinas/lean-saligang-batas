@@ -5,6 +5,11 @@ defaultTargets = ["LeanSaligangBatas"]
 [[lean_lib]]
 name = "LeanSaligangBatas"
 
+[[lean_lib]]
+name = "Generated"
+srcDir = "."
+globs = ["Generated.+", "Charter.+"]
+
 [[lean_exe]]
 name = "audit"
 root = "Audit"
