@@ -102,4 +102,16 @@ theorem malversation_theft_lattice :
     200 < 6000 ∧ 6000 < 12000 ∧ 12000 < 22000 := by
   decide
 
+/-- RA 7160 §271 RPT proceeds distribution sums per case:
+province 35+40+25, city 70+30, MMA 35+35+30 — each 100. -/
+theorem rpt_proceeds_sums :
+    35 + 40 + 25 = 100 ∧ 70 + 30 = 100 ∧ 35 + 35 + 30 = 100 := by
+  decide
+
+/-- RA 7160 §292 wealth-share allocation: located-in-province
+20+45+35 = 100; located-in-HUC/ICC 65+35 = 100. -/
+theorem wealth_shares_sums :
+    20 + 45 + 35 = 100 ∧ 65 + 35 = 100 ∧ 70 + 30 = 100 := by
+  decide
+
 end SuriBatas.Findings.HandAudit
