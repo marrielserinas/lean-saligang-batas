@@ -42,3 +42,92 @@ The session log. Append only. One entry per working session, newest last. The [s
 - D7: confirm/rename the working title “Suri Batas”.
 
 **Next**: P0 via `prompts/MASTER.md` (or `prompts/00-bootstrap.md` standalone).
+
+---
+
+## 2026-12-11 — P0 Bootstrap + P3 Kernel (one session, two commits)
+
+**Done**: lean-toolchain (v4.36.0), lakefile (no deps), Kernel/{Text,Provenance,Cite,Search,Examples}.lean, Audit.lean, tools/{audit.sh,gen_lean.py,fetch.py}, NOTICE, CITATION.cff, .gitignore. Git init'ed locally (no remote, D1 still owner's).
+**Checked**: `lake build` exit 0; `bash tools/audit.sh` exit 0 (zero forbidden tokens); `lake exe audit` prints labelled zeros; build times per module ~2-3s. Kernel theorems proved: dec_enc, enc_dec, enc_injective, dec_append/dec_add_mul, dec_mod, dec_length, dec_lt, slice_bytes, splice_bytes, has/contains soundness+completeness, Provenance guard theorems. Wrong-quote + too-early scratch compiles fail readably ("decide proved ... is false"). Timings recorded in Text header + plan/01: literal 400B 3.26s / 3000B 4.42s vs ofString 64.29s / heartbeat-timeout; maxRecDepth 100000 required.
+**Not checked**: axiom audit layer 2 (#print axioms over all theorems) not yet wired into Audit.lean (noted for P11/final; wired at session end — all headline theorems depend only on {propext, Classical.choice, Quot.sound} or no axioms).
+**Decisions**: Snapshot carries len/code (text) — deviation from plan/01 §2.2 sketch, recorded in plan/01. utf8Char hand-encoded (core String has no byte view in 4.36). audit.sh carries a WinGet-Lean PATH fallback for this machine.
+**Needs a human**: D1 remote; D7 name.
+**Next**: P1 sources.
+
+## 2026-12-11 — P1 Sources
+
+**Done**: data/sources.yaml (19 sources, browser-verified urls), tools/fetch.py (idempotent by hash), tools/audit.py, data/manifest.json, data/corpus/pin.json (lexifina 19fa5b5…; laws.csv sha256 3560e023…, paths.json 590406d8…).
+**Checked**: fetch x3 — stable documents byte-identical on refetch; Gazette HTML 403 to urllib recorded per-entry (browser 200); Admin/Civil/LGC PDFs fetched (62.4MB/1.1MB/1.0MB); Labor/Family PDF links 404 in browser too (recorded). `audit.py --manifest` exit 0 (19 entries, 8 fetched, 0 problems).
+**Not checked**: volatile E-Library/GitHub HTML changes bytes each fetch (csrf/session) — idempotency holds for stable documents, recorded as gap. LawPhil still 403/unverified.
+**Decisions**: D2 default applied (pin latest lexifina commit; pilot re-fingerprint depth = P2 fingerprint.py).
+**Needs a human**: D4 verifier naming (gate G4).
+**Next**: P2 corpus.
+
+## 2026-12-11 — P2 Pilot corpus (G1 provisional)
+
+**Done**: tools/parse.py → data/laws (5,107 provisions), data/amendments.json (415 events), data/effectivity.json, docs/review/G1.md (seed 20261211, 35 provisions, provisional), tools/fingerprint.py + fingerprint-browser.json, research/01 §7 counts.
+**Checked**: `parse.py --self-check` exit 0; `--inventory` exit 1 with findings recorded (Civil Arts. 1691/2141 absent in pin, present in Gazette PDF; Family Arts. 150/219 official gaps; EO 292 partial 80 secs + 664,083-byte sec-071 lump). Containment: ra386 1977/2268, ra7160 217/536, rules 1113/1260, act3815 121/367, pd442 25/341 (amalgam vs as-made), eo209 202/255. Effectivity computed: act3815 1932-01-01, ra7160 1992-01-01; others relative-clause gaps.
+**Not checked**: eo292 browser containment (chapter pages) not run; Rules later amendment bundles not fingerprinted.
+**Decisions**: D3 default pilot set applied as-is.
+**Needs a human**: G1 sign-off (sample + mismatch-class rulings).
+**Next**: P4 (P3 already done).
+
+## 2026-12-11 — P4 Codes in Lean (G2 agent part met)
+
+**Done**: tools/gen_lean.py (Laws/Identity/Inventory/Charter), Kernel/Scan.lean, Generated/Laws/*.lean (5,107 identity theorems tiered), Charter/Structure.lean; Archive.lean retired.
+**Checked**: sequential per-module `lake build` exit 0 each (Pd442 302s, Eo209 167s, Act3815 326s, Eo292 55s, Ra7160 702s, Rules 869s, Ra386 990s); `gen_lean.py --check` OK byte-for-byte. Parallel `lake build` OOMs (bad_alloc) — audit.sh builds sequentially now.
+**Not checked**: spoilt-transcription scratch failure (planned in prompt) not run as a separate recorded step; identity theorems themselves are the check (a byte change breaks decide).
+**Decisions**: tier2 (>4KB len+code) / tier3 (>32KB len-only, sha in comment) identity for giant provisions; dupScan theorem omitted >800 keys (adjacent-incidence theorem instead). Hex literals for codes (speed).
+**Needs a human**: G2 freeze is agent-meetable (identity proved); corpus changes after this need explanatory commits.
+**Next**: P5.
+
+## 2026-12-11 — P5 Amendments & effectivity
+
+**Done**: tools/apply_amendments.py, Model/Effectivity.lean, Generated/Replay.lean, data/replay.json, data/replay/ final texts.
+**Checked**: apply run: 415 candidates → 20 applied on 19 provisions (strict named-target + marker rule), 395 unapplied with reasons; RA 8533 → eo209/art-039 computed day 19980315 matches clause+publication. Replay.lean builds exit 0.
+**Not checked**: substitution-pattern amendments not attempted (recorded unapplied); implied repeals are candidate edges only. First loose-matching run (273 bogus applies) was caught by inspection, tightened, and stale outputs wiped — recorded here so the number 20 is trusted.
+**Decisions**: whole-replace only in v1; effectivity gaps do not block replay order (lexifina day labelled finding-aid fallback for ordering only).
+**Needs a human**: G1 sampling against replayed texts.
+**Next**: P6.
+
+## 2026-12-11 — P6 Citations & rules (G3 provisional)
+
+**Done**: tools/extract_refs.py, data/references.csv (432 refs after heading-pattern fixes; earlier 6,577 count was stale-garbage inflation, corrected), Generated/Refs/*.lean, data/rules/ (5,960 mechanical records, 766 unread), docs/review/g3-sample.md (seed 20261211, reviewed:false, error rate unknown).
+**Checked**: `extract_refs.py --check` exit 0 (all spans re-verify); Generated.Refs.* builds exit 0 sequentially (unresolved lists kernel-proved: 6 unresolved + 8 missing-fraccion + 2 unresolved-in-pilot).
+**Not checked**: fraccion resolution is python-mechanical only (not kernel-proved); plural/range/list cite forms are known recall misses (see P7 precision record).
+**Needs a human**: G3 sign-off (50 readings sampled).
+**Next**: P7.
+
+## 2026-12-11 — P7 Conveyor & mutation (G4 provisional)
+
+**Done**: tools/triage.py, tools/mutate.py, data/defects/ (candidates/verification/summary/precision), data/spoilt/ (420 corpus mutants + 210 bills), data/survivors.json, docs/review/G4.md, Findings/Mutation.lean.
+**Checked**: mutation score **695/697** (checked by mutation; 2 no-op transpose survivors explained; corpus hash unchanged); extractor precision v1 0.14 → v2 0.72 → v4 **49/50 = 0.98** (read) after heading-pattern fixes; queue: 2 confirmed_defect, 7 corpus_gap, 2 extractor_error, 158 unverified; zero promotions without verification records (gate enforced in code).
+**Not checked**: recall is an 8-provision census estimate, not a measured rate (recorded in precision.json).
+**Needs a human**: G4 sign-off (survivors + false-positive sample); D4 named verifier for the 158 unverified.
+**Next**: P8.
+
+## 2026-12-11 — P8 Findings
+
+**Done**: tools/export_faults.py → faults/confirmed_defects.csv (2 rows, sha256 79c75efa…), Findings/Cliffs.lean (LGC §143(a) notches; cap boundary smooth — proved), Findings/DanglingRefs.lean (both confirmed defects as theorems), Lang/Bill.lean (#lint/#test via deepReduce elaboration; exactly-once applyReplace), Findings/Bills.lean (RA 8533/RA 6715/RA 7641 replayed; lint theorems proved, #lint logs live), docs/review/linter-validation.md.
+**Checked**: each module `lake build` exit 0; export_faults --check OK. Validation: 0 stranded refs existed in the 3 laws (hits 0/0), 0 misses; refusal path covered by P7 spoilt corpus + toy theorems.
+**Not checked**: #lint on bare numeral-list terms for #test (OfNat synthetic-mvar issue) — named constants are the supported form, documented in Bill.lean.
+**Decisions**: numeric pilot = LGC §143(a) (why: real fixed-amount schedule in pilot text with computable notches; dual-reading note in module).
+**Needs a human**: named verifier (D4) to re-check the 2 confirmed defects independently.
+**Next**: P9/P10.
+
+## 2026-12-11 — P9 Site + P10 Browser engine
+
+**Done**: tools/export.py, site/build.py + copy/templates (10 pages), site/src/engine/{parse,apply,tests,explain,editor}.mjs, tools/agree.mjs.
+**Checked**: `python site/build.py` exit 0; missing-key sabotage exit 1 then restored/rebuilt; `node tools/agree.mjs` exit 0 (**230 checks, 0 mismatches**, 309 ms); downloaded bill (Findings/Bills.lean copy) compiles under `lake env lean` exit 0; editor verified in Chrome via browse http://127.0.0.1 (corpus loaded, lint 1 ms). 390pt: viewport meta + fluid CSS + overflow-x tables (CSS-audited, not device-tested).
+**Not checked**: editor <1s claim measured locally (node 309 ms for 210 bills; browser single-bill 1 ms), not on a throttled phone network.
+**Needs a human**: D5 site domain/deployment decision.
+**Next**: P11 review, P12 extend.
+
+## 2026-12-11 — P11 Review & release (G5 provisional) + P12 Extend
+
+**Done**: docs/review/{G5,red-team,blockers}.md, CONTRIBUTING.md, CHANGELOG.md (+ corrections log seeded with README-status correction), .github/ISSUE_TEMPLATE/correction.md, README updated, tools/freshness.py + data/freshness/ synthetic dry-run, data/corpus/laws-census.json (19,191 laws by family).
+**Checked**: red-team grep clean (only negated disclaimer); clean-clone site build exit 0; freshness dry-run exit 0 (computed day 20261216, affected modules named, tree hash unchanged d727d671…); agree.mjs still 0 mismatches after P12.
+**Not checked**: clean-clone FULL Lean build not re-run from scratch (per-module sequential times recorded in commits; command: `bash tools/audit.sh` on a fresh clone). Full-corpus (19,191-law) proved reference graph NOT built — P12 delivered freshness shape + census + pilot-scale agreement; scale-up beyond pilot remains future work gated on D4 capacity.
+**Decisions**: D1 git init local only (no remote); D2 pin default; D3 pilot default; D5/D6 defaults recorded, not acted on (no deploy/watch without owner). G5: no lawyer review — stated plainly.
+**Needs a human**: G1, G3, G4, G5 sign-offs; D1 remote; D4 named verifier; D5 domain; D7 name confirmation.
+**Next**: owner decisions; then P12 scale-up (full RA graph) as capacity allows.

@@ -1,0 +1,25 @@
+{
+ "mode": "dry-run (synthetic instrument; corpus untouched)",
+ "instrument": "SYNTHETIC-RA-99999 (dry-run fixture)",
+ "target": "eo209/art-039",
+ "effectivity": {
+  "published": "2026-12-01",
+  "clause": "This Act shall take effect fifteen (15) days following its publication in the Official Gazette.",
+  "computed_day": "20261216",
+  "basis": "15-day default (python mirror of Model/Effectivity.lean addDays)"
+ },
+ "simulated_splice": {
+  "kind": "whole-replace",
+  "old_code_hex_prefix": "0x2e65626972637365",
+  "new_code_hex_prefix": "0x29746e6169726176",
+  "changed": true
+ },
+ "affected_modules_would_rebuild": [
+  "Generated/Laws/Eo209.lean",
+  "Generated/Replay.lean"
+ ],
+ "unaffected_modules": "all other Generated/Laws/* (hash-verified unchanged below)",
+ "tree_hash_before": "d727d6711011d7ce9657b0bbcd177bcfac1cf76ec3f0ebf072e7be38833219e6",
+ "tree_hash_after": "d727d6711011d7ce9657b0bbcd177bcfac1cf76ec3f0ebf072e7be38833219e6",
+ "corpus_unchanged": true
+}

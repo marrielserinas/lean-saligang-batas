@@ -1,0 +1,20 @@
+{
+ "total": 19191,
+ "by_kind": {
+  "law": 16056,
+  "decree": 3133,
+  "referendum": 1,
+  "court rules": 1
+ },
+ "source": "lexifina pin laws.csv (finding aid), counted 2026-12-11 by tools/freshness.py --census",
+ "pin_commit": "19fa5b5295b4a67d5c22e1109905ccb0aa8abd6d",
+ "by_family_label": {
+  "Act (Commission/Legislature)": 3132,
+  "CA": 636,
+  "EO": 1642,
+  "RA": 11423,
+  "PD": 1491,
+  "BP": 865,
+  "other": 2
+ }
+}
