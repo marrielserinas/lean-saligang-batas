@@ -25,7 +25,7 @@ NS = {  # file -> namespace prefix for theorem names
 REFS_NS = {f"Generated/Refs/{m}.lean": f"SuriBatas.Generated.Refs.{m}"
            for m in ["Ra386", "Pd442", "Act3815", "Ra7160", "Eo292", "Eo209", "Rules"]}
 NS.update(REFS_NS)
-for _mod, _n in [("Ra386", 6), ("Rules", 4), ("Ra7160", 2)]:
+for _mod, _n in [("Ra386", 10), ("Rules", 6), ("Ra7160", 3), ("Pd442", 2), ("Act3815", 2), ("Eo209", 2), ("Const1987", 2)]:
     for _i in range(1, _n + 1):
         NS[f"Generated/Laws/{_mod}_{_i}.lean"] = f"SuriBatas.Generated.Laws.{_mod}"
 

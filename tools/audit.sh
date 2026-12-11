@@ -18,13 +18,17 @@ for t in LeanSaligangBatas.Kernel.Text LeanSaligangBatas.Kernel.Provenance \
          LeanSaligangBatas.Kernel.Scan LeanSaligangBatas.Kernel.Cite \
          LeanSaligangBatas.Kernel.Search LeanSaligangBatas.Kernel.Examples \
          LeanSaligangBatas.Model.Effectivity LeanSaligangBatas.Lang.Bill \
-         Generated.Laws.Eo209 Generated.Laws.Pd442 Generated.Laws.Act3815 \
+         Generated.Laws.Eo209_1 Generated.Laws.Eo209_2 Generated.Laws.Pd442_1 \
+         Generated.Laws.Pd442_2 Generated.Laws.Act3815_1 Generated.Laws.Act3815_2 \
          Generated.Laws.Eo292 Generated.Laws.Ra7160_1 Generated.Laws.Ra7160_2 \
+         Generated.Laws.Ra7160_3 \
          Generated.Laws.Rules_1 Generated.Laws.Rules_2 Generated.Laws.Rules_3 \
-         Generated.Laws.Rules_4 \
+         Generated.Laws.Rules_4 Generated.Laws.Rules_5 Generated.Laws.Rules_6 \
          Generated.Laws.Ra386_1 Generated.Laws.Ra386_2 Generated.Laws.Ra386_3 \
          Generated.Laws.Ra386_4 Generated.Laws.Ra386_5 Generated.Laws.Ra386_6 \
-         Generated.Laws.Const1987 Generated.Inventory \
+         Generated.Laws.Ra386_7 Generated.Laws.Ra386_8 Generated.Laws.Ra386_9 \
+         Generated.Laws.Ra386_10 \
+         Generated.Laws.Const1987_1 Generated.Laws.Const1987_2 Generated.Inventory \
          Generated.Census Charter.Structure \
          Generated.Replay \
          Generated.Refs.Eo292 Generated.Refs.Eo209 Generated.Refs.Pd442 \

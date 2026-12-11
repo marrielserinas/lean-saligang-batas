@@ -1,5 +1,7 @@
-import Generated.Laws.Eo209
-import Generated.Laws.Pd442
+import Generated.Laws.Eo209_1
+import Generated.Laws.Eo209_2
+import Generated.Laws.Pd442_1
+import Generated.Laws.Pd442_2
 import LeanSaligangBatas.Lang.Bill
 
 set_option maxRecDepth 100000

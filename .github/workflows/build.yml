@@ -25,22 +25,34 @@ jobs:
           - LeanSaligangBatas.Model.Effectivity
           - LeanSaligangBatas.Lang.Bill
           - Generated.Laws.Eo209
-          - Generated.Laws.Pd442
-          - Generated.Laws.Act3815
+          - Generated.Laws.Pd442_1
+          - Generated.Laws.Pd442_2
+          - Generated.Laws.Act3815_1
+          - Generated.Laws.Act3815_2
           - Generated.Laws.Eo292
           - Generated.Laws.Ra7160_1
           - Generated.Laws.Ra7160_2
+          - Generated.Laws.Ra7160_3
           - Generated.Laws.Rules_1
           - Generated.Laws.Rules_2
           - Generated.Laws.Rules_3
           - Generated.Laws.Rules_4
+          - Generated.Laws.Rules_5
+          - Generated.Laws.Rules_6
           - Generated.Laws.Ra386_1
           - Generated.Laws.Ra386_2
           - Generated.Laws.Ra386_3
           - Generated.Laws.Ra386_4
           - Generated.Laws.Ra386_5
           - Generated.Laws.Ra386_6
-          - Generated.Laws.Const1987
+          - Generated.Laws.Ra386_7
+          - Generated.Laws.Ra386_8
+          - Generated.Laws.Ra386_9
+          - Generated.Laws.Ra386_10
+          - Generated.Laws.Eo209_1
+          - Generated.Laws.Eo209_2
+          - Generated.Laws.Const1987_1
+          - Generated.Laws.Const1987_2
           - Generated.Inventory
           - Generated.Census
           - Charter.Structure
@@ -62,6 +74,10 @@ jobs:
           - LeanSaligangBatas.Findings.Mutation
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-leanprover-lean4-v4.36.0
       - name: Install Lean 4.36.0 (elan)
         run: |
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
@@ -110,7 +126,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -121,7 +137,7 @@ jobs:
           git clone --depth 1 --filter=blob:none https://github.com/lexifina/philippines-law /tmp/lex
           git -C /tmp/lex sparse-checkout disable
       - name: Extract shard ${{ matrix.shard }}/8
-        run: python tools/parse_all.py --lexifina /tmp/lex --shard ${{ matrix.shard }}/8
+        run: python tools/parse_all.py --lexifina /tmp/lex --shard ${{ matrix.shard }}/32
       - uses: actions/upload-artifact@v4
         with:
           name: shard-${{ matrix.shard }}
@@ -158,6 +174,10 @@ jobs:
     needs: [lean-modules]
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: ~/.elan
+          key: elan-leanprover-lean4-v4.36.0
       - name: Install Lean 4.36.0 (elan)
         run: |
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh

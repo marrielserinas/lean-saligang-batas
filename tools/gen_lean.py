@@ -50,7 +50,7 @@ def dup_list(keys):
         seen.add(k)
     return dups
 
-CHUNK = 400  # provisions per generated file (CI-parallel chunking, CoyStan pattern)
+CHUNK = 250  # provisions per generated file (CI-parallel chunking, CoyStan pattern)
 
 def render_law_files(law_id: str, mod: str) -> dict:
     """One file per law if <=CHUNK provisions, else chunked <Mod>_1.._n files
