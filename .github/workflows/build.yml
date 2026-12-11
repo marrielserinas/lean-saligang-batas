@@ -8,10 +8,16 @@ on:
 permissions:
   contents: read
 
+# New push cancels superseded in-progress runs (saves minutes, avoids stale results).
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   lean-modules:
     name: lean (${{ matrix.module }})
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -95,6 +101,7 @@ jobs:
   checks:
     name: checks (gen/site/agree)
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -123,6 +130,7 @@ jobs:
   fullcorpus:
     name: fullcorpus shard ${{ matrix.shard }}
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -135,7 +143,7 @@ jobs:
       - name: Clone lexifina pin (all blobs)
         run: |
           git clone --depth 1 --filter=blob:none https://github.com/lexifina/philippines-law /tmp/lex
-          git -C /tmp/lex sparse-checkout disable
+          timeout 1500 git -C /tmp/lex sparse-checkout disable
       - name: Extract shard ${{ matrix.shard }}/8
         run: python tools/parse_all.py --lexifina /tmp/lex --shard ${{ matrix.shard }}/32
       - uses: actions/upload-artifact@v4
@@ -150,6 +158,7 @@ jobs:
   fullcorpus-merge:
     name: fullcorpus merge
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     needs: [fullcorpus]
     steps:
       - uses: actions/checkout@v4
@@ -171,6 +180,7 @@ jobs:
   root-and-axioms:
     name: root build + axiom audit
     runs-on: ubuntu-latest
+    timeout-minutes: 240
     needs: [lean-modules]
     steps:
       - uses: actions/checkout@v4
