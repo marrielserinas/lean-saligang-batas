@@ -104,6 +104,54 @@ jobs:
           python site/build.py
           node tools/agree.mjs
 
+  fullcorpus:
+    name: fullcorpus shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Clone lexifina pin (all blobs)
+        run: |
+          git clone --depth 1 --filter=blob:none https://github.com/lexifina/philippines-law /tmp/lex
+          git -C /tmp/lex sparse-checkout disable
+      - name: Extract shard ${{ matrix.shard }}/8
+        run: python tools/parse_all.py --lexifina /tmp/lex --shard ${{ matrix.shard }}/8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: |
+            data/full/shard_${{ matrix.shard }}.csv
+            data/full/shard_${{ matrix.shard }}-summary.json
+            data/full/inventory.json
+          if-no-files-found: ignore
+
+  fullcorpus-merge:
+    name: fullcorpus merge
+    runs-on: ubuntu-latest
+    needs: [fullcorpus]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: artifacts
+          merge-multiple: true
+      - name: Merge shards (inventory from shard 0 if present)
+        run: |
+          mkdir -p data/full
+          cp artifacts/shard_*.csv data/full/ 2>/dev/null || true
+          cp artifacts/inventory.json data/full/inventory.json 2>/dev/null || true
+          python tools/merge_full.py
+
   root-and-axioms:
     name: root build + axiom audit
     runs-on: ubuntu-latest

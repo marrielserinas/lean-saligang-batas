@@ -39,6 +39,10 @@ def body_of(path) -> str:
 def main() -> int:
     lex = Path(sys.argv[sys.argv.index("--lexifina") + 1]) if "--lexifina" in sys.argv else \
         Path(r"C:\Users\Mark\AppData\Local\Temp\opencode\lexifina-ph")
+    shard_i, shard_n = None, None
+    if "--shard" in sys.argv:
+        a, b = sys.argv[sys.argv.index("--shard") + 1].split("/")
+        shard_i, shard_n = int(a), int(b)
     paths = json.loads((lex / "data" / "paths.json").read_text(encoding="utf-8"))["paths"]
     rows = list(csv.DictReader(open(lex / "data" / "laws.csv", encoding="utf-8")))
     rel2key = {}
@@ -89,10 +93,12 @@ def main() -> int:
         return "unresolved-in-corpus"
     OUT.mkdir(parents=True, exist_ok=True)
     nrefs = 0
-    with open(OUT / "references.csv", "w", newline="", encoding="utf-8") as fh:
+    out_csv = OUT / (f"shard_{shard_i}.csv" if shard_i is not None else "references.csv")
+    with open(out_csv, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["source_law", "source_unit", "target_law", "cited_num", "matched_text", "pattern_id", "resolution"])
-        for r in rows:
+        shard_rows = rows[shard_i::shard_n] if shard_i is not None else rows
+        for r in shard_rows:
             key = r["key"]
             for f in inventory[key]["files"]:
                 text = body_of(Path(f))
@@ -118,17 +124,19 @@ def main() -> int:
                     nrefs += 1
     import collections
     res_counts = collections.Counter()
-    with open(OUT / "references.csv", encoding="utf-8") as fh:
+    with open(out_csv, encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
             res_counts[row["resolution"]] += 1
-    inv_out = {"total_laws": len(rows), "total_provisions": total_prov,
-               "laws_without_path": missing_path,
-               "per_law": {k: {"provisions": v["provisions"], "dir": v["dir"]} for k, v in inventory.items()}}
-    (OUT / "inventory.json").write_text(json.dumps(inv_out, indent=1) + "\n", encoding="utf-8")
+    if shard_i is None or shard_i == 0:
+        inv_out = {"total_laws": len(rows), "total_provisions": total_prov,
+                   "laws_without_path": missing_path,
+                   "per_law": {k: {"provisions": v["provisions"], "dir": v["dir"]} for k, v in inventory.items()}}
+        (OUT / "inventory.json").write_text(json.dumps(inv_out, indent=1) + "\n", encoding="utf-8")
     summary = {"laws": len(rows), "provisions": total_prov, "references": nrefs,
-               "resolution": dict(res_counts),
+               "resolution": dict(res_counts), "shard": shard_i,
                "note": "mechanical extraction over lexifina pin (finding aid); pilot 7 laws are the witness-proved tier (data/laws)"}
-    (OUT / "summary.json").write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8")
+    (OUT / (f"shard_{shard_i}-summary.json" if shard_i is not None else "summary.json")).write_text(
+        json.dumps(summary, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=1))
     return 0
 
