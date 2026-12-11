@@ -1,13 +1,13 @@
 {
- "provisions_total": 5107,
- "laws_total": 7,
- "references_total": 432,
- "references_resolved": 416,
+ "provisions_total": 5414,
+ "laws_total": 8,
+ "references_total": 445,
+ "references_resolved": 429,
  "references_unresolved": 6,
  "defects_confirmed": 25,
  "candidates_unverified": 0,
  "corpus_gaps": 436,
- "extractor_errors": 119,
+ "extractor_errors": 122,
  "mutation_score": "695/697",
  "precision": "49/50",
  "amendments_applied": 78,
@@ -19,6 +19,7 @@
   "ra7160": 536,
   "eo292": 80,
   "eo209": 255,
-  "rules": 1260
+  "rules": 1260,
+  "const1987": 307
  }
 }

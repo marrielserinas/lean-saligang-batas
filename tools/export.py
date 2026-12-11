@@ -26,8 +26,12 @@ def main() -> int:
     surv = json.loads((DATA / "survivors.json").read_text(encoding="utf-8"))
     prec = json.loads((DATA / "defects" / "precision.json").read_text(encoding="utf-8"))
     replay = json.loads((DATA / "replay.json").read_text(encoding="utf-8"))
+    sec_counts = {}
+    for l in LAWS:
+        sp = DATA / "laws" / l / "sections.json"
+        sec_counts[l] = len(json.loads(sp.read_text(encoding="utf-8"))) if sp.exists() else 0
     counts = {
-        "provisions_total": inv["provision_count"],
+        "provisions_total": sum(sec_counts.values()),
         "laws_total": len(LAWS),
         "references_total": len(refs),
         "references_resolved": sum(1 for r in refs if r["resolution"] == "resolved"),
@@ -40,7 +44,7 @@ def main() -> int:
         "precision": f"{prec['true_citations']}/{prec['sample_n']}",
         "amendments_applied": replay["applied"],
         "amendments_candidates": replay["candidates"],
-        "provisions_per_law": {l: inv["laws"][l]["provisions"] for l in LAWS},
+        "provisions_per_law": sec_counts,
     }
     (OUT / "counts.json").write_text(json.dumps(counts, indent=1) + "\n", encoding="utf-8")
     (OUT / "defects.json").write_text(json.dumps(faults, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
