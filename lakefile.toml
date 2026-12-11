@@ -1,0 +1,10 @@
+name = "lean-saligang-batas"
+version = "0.1.0"
+defaultTargets = ["LeanSaligangBatas"]
+
+[[lean_lib]]
+name = "LeanSaligangBatas"
+
+[[lean_exe]]
+name = "audit"
+root = "Audit"

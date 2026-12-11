@@ -1,0 +1,13 @@
+Suri Batas — method NOTICE
+
+Method adapted with credit (Apache 2.0) from:
+- leanvidhan (Kuberwastaken/leanvidhan): replay method, base-256 text kernel,
+  #lint/#test command pattern.
+- CoyStan/lean-mexican-law: per-law generated structural modules, confirmed-
+  defect conveyor discipline.
+- lexifina/philippines-law (CC0 layer): finding-aid corpus, per-provision
+  as-made texts; lexifina US-law audit taxonomy (blog, read 2026-12-11).
+
+Licence layering: statute texts are works of the Philippine Government
+(RA 8293 §176.1, public domain). This project's code, proofs, readings and
+site are Apache 2.0. Upstream lexifina layer is CC0. No Mathlib dependency.

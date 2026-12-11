@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use Suri Batas, please cite it as below."
+title: "Suri Batas — Philippine law, checked against itself"
+abstract: "Philippine statutes in Lean 4 as dated provision histories with proved amendment replay and a verified citation graph; defects published only when confirmed against official witnesses."
+version: 0.1.0
+date-released: 2026-12-11
+license: Apache-2.0
+authors:
+  - name: "Suri Batas contributors"
