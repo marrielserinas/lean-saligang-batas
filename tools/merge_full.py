@@ -18,7 +18,13 @@ def main() -> int:
         w = csv.DictWriter(f, fieldnames=["source_law","source_unit","target_law","cited_num","matched_text","pattern_id","resolution"])
         w.writeheader(); w.writerows(rows)
     inv_p = OUT / "inventory.json"
-    inv = json.loads(inv_p.read_text(encoding="utf-8")) if inv_p.exists() else {"total_laws": 19191, "total_provisions": 0}
+    inv = {"total_laws": 19191, "total_provisions": 0}
+    if inv_p.exists():
+        txt = inv_p.read_text(encoding="utf-8")
+        try:
+            inv = json.loads(txt)
+        except json.JSONDecodeError:
+            inv, _ = json.JSONDecoder().raw_decode(txt)  # tolerate concatenated copies
     counts = Counter(r["resolution"] for r in rows)
     summary = {"laws": inv.get("total_laws", 19191), "provisions": inv.get("total_provisions", 0),
                "references": len(rows), "resolution": dict(counts),

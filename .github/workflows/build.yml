@@ -148,7 +148,6 @@ jobs:
           path: |
             data/full/shard_${{ matrix.shard }}.csv
             data/full/shard_${{ matrix.shard }}-summary.json
-            data/full/inventory.json
           if-no-files-found: ignore
 
   fullcorpus-merge:
@@ -165,11 +164,10 @@ jobs:
           pattern: shard-*
           path: artifacts
           merge-multiple: true
-      - name: Merge shards (inventory from shard 0 if present)
+      - name: Merge shards (inventory stays the committed copy)
         run: |
           mkdir -p data/full
           cp artifacts/shard_*.csv data/full/ 2>/dev/null || true
-          cp artifacts/inventory.json data/full/inventory.json 2>/dev/null || true
           python tools/merge_full.py
 
   root-and-axioms:
