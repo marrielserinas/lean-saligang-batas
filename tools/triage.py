@@ -156,6 +156,10 @@ def main() -> int:
         return 0
     cands = build_candidates()
     records = apply_decisions(cands)
+    # rewrite candidates.jsonl now that verification may have changed statuses
+    with open(DEF / "candidates.jsonl", "w", encoding="utf-8") as f:
+        for c in cands:
+            f.write(json.dumps(c, ensure_ascii=False) + "\n")
     from collections import Counter
     summary = {"candidates": len(cands),
                "by_kind": dict(Counter(c["kind"] for c in cands)),

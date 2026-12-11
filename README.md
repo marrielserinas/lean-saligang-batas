@@ -4,7 +4,7 @@
 
 *Suri* (to inspect/examine) + *Batas* (law). Written in Lean 4, with a companion Python corpus builder and a browser bill-linter, so that claims about the statute book — “this citation is dead”, “this amendment strands 40 references”, “this pay schedule punishes a raise” — are proved or computed, never merely asserted.
 
-> **Status: blueprint.** This repository was created 2026-12-11 as a plan (no code yet, no git connected — see BLUEPRINT §11 D1). Start at [BLUEPRINT.md](BLUEPRINT.md). The previous project in this folder (a Constitution formalisation) was pushed to its GitHub remote before being replaced here; point a browser at that remote to recover it.
+> **Status: built (2026-12-11, phases P0–P12), gates provisional.** Lean kernel + pilot corpus (5,107 provisions) + replay + citation graph + conveyor/mutation + findings + site + JS engine are in-tree; human gates G1/G3/G4/G5 are outstanding and **no lawyer has reviewed this project** (docs/review/G5.md). Local git only (no remote — D1). Build: `bash tools/audit.sh` (sequential on this machine; see docs/review/blockers.md). Start at [BLUEPRINT.md](BLUEPRINT.md) and [docs/STATUS.md](docs/STATUS.md).
 
 ## What this is
 
