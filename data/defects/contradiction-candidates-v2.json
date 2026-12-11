@@ -1,0 +1,613 @@
+[
+ {
+  "kind": "clause-duty-vs-prohibition",
+  "law": "ra386",
+  "actor": "marriage",
+  "verb_lemma": "be",
+  "priority": 1,
+  "rules": [
+   {
+    "unit": "art-0053",
+    "kinds": [
+     "prohibition"
+    ],
+    "conditional": true,
+    "quote": "No marriage shall be solemnized unless all these requisites are complied with:\n(1) Legal capacity of the contracting parties"
+   },
+   {
+    "unit": "art-0056",
+    "kinds": [
+     "permission"
+    ],
+    "conditional": false,
+    "quote": "Marriage may be solemnized by:\n(1) The Chief Justice and Associate Justices of the Supreme Court"
+   },
+   {
+    "unit": "art-0057",
+    "kinds": [
+     "duty"
+    ],
+    "conditional": false,
+    "quote": "The marriage shall be solemnized publicly in the office of the judge in open court or of the mayor, or in the church, chapel or temple, as the case may be"
+   },
+   {
+    "unit": "art-0058",
+    "kinds": [
+     "prohibition"
+    ],
+    "conditional": false,
+    "quote": "not those under article 75, no marriage shall be solemnized without a license first being issued by the local civil registrar of the municipality where either contracting party habitually resides."
+   }
+  ]
+ },
+ {
+  "kind": "clause-conflicting-definition",
+  "law": "eo292",
+  "term": "agency",
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "sec-071",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "(8) \"Government agency\" or \"agency of the government,\" or \"agency\" refers to any department, bureaus or office of the National Government, or any of its branches and instrumentalities, or any political subdivision, as well as any government-owned or controlled corporation, including its subsidiaries, or other self-gove"
+   },
+   {
+    "unit": "sec-080",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "- As used in this Book:\n(1) \"Agency\" includes any department, bureau, office, commission, authority or officer of the National Government authorized by law or executive order to make rules, issue licenses, grant rights or privileges"
+   }
+  ]
+ },
+ {
+  "kind": "clause-conflicting-definition",
+  "law": "pd442",
+  "term": "child",
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-166",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Child\" means an unmarried child under 18 years of age, or an unmarried child between the ages of 18 and 21"
+   },
+   {
+    "unit": "art-166",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "The term \"child\" includes a posthumous child, a child legally adopted, an actually dependent stepchild or an actually dependent acknowledged illegitimate child"
+   }
+  ]
+ },
+ {
+  "kind": "clause-conflicting-definition",
+  "law": "pd442",
+  "term": "commission",
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-165",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Commission\" means the Employees Compensation Commission created under this Title"
+   },
+   {
+    "unit": "art-260",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "— (a) \"Commission\" means the National Labor Relations Commission established by this Code."
+   }
+  ]
+ },
+ {
+  "kind": "clause-conflicting-definition",
+  "law": "pd442",
+  "term": "employee",
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-013",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Worker\" or \"Employee\" includes any individual employed by an employer or any person hired to perform service of any kind for a valuable consideration, including household or domestic helpers and crew members of vessels or seamen."
+   },
+   {
+    "unit": "art-095",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Employee\" includes any individual employed by an employer"
+   },
+   {
+    "unit": "art-260",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Employee\" includes any person in the employ of an employer."
+   }
+  ]
+ },
+ {
+  "kind": "clause-conflicting-definition",
+  "law": "pd442",
+  "term": "grandchild",
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-166",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Grandchild\" means an unmarried offspring of the employee's child who is under 18 years of age or over 18 years of age but physically or mentally incapable of self-support"
+   },
+   {
+    "unit": "art-166",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Grandchild\" includes the child of an adopted child but not the child of a stepchild, the stepchild of a child, the stepchild of a stepchild"
+   }
+  ]
+ },
+ {
+  "kind": "clause-conflicting-definition",
+  "law": "pd442",
+  "term": "person",
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-095",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Person\" means an individual, partnership, association, corporation, business trust, legal representative, or any organized group of persons"
+   },
+   {
+    "unit": "art-165",
+    "kinds": [
+     "definition"
+    ],
+    "quote": "\"Person\" includes any individual, partnership, firm, association, trust, corporation or legal representative thereof"
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "act3815",
+  "actor": "from to pesos",
+  "verb_lemma": "be",
+  "unit_kind": "pesos",
+  "values": [
+   100.0,
+   300.0,
+   500.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-151",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "When the disobedience to an agent of a person in authority is not of a serious nature the penalty of arresto menor or a fine ranging from 10 to 100 pesos shall be imposed upon the offender."
+   },
+   {
+    "unit": "art-191",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Keeper, watchman and visitor of opium den.—The penalty of arresto mayor and a fine ranging from 100 to 300 pesos shall be imposed upon:\n1."
+   },
+   {
+    "unit": "art-312",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "If the value of the gain cannot be ascertained, a fine of from 200 to 500 pesos shall be imposed."
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "act3815",
+  "actor": "not exceeding pesos",
+  "verb_lemma": "be",
+  "unit_kind": "pesos",
+  "values": [
+   200.0,
+   300.0,
+   500.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-148",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "If none of these circumstances be present the penalty of prision correccional in its minimum period and a fine not exceeding 500 pesos shall be imposed."
+   },
+   {
+    "unit": "art-149",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Indirect assaults.—The penalty of prision correccional in its minimum and medium periods and a fine not exceeding 500 pesos shall be imposed upon any person who shall make use of force or intimidation upon any person coming to the aid of the authorities or their agents on occasion of the commission of any of the crimes"
+   },
+   {
+    "unit": "art-151",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Resistance and disobedience to a person in authority or the agents of such person.—The penalty of arresto mayor and a fine not exceeding 500 pesos shall be imposed upon any person who not being included in the provisions of the preceding articles shall resist or seriously disobey any person in authority, or the agents "
+   },
+   {
+    "unit": "art-193",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Illegal possession of opium pipe or other paraphernalia for the use of any prohibited drug.—The penalty of arresto mayor and a fine not exceeding 500 pesos shall be imposed upon any person who, not being authorized by law, shall possess any opium pipe or other paraphernalia for smoking, injecting, administering or usin"
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "act3815",
+  "actor": "penalty",
+  "verb_lemma": "be",
+  "unit_kind": "pesos",
+  "values": [
+   200.0,
+   500.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-311",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Theft of the property of the National Library and National Museum.—If the property stolen be any property of the National Library or of the National Museum, the penalty shall be arresto mayor or a fine ranging from 200 to 500 pesos, or both, unless a higher penalty should be provided under other provisions of this Code"
+   },
+   {
+    "unit": "art-358",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "otherwise, the penalty shall be arresto menor or a fine not exceeding 200 pesos."
+   },
+   {
+    "unit": "art-359",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "If said act is not of a serious nature, the penalty shall be arresto menor or a fine not exceeding 200 pesos."
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "act3815",
+  "actor": "penalty",
+  "verb_lemma": "be",
+  "unit_kind": "pesos",
+  "values": [
+   500.0,
+   1000.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-128",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "If the offense be committed in the night-time, or if any papers or effects not constituting evidence of a crime be not returned immediately after the search made by the offender, the penalty shall be prision correctional in its medium and maximum periods."
+   },
+   {
+    "unit": "art-255",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "if said crime be committed for the same purpose by the maternal grandparents or either of them, the penalty shall be prision mayor."
+   },
+   {
+    "unit": "art-268",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "before the institution of criminal proceedings against him, the penalty shall be prision correccional in its minimum and medium periods and a fine not exceeding 500 pesos."
+   },
+   {
+    "unit": "art-280",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "If the offense be committed by means of violence or intimidation, the penalty shall be prision correccional in its medium and maximum periods and a fine not exceeding 1,000 pesos."
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "act3815",
+  "actor": "pesos",
+  "verb_lemma": "be",
+  "unit_kind": "pesos",
+  "values": [
+   1000.0,
+   2000.0,
+   5000.0,
+   6000.0,
+   10000.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-129",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Search warrants maliciously obtained and abuse in the service of those legally obtained.—In addition to the liability attaching to the offender for the commission of any other offense, the penalty of arresto mayor in its maximum period to prision correccional in its minimum period and a fine not exceeding 1,000 pesos s"
+   },
+   {
+    "unit": "art-142",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Inciting to sedition.—The penalty of prision correccional in its maximum period and a fine not exceeding 2,000 pesos shall be imposed upon any person who, without taking any direct part in the crime of sedition, should incite others to the accomplishment of any of the acts which constitute sedition, by means of speeche"
+   },
+   {
+    "unit": "art-144",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Disturbance of proceedings.—The penalty of arresto mayor or a fine ranging from 200 to 1,000 pesos shall be imposed upon any person who disturbs the meetings of either of the Houses of the Legislature or of any provincial board or municipal council, or in the presence of any such bodies should behave in such manner as "
+   },
+   {
+    "unit": "art-146",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Illegal assemblies.—The penalty of prision correccional in its minimum and medium periods and a fine not exceeding 1,000 pesos shall be imposed upon the organizers or leaders of any meeting attended by armed persons for the purpose of committing any of the crimes punishable under this Code, or of any meeting in which t"
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "act3815",
+  "actor": "to exceed pesos",
+  "verb_lemma": "be",
+  "unit_kind": "pesos",
+  "values": [
+   200.0,
+   500.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-153",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "The penalty of arresto menor and a fine not to exceed 200 pesos shall be imposed upon those persons who in violation of the provisions contained in the last clause of article 85 shall bury with pomp the body of a person who has been legally executed."
+   },
+   {
+    "unit": "art-178",
+    "kinds": [
+     "duty",
+     "penalty"
+    ],
+    "quote": "Using fictitious name and concealing true name.—The penalty of arresto mayor and a fine not to exceed 500 pesos shall be imposed upon any person who shall publicly use a fictitious name for the purpose of concealing a crime, evading the execution of a judgment or causing damage."
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "pd442",
+  "actor": "system",
+  "verb_lemma": "pay",
+  "unit_kind": "%",
+  "values": [
+   50.0,
+   60.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "art-200",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "— In case the injury causes permanent total disability, the System shall pay the injured employee a weekly income benefit equal to sixty percent (60%) of his average weekly wage"
+   },
+   {
+    "unit": "art-201",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "— In case the injury causes permanent partial disability, the System shall pay the injured employee a weekly income benefit equal to fifty percent (50%) of his average weekly wage for the period designated in the following schedules:\na."
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "ra7160",
+  "actor": "local government units",
+  "verb_lemma": "have",
+  "unit_kind": "%",
+  "values": [
+   1.0,
+   30.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "sec-284",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "- Local government units shall have a share in the national internal revenue taxes based on the collection of the third fiscal year preceding the current fiscal year as follows:\n(a) On the first year of the effectivity of this Code, thirty percent (30%)"
+   },
+   {
+    "unit": "sec-291",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "- Local government units shall have a share based on the preceding fiscal year from the proceeds derived by any government agency or government-owned or -controlled corporation engaged in the utilization and development of the national wealth based on the following formula whichever will produce a higher share for the "
+   }
+  ]
+ },
+ {
+  "kind": "clause-same-duty-two-figures",
+  "law": "ra7160",
+  "actor": "province",
+  "verb_lemma": "impose",
+  "unit_kind": "%",
+  "values": [
+   1.0,
+   50.0
+  ],
+  "priority": 2,
+  "rules": [
+   {
+    "unit": "sec-135",
+    "kinds": [
+     "permission"
+    ],
+    "quote": "- (a) The province may impose a tax on the sale, donation, barter, or on any other mode of transferring ownership or title of real property at the rate of not more than fifty percent (50%) of the one percent (1%) of the total consideration involved in the acquisition of the property or of the fair market value in case "
+   },
+   {
+    "unit": "sec-136",
+    "kinds": [
+     "permission"
+    ],
+    "quote": "- The province may impose a tax on the business of persons engaged in the printing and/or publication of books, cards, posters, leaflets, handbills, certificates, receipts, pamphlets"
+   },
+   {
+    "unit": "sec-137",
+    "kinds": [
+     "permission"
+    ],
+    "quote": "- Notwithstanding any exemption granted by any law or other special law, the province may impose a tax on businesses enjoying a franchise, at a rate not exceeding fifty percent (50%) of one percent (1%) of the gross annual receipts for the preceding calendar year based on the incoming receipt, or realized, within its t"
+   }
+  ]
+ },
+ {
+  "kind": "clause-duty-vs-prohibition",
+  "law": "pd442",
+  "actor": "employee",
+  "verb_lemma": "be",
+  "priority": 3,
+  "rules": [
+   {
+    "unit": "art-094",
+    "kinds": [
+     "duty"
+    ],
+    "conditional": true,
+    "quote": "An employee shall be entitled to such additional compensation for work performed on Sunday only when it is his established rest day."
+   },
+   {
+    "unit": "art-235",
+    "kinds": [
+     "duty"
+    ],
+    "conditional": true,
+    "quote": "An employee shall be entitled to the benefits under this Title if he has satisfied the contribution requirement specified in Article 244."
+   },
+   {
+    "unit": "art-242",
+    "kinds": [
+     "prohibition"
+    ],
+    "conditional": true,
+    "quote": "- (a) No employee shall be entitled to the benefits herein granted unless he shall have paid at least three (3) monthly contributions during the last twelve (12) months prior to the first day of the single period of confinement."
+   },
+   {
+    "unit": "art-287",
+    "kinds": [
+     "duty"
+    ],
+    "conditional": true,
+    "quote": "\"In case of retirement, the employee shall be entitled to receive such retirement benefits as he may have earned under existing laws and any collective bargaining agreement and other agreements: Provided, however , That an employee's retirement benefits under any collective bargaining and other agreements shall not be "
+   }
+  ]
+ },
+ {
+  "kind": "clause-duty-vs-prohibition",
+  "law": "pd442",
+  "actor": "employer",
+  "verb_lemma": "pay",
+  "priority": 3,
+  "rules": [
+   {
+    "unit": "art-100",
+    "kinds": [
+     "prohibition"
+    ],
+    "conditional": true,
+    "quote": "— No employer shall pay the wages of an employee by means of promissory notes, vouchers, coupons, tokens, tickets, chits or any object other than legal tender, even when expressly requested by the employee."
+   },
+   {
+    "unit": "art-101",
+    "kinds": [
+     "duty"
+    ],
+    "conditional": true,
+    "quote": "If on account of force majeure or circumstances beyond the employer's control, payment of wages on or within the time herein provided cannot be made, the employer shall pay the wages immediately after such force majeure or circumstances have ceased."
+   }
+  ]
+ },
+ {
+  "kind": "clause-duty-vs-prohibition",
+  "law": "ra386",
+  "actor": "person",
+  "verb_lemma": "be",
+  "priority": 3,
+  "rules": [
+   {
+    "unit": "art-0099",
+    "kinds": [
+     "prohibition"
+    ],
+    "conditional": true,
+    "quote": "No person shall be entitled to a legal separation who has not resided in the Philippines for one year prior to the filing of the petition, unless the cause for the legal separation has taken place within the territory of this Republic."
+   },
+   {
+    "unit": "art-1014",
+    "kinds": [
+     "duty"
+    ],
+    "conditional": true,
+    "quote": "If a person legally entitled to the estate of the deceased appears and files a claim thereto with the court within five years from the date the property was delivered to the State, such person shall be entitled to the possession of the same, or if sold, the municipality or city shall be accountable to him for such part"
+   }
+  ]
+ }
+]

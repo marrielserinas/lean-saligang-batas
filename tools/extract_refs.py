@@ -127,11 +127,29 @@ def extract(texts):
                         if law == "const1987":
                             want_sec = int(m.group(2))
                             prefix = unit.split("-sec-")[0] if "-sec-" in unit else unit
+                            # "Section 26, Article VI" / "Article VI, Section 26" cross-article cites
+                            win = text[max(0, m.start()-40):m.end()+40]
+                            ROMAN = {"I":1,"II":2,"III":3,"IV":4,"V":5,"VI":6,"VII":7,"VIII":8,"IX":9,"X":10,
+                                     "XI":11,"XII":12,"XIII":13,"XIV":14,"XV":15,"XVI":16,"XVII":17,"XVIII":18}
                             hit = None
-                            for cand in texts[law]:
-                                cm = re.match(r"(art-\d+[a-z]?)-sec-(\d+)$", cand)
-                                if cm and cand.startswith(prefix + "-sec-") and int(cm.group(2)) == want_sec:
-                                    hit = cand; break
+                            mm = re.search(r"Section\s*(\d+)\s*,?\s*Article\s+([IVX]+)\b", win) or \
+                                 re.search(r"Article\s+([IVX]+)\b[^.]{0,20}?Section\s*(\d+)", win)
+                            if mm:
+                                if mm.lastindex == 2 and mm.group(1).isdigit():
+                                    an, sn = ROMAN.get(mm.group(2)), int(mm.group(1))
+                                elif mm.lastindex == 2:
+                                    an, sn = ROMAN.get(mm.group(1)), int(mm.group(2))
+                                else:
+                                    an, sn = None, None
+                                if an:
+                                    cand = f"art-{an:02d}-sec-{sn:02d}"
+                                    if cand in texts[law]:
+                                        hit = cand
+                            if not hit:
+                                for cand in texts[law]:
+                                    cm = re.match(r"(art-\d+[a-z]?)-sec-(\d+)$", cand)
+                                    if cm and cand.startswith(prefix + "-sec-") and int(cm.group(2)) == want_sec:
+                                        hit = cand; break
                             if hit:
                                 tnum = CONST_INDEX[("const1987", hit)]
                                 ckey = hit; corr = "bare Section in Constitution read as same-article section"

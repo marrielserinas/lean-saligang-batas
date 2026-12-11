@@ -35,8 +35,8 @@ data/laws/act3815/0367-art-367.txt,act3815,art-367,act3815,section 4,,sec-4,,588
 data/laws/act3815/0367-art-367.txt,act3815,art-367,act3815,section 106,,sec-106,,895,906,section 106,medium,same-law,resolved,
 data/laws/const1987/0041-art-03-sec-12.txt,const1987,art-03-sec-12,const1987,Section 17,bare Section in Constitution read as same-article section,art-03-sec-17,,681,691,Section 17,medium,same-law,resolved,
 data/laws/const1987/0053-art-04-sec-02.txt,const1987,art-04-sec-02,const1987,Section 1,bare Section in Constitution read as same-article section,art-04-sec-01,,249,258,Section 1,medium,same-law,resolved,
-data/laws/const1987/0100-art-07-sec-10.txt,const1987,art-07-sec-10,const1987,Section 26,,art-07-sec-26,,505,515,Section 26,medium,same-law,unresolved,target number not in pilot corpus for that law
-data/laws/const1987/0100-art-07-sec-10.txt,const1987,art-07-sec-10,const1987,Section 25,,art-07-sec-25,,772,782,Section 25,medium,same-law,unresolved,target number not in pilot corpus for that law
+data/laws/const1987/0100-art-07-sec-10.txt,const1987,art-07-sec-10,const1987,Section 26,bare Section in Constitution read as same-article section,art-06-sec-26,,505,515,Section 26,medium,same-law,resolved,
+data/laws/const1987/0100-art-07-sec-10.txt,const1987,art-07-sec-10,const1987,Section 25,bare Section in Constitution read as same-article section,art-06-sec-25,,772,782,Section 25,medium,same-law,resolved,
 data/laws/const1987/0115-art-08-sec-02.txt,const1987,art-08-sec-02,const1987,Section 5,bare Section in Constitution read as same-article section,art-08-sec-05,,199,208,Section 5,medium,same-law,resolved,
 data/laws/const1987/0171-art-10-sec-11.txt,const1987,art-10-sec-11,const1987,Section 10,bare Section in Constitution read as same-article section,art-10-sec-10,,130,140,Section 10,medium,same-law,resolved,
 data/laws/const1987/0279-art-17-sec-04.txt,const1987,art-17-sec-04,const1987,Section 1,bare Section in Constitution read as same-article section,art-17-sec-01,,69,78,Section 1,medium,same-law,resolved,

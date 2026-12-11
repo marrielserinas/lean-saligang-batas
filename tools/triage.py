@@ -74,6 +74,7 @@ def build_candidates():
                  DATA / "defects" / "definition-cycles.json",
                  DATA / "defects" / "contradiction-candidates.json",
                  DATA / "defects" / "contradiction-candidates-2.json",
+                 DATA / "defects" / "contradiction-candidates-v2.json",
                  DATA / "defects" / "fullcorpus-candidates.json",
                  DATA / "defects" / "hand-audit-candidates.json"]
     _sem_seen = set()
@@ -110,7 +111,13 @@ def build_candidates():
                 if not (ROOT / src).exists(): continue
             text = (ROOT / src).read_text(encoding="utf-8", errors="replace")
             q = sc.get("quote") or sc.get("verb") or ""
-            bi = text.encode("utf-8").find(q.encode("utf-8"))
+            if not q:
+                # typed-v2 candidates: key by actor|verb (or term), span from first rule quote
+                q = f"{sc.get('actor') or sc.get('term') or ''}|{sc.get('verb_lemma') or ''}"
+                find_src = ((sc.get("rules") or [{}])[0].get("quote") or "")[:80]
+            else:
+                find_src = q
+            bi = text.encode("utf-8").find(find_src.encode("utf-8")) if find_src else 0
             if bi < 0:
                 li = text.lower().find(q.lower())
                 if li < 0:

@@ -1,8 +1,8 @@
 {
- "candidates": 580,
+ "candidates": 583,
  "by_kind": {
   "reference": 16,
-  "semantic": 223,
+  "semantic": 226,
   "census": 3,
   "witness-disagreement": 338
  },
@@ -10,13 +10,13 @@
   "corpus_gap": 5,
   "extractor_error": 1,
   "possible_drafting_error": 8,
-  "unclear": 566
+  "unclear": 569
  },
  "by_status": {
   "corpus_gap": 436,
-  "extractor_error": 119,
+  "extractor_error": 122,
   "confirmed_defect": 25
  },
- "verification_records": 560,
+ "verification_records": 563,
  "note": "status writable only by apply_decisions (verification gate); triage never confirms"
 }

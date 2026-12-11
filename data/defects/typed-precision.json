@@ -1,0 +1,15 @@
+{
+ "matcher": "typed v2 (law+canonical actor+verb lemma+object head; unconditional priority P1)",
+ "candidates_read": 19,
+ "genuine_confirmed": 0,
+ "precision": 0.0,
+ "false_pair_reasons": {
+  "generic-verb/actor junk grouping (act3815 penalty sentences)": 6,
+  "complementary conditions/objects": 5,
+  "title-scoped definitions": 4,
+  "same-item definition split (means+includes)": 2,
+  "different taxes/duties sharing verb phrase": 2
+ },
+ "date": "2026-12-11",
+ "read_by": "agent (model) \u2014 owner-instructed self-verification 2026-12-11"
+}

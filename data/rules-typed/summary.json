@@ -1,23 +1,31 @@
 {
  "per_law_rules": {
-  "ra386": 1785,
-  "pd442": 550,
-  "act3815": 710,
-  "ra7160": 1116,
-  "eo292": 1658,
-  "eo209": 295,
-  "rules": 1476
+  "ra386": 2842,
+  "pd442": 884,
+  "act3815": 830,
+  "ra7160": 1895,
+  "eo292": 2606,
+  "eo209": 514,
+  "rules": 2530,
+  "const1987": 715
  },
- "total_rules": 7590,
+ "total_rules": 12816,
  "kinds": {
-  "duty": 4224,
-  "permission": 2746,
-  "penalty": 627,
-  "prohibition": 247,
-  "definition": 102
+  "duty": 8645,
+  "permission": 3101,
+  "prohibition": 842,
+  "penalty": 657,
+  "definition": 142
  },
- "contradiction_candidates": 2,
+ "candidates": 19,
  "candidate_kinds": {
-  "typed-duty-vs-prohibition": 2
+  "clause-duty-vs-prohibition": 4,
+  "clause-conflicting-definition": 6,
+  "clause-same-duty-two-figures": 9
+ },
+ "candidate_priorities": {
+  "1": 1,
+  "2": 15,
+  "3": 3
  }
 }

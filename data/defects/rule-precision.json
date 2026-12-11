@@ -1,0 +1,30 @@
+{
+ "functions": {
+  "figure": {
+   "passed": 26,
+   "total": 31,
+   "rate": 0.8387096774193549
+  },
+  "spelled": {
+   "passed": 1,
+   "total": 6,
+   "rate": 0.16666666666666666
+  },
+  "numeral": {
+   "passed": 5,
+   "total": 6,
+   "rate": 0.8333333333333334
+  },
+  "polarity": {
+   "passed": 4,
+   "total": 4,
+   "rate": 1.0
+  },
+  "range": {
+   "passed": 1,
+   "total": 3,
+   "rate": 0.3333333333333333
+  }
+ },
+ "note": "golden cases from waves 1-3 judged candidates (decisions.json); synthetic range cases labeled synthetic in test names"
+}
