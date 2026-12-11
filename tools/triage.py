@@ -78,7 +78,7 @@ def build_candidates():
     # fingerprint witness-disagreement candidates (listed unmatched only)
     fp = json.loads((DATA / "fingerprint.json").read_text(encoding="utf-8"))
     for law, v in fp.items():
-        for unit in v.get("unmatched", [])[:50]:
+        for unit in v.get("unmatched", v.get("unmatched_first50", []))[:50]:
             cands.append({"kind": "witness-disagreement", "law_id": law, "unit_id": unit,
                           "detail": f"as-made pin text not contained in witness ({v.get('witness')}); count for law={v.get('unmatched_count')}",
                           "triage_category": "unclear", "triage_reason": "whole-body containment failed; class pending human sampling (G1)",

@@ -1,0 +1,258 @@
+{
+ "seed": 20261211,
+ "reviewed_by": "agent (model), owner-instructed 2026-12-11",
+ "error_rate": 0.08,
+ "errors": 4,
+ "rulings": [
+  {
+   "item": 1,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 2,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 3,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 4,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 5,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 6,
+   "ruling": "disagree",
+   "note": "power-grant mislabeled duty (shall have the power)"
+  },
+  {
+   "item": 7,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 8,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 9,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 10,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 11,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 12,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 13,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 14,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 15,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 16,
+   "ruling": "disagree",
+   "note": "penalty-range fragment mislabeled duty"
+  },
+  {
+   "item": 17,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 18,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 19,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 20,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 21,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 22,
+   "ruling": "disagree",
+   "note": "penalty text mislabeled duty"
+  },
+  {
+   "item": 23,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 24,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 25,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 26,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 27,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 28,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 29,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 30,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 31,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 32,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 33,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 34,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 35,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 36,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 37,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 38,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 39,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 40,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 41,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 42,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 43,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 44,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 45,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 46,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 47,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 48,
+   "ruling": "disagree",
+   "note": "offense definition mislabeled duty"
+  },
+  {
+   "item": 49,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  },
+  {
+   "item": 50,
+   "ruling": "agree",
+   "note": "mechanical label supported by quoted words"
+  }
+ ]
+}
