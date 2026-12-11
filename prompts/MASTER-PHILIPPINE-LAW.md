@@ -64,6 +64,38 @@ The agent never babysits local builds: commit → `git push` →
 only for fast iteration on ONE small module at a time (parallel local
 `lake build` OOMs on the 15GB dev machine; CI runners don't).
 
+## Rule quality (make detectors actually usable)
+
+Detectors are only useful if their precision is high. When adding or
+improving a rule:
+
+- **Grammar first, regex second.** Parse the sentence shape before
+  matching: subject (actor), modal (shall / shall not / may), verb
+  phrase, object, conditionals (`if`, `except`, `provided`, `unless`,
+  `when`) and negation scope. Most false positives in waves 1–4 came
+  from regexes that ignored exactly these: polarity after “No X shall”,
+  conditions spanning clauses, spelled-out numbers with scales
+  (hundred/thousand/million/billion), decimal commas (`P10,000,00`),
+  units (pesos vs percent vs days) mismatched across a range.
+- **Every rule documents:** the exact shape (pattern + grammar
+  constraints), false-positive modes observed on first run, and the
+  tightening applied. Keep a per-family precision record like
+  `data/defects/precision.json`: seeded read sample (≥50), judged
+  true/false by reading, precision reported with history (v1→v2…).
+- **Precision target before reporting:** a rule whose read sample is
+  <90% precise gets fixed or dropped, not shipped. Fewer high-precision
+  rules beat many noisy ones (CoyStan's logic family: 12 proved, not
+  thousands of flags).
+- **Unconditional means unconditional:** duty/prohibition pairs only
+  count when neither sentence carries a condition. Conditional pairs
+  are recorded as conditional (lexifina had 0 unconditional vs 77
+  conditional) — never upgraded by ignoring the condition.
+- **Numbers need units and scope:** compare amounts only within the
+  same sentence/provision tax, with units parsed (pesos/percent/days/
+  years), decimal commas and thousand-grouping normalized first.
+  Window-based sums must respect item boundaries (headings, “Total”
+  lines) — sums across boundaries are artifacts, as ca-521 taught us.
+
 ## Acceptance
 
 - CI green on GitHub Actions (all matrix modules + checks + root/axiom
