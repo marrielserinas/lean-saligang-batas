@@ -1,0 +1,8 @@
+{
+ "method": "seeded (seed=20261211) sample of 50 machine-resolved references; agent read each matched_text in 320-char context and judged true-citation or not (precision sample); recall estimated from 8-provision manual scan (see precision-recall-notes in STATUS)",
+ "sample_n": 50,
+ "true_citations": 7,
+ "precision": 0.14,
+ "judged_by": "agent (model) 2026-12-11",
+ "date": "2026-12-11"
+}

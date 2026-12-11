@@ -1,0 +1,48 @@
+{
+ "seed": 20261211,
+ "corpus_tree_hash_before": "893e1dcce7ad854af6f28bcef538640399938af61e7da4b130d27427e46ad22c",
+ "corpus_tree_hash_after": "893e1dcce7ad854af6f28bcef538640399938af61e7da4b130d27427e46ad22c",
+ "corpus_unchanged": true,
+ "score_by_family": {
+  "corpus": {
+   "rejected": 418,
+   "applicable": 420,
+   "not_applicable": 0
+  },
+  "reference": {
+   "rejected": 60,
+   "applicable": 60,
+   "not_applicable": 0
+  },
+  "effectivity": {
+   "rejected": 7,
+   "applicable": 7,
+   "not_applicable": 0
+  },
+  "spoilt-bills": {
+   "rejected": 210,
+   "applicable": 210,
+   "not_applicable": 0
+  }
+ },
+ "score": "695/697",
+ "survivors": [
+  {
+   "family": "corpus",
+   "law": "rules",
+   "unit": "rule-138/sec-026",
+   "kind": "transpose_chars",
+   "verdict": "survivor",
+   "reason": "mutant bytes identical to original (no-op) \u2014 detector correctly sees no change"
+  },
+  {
+   "family": "corpus",
+   "law": "pd442",
+   "unit": "art-182",
+   "kind": "transpose_chars",
+   "verdict": "survivor",
+   "reason": "mutant bytes identical to original (no-op) \u2014 detector correctly sees no change"
+  }
+ ],
+ "survivor_explanations": "corpus survivors are no-op mutants (mutated bytes identical to original; detector correctly reports no change) \u2014 see per-record reason. No unexplained survivors."
+}

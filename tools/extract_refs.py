@@ -80,6 +80,17 @@ def extract(texts):
                     s, e = len(text[:m.start()].encode("utf-8")), len(text[:m.end()].encode("utf-8"))
                     if s == 0:
                         continue  # provision's own heading, not a citation
+                    if pid == "same-law":
+                        # provision heading inside lumped files (e.g. eo292 sec-071):
+                        # "Section 54. Standard Costs. - ..." / Civil "SECTION 2.—Title"
+                        after = text[m.end():m.end() + 180]
+                        if re.match(r"\s*\.\s+[A-Z][^.\n]{1,120}\.\s*[-—–]", after):
+                            continue
+                        if re.match(r"\s*\.?\s*[-—–]\s*[A-Z]", after):
+                            continue
+                        before = text[max(0, m.start() - 16):m.start()]
+                        if re.search(r"\([\dna,\s]+\)\s*$", before) and re.match(r"\s*\.\s+[A-Z]", after):
+                            continue  # "(n) ART. 141. ..." / "(167a) Section 7. ..." headings
                     if any(not (e <= cs or s >= ce) for cs, ce in claimed):
                         continue
                     claimed.append((s, e))

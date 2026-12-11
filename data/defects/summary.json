@@ -1,0 +1,22 @@
+{
+ "candidates": 169,
+ "by_kind": {
+  "reference": 16,
+  "census": 3,
+  "witness-disagreement": 150
+ },
+ "by_triage": {
+  "corpus_gap": 5,
+  "extractor_error": 1,
+  "possible_drafting_error": 8,
+  "unclear": 155
+ },
+ "by_status": {
+  "corpus_gap": 7,
+  "extractor_error": 2,
+  "confirmed_defect": 2,
+  "unverified": 158
+ },
+ "verification_records": 10,
+ "note": "status writable only by apply_decisions (verification gate); triage never confirms"
+}

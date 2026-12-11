@@ -1,0 +1,29 @@
+{
+ "method": "seeded (seed=20261211) sample of 50 machine-resolved references; agent read each matched_text in 320-char context and judged true-citation or not (precision sample); recall estimated from 8-provision manual scan (see precision-recall-notes in STATUS)",
+ "sample_n": 50,
+ "true_citations": 49,
+ "precision": 0.98,
+ "judged_by": "agent (model) 2026-12-11",
+ "date": "2026-12-11",
+ "history": {
+  "v1_before_heading_fix": "7/50=0.14",
+  "v2_after_heading_fix_1": "36/50=0.72",
+  "v3_partial_read": "headings still ~40% false in first 25 (dot-dash + SECTION subheads); fix applied, not recorded as full sample",
+  "v4_final": "49/50=0.98 (1 misattributed target: ra7160 sec-534 Section 52 of PD 704 read as same-law)"
+ },
+ "false_positive_mode": "provision headings inside lumped pin files (eo292 sec-071/sec-051) and Civil Code SECTION sub-headings; fixed by heading-skip rules in extract_refs.py",
+ "recall_estimate": {
+  "method": "seeded (seed=777) full read of 8 provisions for citation-like strings; plus miss-mode census from ~150 contexts read during precision rounds",
+  "sample_provisions": 8,
+  "citations_present_in_sample": 1,
+  "found_in_sample": 1,
+  "known_missed_forms": [
+   "plural Sections/Articles lists (sections 15 and 25)",
+   "ranges (articles 2239 to 2251)",
+   "multi-cite lists (Sections 2, 16 and 29 of PD 704)",
+   "misattributed same-law reads where a trailing of <other instrument> follows"
+  ],
+  "estimate": "singular-form citation recall high (sample 1/1); overall recall < 1 by the missed forms above \u2014 not quantified beyond this census",
+  "date": "2026-12-11"
+ }
+}
