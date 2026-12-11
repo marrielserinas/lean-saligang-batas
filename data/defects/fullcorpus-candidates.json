@@ -1,0 +1,848 @@
+[
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ca-521",
+  "unit": "sec-001",
+  "file": "ca\\1940\\521\\sec-001.md",
+  "quote": "Total 1,372,700.00",
+  "stated_total": 1372700.0,
+  "listed_sum": 2691140.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ca-521",
+  "unit": "sec-001",
+  "file": "ca\\1940\\521\\sec-001.md",
+  "quote": "Total 88,440.00",
+  "stated_total": 88440.0,
+  "listed_sum": 2742740.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ca-521",
+  "unit": "sec-001",
+  "file": "ca\\1940\\521\\sec-001.md",
+  "quote": "Total 500,000.00",
+  "stated_total": 500000.0,
+  "listed_sum": 2847140.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ca-521",
+  "unit": "sec-001",
+  "file": "ca\\1940\\521\\sec-001.md",
+  "quote": "Total for the Department of Agriculture and Commerce P2,841,740.00",
+  "stated_total": 2841740.0,
+  "listed_sum": 2847140.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-411",
+  "unit": "sec-001",
+  "file": "ra\\1949\\411\\sec-001.md",
+  "quote": "Total P300,000.00",
+  "stated_total": 300000.0,
+  "listed_sum": 34468.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-461",
+  "unit": "sec-001",
+  "file": "ra\\1950\\461\\sec-001.md",
+  "quote": "Total P285,100.00",
+  "stated_total": 285100.0,
+  "listed_sum": 11328546.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-573",
+  "unit": "sec-008",
+  "file": "ra\\1950\\573\\sec-008.md",
+  "quote": "Total for compensation for death and disability P3,139,700.00",
+  "stated_total": 3139700.0,
+  "listed_sum": 10596000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-573",
+  "unit": "sec-008",
+  "file": "ra\\1950\\573\\sec-008.md",
+  "quote": "Total for sundry expenses P1,637,700.00",
+  "stated_total": 1637700.0,
+  "listed_sum": 22181400.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "eo-376-1950",
+  "unit": "sec-002",
+  "file": "eo\\1950\\376\\sec-002.md",
+  "quote": "Total ?3,250.00",
+  "stated_total": 3250.0,
+  "listed_sum": 145010.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-1884",
+  "unit": "sec-004",
+  "file": "ra\\1957\\1884\\sec-004.md",
+  "quote": "lion six hundred forty-five thousand one hundred ninety-three pesos (P5,645,193.00)",
+  "words_value": 645193,
+  "numeral_value": 5645193.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-3136",
+  "unit": "sec-001",
+  "file": "ra\\1961\\3136\\sec-001.md",
+  "quote": "nine hundred thirty-nine thousand eight hundred thirty-eight pesos (P32,939,838)",
+  "words_value": 939838,
+  "numeral_value": 32939838.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-3136",
+  "unit": "sec-001",
+  "file": "ra\\1961\\3136\\sec-001.md",
+  "quote": "n two hundred eighty-nine thousand eight hundred thirty-eight pesos (P34,289,838)",
+  "words_value": 289838,
+  "numeral_value": 34289838.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-5186",
+  "unit": "sec-015",
+  "file": "ra\\1967\\5186\\sec-015.md",
+  "quote": "he Chairman shall receive an annual salary of fifty, thousand pesos (P50,000.00)",
+  "words_value": 1000,
+  "numeral_value": 50000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-5517",
+  "unit": "sec-001",
+  "file": "ra\\1969\\5517\\sec-001.md",
+  "quote": "sary to pay depositors, in amounts not exceeding Ten thousand pesos (P10,000,00)",
+  "words_value": 10000,
+  "numeral_value": 1000000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-6366",
+  "unit": "sec-003",
+  "file": "ra\\1971\\6366\\sec-003.md",
+  "quote": "Total P489,732,158.00",
+  "stated_total": 489732158.0,
+  "listed_sum": 295782500.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-6a",
+  "unit": "sec-008",
+  "file": "pd\\1972\\6a\\sec-008.md",
+  "quote": "ns Development Fund in an amount of not less than ten million pesos (P10,000,00)",
+  "words_value": 10000000,
+  "numeral_value": 1000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-6613",
+  "unit": "sec-005",
+  "file": "ra\\1972\\6613\\sec-005.md",
+  "quote": "appropriated, and an additional appropriation of ten million pesos (P10,000,000,00)",
+  "words_value": 10000000,
+  "numeral_value": 1000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-257",
+  "unit": "sec-003",
+  "file": "pd\\1973\\257\\sec-003.md",
+  "quote": "ion one hundred ninety-eight thousand and three hundred sixty pesos (P2,198,360.00)",
+  "words_value": 198360,
+  "numeral_value": 2198360.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-396",
+  "unit": "sec-001",
+  "file": "pd\\1974\\396\\sec-001.md",
+  "quote": "n million one hundred forty-seven thousand four hundred forty pesos (P7,147,440)",
+  "words_value": 1147440,
+  "numeral_value": 7147440.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-398",
+  "unit": "sec-002",
+  "file": "pd\\1974\\398\\sec-002.md",
+  "quote": "The sum of Nine Hundred Thousand Pesos (P9,000)",
+  "words_value": 900000,
+  "numeral_value": 9000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-442",
+  "unit": "art-199",
+  "file": "pd\\1974\\442\\art-199.md",
+  "quote": "His income benefit shall not be less than twenty-six pesos (726)",
+  "words_value": 26,
+  "numeral_value": 726.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-741",
+  "unit": "sec-003",
+  "file": "pd\\1975\\741\\sec-003.md",
+  "quote": "The sum of forty million, five hundred thousand pesos (P40,500,000.00)",
+  "words_value": 500000,
+  "numeral_value": 40500000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-741",
+  "unit": "sec-003",
+  "file": "pd\\1975\\741\\sec-003.md",
+  "quote": "or a total of Fifty-four million, three hundred ten thousand pesos (P54,310,000.00)",
+  "words_value": 310000,
+  "numeral_value": 54310000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "pd-741",
+  "unit": "sec-003",
+  "file": "pd\\1975\\741\\sec-003.md",
+  "quote": "total of Fifty-four million, three hundred ten thousand pesos (P54,310,000.00",
+  "stated_total": 54310000.0,
+  "listed_sum": 341195211.29
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1074",
+  "unit": "sec-005",
+  "file": "pd\\1977\\1074\\sec-005.md",
+  "quote": "to the private sector, provided that at least TWENTY MILLION PESOS (P20,000,000,00)",
+  "words_value": 20000000,
+  "numeral_value": 2000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1074",
+  "unit": "sec-005",
+  "file": "pd\\1977\\1074\\sec-005.md",
+  "quote": "For this purpose, the sum of THIRTY MILLION PESOS (P30,000,000,00)",
+  "words_value": 30000000,
+  "numeral_value": 3000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1319",
+  "unit": "sec-008",
+  "file": "pd\\1978\\1319\\sec-008.md",
+  "quote": "ished by a fine in the amount of not more than fifty thousand pesos (P50,00)",
+  "words_value": 50000,
+  "numeral_value": 5000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1406",
+  "unit": "sec-002",
+  "file": "pd\\1978\\1406\\sec-002.md",
+  "quote": "The sun of Fifty Million, Eight Hundred Twenty-Four Thousand Pesos (P50,824,000.00)",
+  "words_value": 824000,
+  "numeral_value": 50824000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1406",
+  "unit": "sec-007",
+  "file": "pd\\1978\\1406\\sec-007.md",
+  "quote": "riated the sum of Thirty-Three Million, Five Hundred Thousand Pesos (P33,500,000.00)",
+  "words_value": 500000,
+  "numeral_value": 33500000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1605",
+  "unit": "sec-002",
+  "file": "pd\\1978\\1605\\sec-002.md",
+  "quote": "hfares in Metropolitan Manila shall pay a fine of two hundred pesos (P200,00)",
+  "words_value": 200,
+  "numeral_value": 20000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1606",
+  "unit": "sec-014",
+  "file": "pd\\1978\\1606\\sec-014.md",
+  "quote": "re is hereby immediately appropriated the sum of Five Million Pesos (P5,000.00)",
+  "words_value": 5000000,
+  "numeral_value": 5000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1631",
+  "unit": "sec-007",
+  "file": "pd\\1979\\1631\\sec-007.md",
+  "quote": "The amount of ten million pesos (P10,000.00)",
+  "words_value": 10000000,
+  "numeral_value": 10000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1648",
+  "unit": "sec-007",
+  "file": "pd\\1979\\1648\\sec-007.md",
+  "quote": "The Company shall have a capital stock of Ten Billion Pesos (P10,000,000.00)",
+  "words_value": 10000000000,
+  "numeral_value": 10000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1703",
+  "unit": "sec-020",
+  "file": "pd\\1980\\1703\\sec-020.md",
+  "quote": "al Treasury not otherwise appropriated the sum of Two Million Pesos (P2,000,000,00)",
+  "words_value": 2000000,
+  "numeral_value": 200000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-1722",
+  "unit": "sec-014",
+  "file": "pd\\1980\\1722\\sec-014.md",
+  "quote": "The amount of Fifty Million Pesos (P50,000.00)",
+  "words_value": 50000000,
+  "numeral_value": 50000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "eo-866-1983",
+  "unit": "sec-011",
+  "file": "eo\\1983\\866\\sec-011.md",
+  "quote": "The amount of Three Hundred Million Pesos (P300,00,000)",
+  "words_value": 300000000,
+  "numeral_value": 30000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "eo-903-1983",
+  "unit": "sec-010",
+  "file": "eo\\1983\\903\\sec-010.md",
+  "quote": "by the National Government shall be Two and One Half Billion Pesos (P2,500,000,000.00)",
+  "words_value": 1000000000,
+  "numeral_value": 2500000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "pd-2030",
+  "unit": "sec-010",
+  "file": "pd\\1986\\2030\\sec-010.md",
+  "quote": "ees or his alternate shall receive a per diem of one thousand pesos (P10,000.00)",
+  "words_value": 1000,
+  "numeral_value": 10000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "eo-250-1987",
+  "unit": "sec-004",
+  "file": "eo\\1987\\250\\sec-004.md",
+  "quote": "loss or destruction of every finger or toe, TWO HUNDRER FIFTY PESOS ( P 250.00)",
+  "words_value": 50,
+  "numeral_value": 250.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "eo-250-1987",
+  "unit": "sec-005",
+  "file": "eo\\1987\\250\\sec-005.md",
+  "quote": "of sense of hearing in both ears, TWO THOUSAND FIVE THOUSAND PESOS ( P 2,500.00)",
+  "words_value": 7000,
+  "numeral_value": 2500.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-6675",
+  "unit": "sec-012",
+  "file": "ra\\1988\\6675\\sec-012.md",
+  "quote": "but not exceeding ten thousand pesos (P1,000.00)",
+  "words_value": 10000,
+  "numeral_value": 1000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-6727",
+  "unit": "sec-004",
+  "file": "ra\\1989\\6727\\sec-004.md",
+  "quote": "The increase of twenty-five pesos (P 20.00)",
+  "words_value": 25,
+  "numeral_value": 20.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-7657",
+  "unit": "sec-001",
+  "file": "ra\\1993\\7657\\sec-001.md",
+  "quote": "Three and a half billion pesos (P3,500,000,000)",
+  "words_value": 1000000000,
+  "numeral_value": 3500000000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-7696",
+  "unit": "sec-003",
+  "file": "ra\\1994\\7696\\sec-003.md",
+  "quote": "total old-age pension shall be at least Five thousand pesos (P5,000.00",
+  "stated_total": 5000.0,
+  "listed_sum": 2500.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-7942",
+  "unit": "sec-109",
+  "file": "ra\\1995\\7942\\sec-109.md",
+  "quote": "the appropriate court, by a fine not exceeding Five thousand pesos (P15,000.00)",
+  "words_value": 5000,
+  "numeral_value": 15000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9267",
+  "unit": "sec-039",
+  "file": "ra\\2004\\9267\\sec-039.md",
+  "quote": "d shall have a minimum initial paid-up capital of Two billion pesos (P2,000,000.00)",
+  "words_value": 2000000000,
+  "numeral_value": 2000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9304",
+  "unit": "sec-017",
+  "file": "ra\\2004\\9304\\sec-017.md",
+  "quote": "ven million six hundred sixty thousand one hundred twenty-two pesos (7,660,122.00)",
+  "words_value": 1660122,
+  "numeral_value": 7660122.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "eo-405-2005",
+  "unit": "text",
+  "file": "eo\\2005\\405\\text.md",
+  "quote": "Ten Million Pesos (P10,000,000,00)",
+  "words_value": 10000000,
+  "numeral_value": 1000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9483",
+  "unit": "sec-020",
+  "file": "ra\\2007\\9483\\sec-020.md",
+  "quote": "but not more than Ten million pesos (P10,0000,000.00)",
+  "words_value": 10000000,
+  "numeral_value": 100000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9501",
+  "unit": "sec-016",
+  "file": "ra\\2008\\9501\\sec-016.md",
+  "quote": "The initial capital of One billion pesos (10,000,000,000.00)",
+  "words_value": 1000000000,
+  "numeral_value": 10000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9520",
+  "unit": "sec-005",
+  "file": "ra\\2009\\9520\\sec-005.md",
+  "quote": "d reserves and undivided net savings of more than ten million pesos (P10,000,000,00)",
+  "words_value": 10000000,
+  "numeral_value": 1000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9520",
+  "unit": "sec-021",
+  "file": "ra\\2009\\9520\\sec-021.md",
+  "quote": "year and a fine of not less than one thousand pesos (P1,000,00)",
+  "words_value": 1000,
+  "numeral_value": 100000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9829",
+  "unit": "sec-018",
+  "file": "ra\\2009\\9829\\sec-018.md",
+  "quote": "A fine of One hundred thousand pesos (P100,000,000.00)",
+  "words_value": 100000,
+  "numeral_value": 100000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9775",
+  "unit": "sec-015",
+  "file": "ra\\2009\\9775\\sec-015.md",
+  "quote": "but not more than Three hundred thousand pesos (Php3000,000.00)",
+  "words_value": 300000,
+  "numeral_value": 3000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-10142",
+  "unit": "sec-091",
+  "file": "ra\\2010\\10142\\sec-091.md",
+  "quote": "the aggregate of whose claims is at least either One million pesos (Php1,000,000,00)",
+  "words_value": 1000000,
+  "numeral_value": 100000000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-10607",
+  "unit": "text",
+  "file": "ra\\2013\\10607\\text.md",
+  "quote": "total assets of more than One hundred thousand pesos (P100,000.00",
+  "stated_total": 100000.0,
+  "listed_sum": 6120.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-10652",
+  "unit": "sec-001",
+  "file": "ra\\2014\\10652\\sec-001.md",
+  "quote": "n four hundred sixty-seven million six hundred eight thousand pesos (P22,467,608,000)",
+  "words_value": 467608000,
+  "numeral_value": 22467608000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-10652",
+  "unit": "sec-002",
+  "file": "ra\\2014\\10652\\sec-002.md",
+  "quote": "n four hundred sixty-seven million six hundred eight thousand pesos (P22,467,608,000)",
+  "words_value": 467608000,
+  "numeral_value": 22467608000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-10923",
+  "unit": "sec-006",
+  "file": "ra\\2016\\10923\\sec-006.md",
+  "quote": "e hundred thirty-six million one hundred twenty-nine thousand pesos (P936,129,000)",
+  "words_value": 136129000,
+  "numeral_value": 936129000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-10923",
+  "unit": "sec-006",
+  "file": "ra\\2016\\10923\\sec-006.md",
+  "quote": "hundred ninety-four million two hundred forty-three thousand pesos (P5,994,243,000)",
+  "words_value": 194243000,
+  "numeral_value": 5994243000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11214",
+  "unit": "sec-011",
+  "file": "ra\\2019\\11214\\sec-011.md",
+  "quote": "of the PSTC, the amount of Three billion five hundred million pesos (P3,500,000.00)",
+  "words_value": 3500000000,
+  "numeral_value": 3500000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11213",
+  "unit": "sec-023",
+  "file": "ra\\2019\\11213\\sec-023.md",
+  "quote": "An amount equivalent to Five hundred million pesos (P5,000,000.00)",
+  "words_value": 500000000,
+  "numeral_value": 5000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11494",
+  "unit": "sec-010",
+  "file": "ra\\2020\\11494\\sec-010.md",
+  "quote": "illion four hundred seventy-two million five hundred thousand pesos (P39,472,500 )",
+  "words_value": 472500000,
+  "numeral_value": 39472500.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11494",
+  "unit": "sec-010",
+  "file": "ra\\2020\\11494\\sec-010.md",
+  "quote": "illion four hundred seventy-two million five hundred thousand pesos (P18,472,500,000.00)",
+  "words_value": 472500000,
+  "numeral_value": 18472500000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11494",
+  "unit": "sec-010",
+  "file": "ra\\2020\\11494\\sec-010.md",
+  "quote": "n five hundred twenty-seven million and five hundred thousand pesos (P25,527,500,000.00)",
+  "words_value": 527500000,
+  "numeral_value": 25527500000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11524",
+  "unit": "sec-009",
+  "file": "ra\\2021\\11524\\sec-009.md",
+  "quote": "lopment Plan the PCA shall have an allocation of Five million pesos (P5,000,000,000.00)",
+  "words_value": 5000000,
+  "numeral_value": 5000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11539",
+  "unit": "sec-018",
+  "file": "ra\\2021\\11539\\sec-018.md",
+  "quote": "ort to Congress shall be penalized with a fine of One million pesos (P1,000,000,000.00)",
+  "words_value": 1000000,
+  "numeral_value": 1000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11967",
+  "unit": "sec-029",
+  "file": "ra\\2023\\11967\\sec-029.md",
+  "quote": "A fine ranging from Five hundred thousand pesos (P600,000.00)",
+  "words_value": 500000,
+  "numeral_value": 600000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11967",
+  "unit": "sec-029",
+  "file": "ra\\2023\\11967\\sec-029.md",
+  "quote": "A fine not less than One hundred thousand pesos (P100.00)",
+  "words_value": 100000,
+  "numeral_value": 100.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11967",
+  "unit": "sec-029",
+  "file": "ra\\2023\\11967\\sec-029.md",
+  "quote": "to Ten thousand pesos (P50,000.00)",
+  "words_value": 10000,
+  "numeral_value": 50000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-12066",
+  "unit": "sec-001",
+  "file": "ra\\2024\\12066\\sec-001.md",
+  "quote": "and with total assets not exceeding One hundred million pesos (P1,000,000,000)",
+  "words_value": 100000000,
+  "numeral_value": 1000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-12216",
+  "unit": "sec-005",
+  "file": "ra\\2025\\12216\\sec-005.md",
+  "quote": "The balance of the Five billion pesos (P5,000,000,00)",
+  "words_value": 5000000000,
+  "numeral_value": 500000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-12308",
+  "unit": "sec-029",
+  "file": "ra\\2025\\12308\\sec-029.md",
+  "quote": "There hundred million pesos (P300,000,000.00)",
+  "words_value": 100000000,
+  "numeral_value": 300000000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-425",
+  "unit": "sec-001",
+  "file": "ra\\1949\\425\\sec-001.md",
+  "quote": "Total for the General Auditing Office P31,830.00",
+  "stated_total": 31830.0,
+  "listed_sum": 42556793.58
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-628",
+  "unit": "sec-001",
+  "file": "ra\\1950\\628\\sec-001.md",
+  "quote": "Total for the Department of Health P300,000.00",
+  "stated_total": 300000.0,
+  "listed_sum": 361243.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-628",
+  "unit": "sec-001",
+  "file": "ra\\1950\\628\\sec-001.md",
+  "quote": "Total for Ordinary Expenditures P755,850.00",
+  "stated_total": 755850.0,
+  "listed_sum": 661243.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-628",
+  "unit": "sec-001",
+  "file": "ra\\1950\\628\\sec-001.md",
+  "quote": "Total P10,000,000.00",
+  "stated_total": 10000000.0,
+  "listed_sum": 21417093.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-628",
+  "unit": "sec-001",
+  "file": "ra\\1950\\628\\sec-001.md",
+  "quote": "Total for Extraordinary Expenditures P12,480,000.00",
+  "stated_total": 12480000.0,
+  "listed_sum": 43867093.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-628",
+  "unit": "sec-001",
+  "file": "ra\\1950\\628\\sec-001.md",
+  "quote": "Total for Ordinary and Extraordinary Expenditures P13,235,850.00",
+  "stated_total": 13235850.0,
+  "listed_sum": 56317093.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-7305",
+  "unit": "sec-038",
+  "file": "ra\\1992\\7305\\sec-038.md",
+  "quote": "ine hundred forty-six million six hundred sixty-four thousand pesos (P946,664,000.00)",
+  "words_value": 146664000,
+  "numeral_value": 946664000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9007",
+  "unit": "sec-001",
+  "file": "ra\\2001\\9007\\sec-001.md",
+  "quote": "n four hundred fifty million two hundred sixty-eight thousand pesos (P2,450,268,000)",
+  "words_value": 450268000,
+  "numeral_value": 2450268000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9007",
+  "unit": "sec-001",
+  "file": "ra\\2001\\9007\\sec-001.md",
+  "quote": "three hundred forty million two hundred eighty-seven thousand pesos (P1,340,287,000)",
+  "words_value": 340287000,
+  "numeral_value": 1340287000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9007",
+  "unit": "sec-001",
+  "file": "ra\\2001\\9007\\sec-001.md",
+  "quote": "ion one hundred nine million nine hundred eighty-one thousand pesos (P1,109,981,000)",
+  "words_value": 109981000,
+  "numeral_value": 1109981000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9211",
+  "unit": "sec-032",
+  "file": "ra\\2003\\9211\\sec-032.md",
+  "quote": "an imprisonment of not less than Five thousand Five thousand pesos (Php5,000.00)",
+  "words_value": 10000,
+  "numeral_value": 5000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9358",
+  "unit": "sec-001",
+  "file": "ra\\2006\\9358\\sec-001.md",
+  "quote": "hundred twenty-six million five hundred twenty-four thousand pesos (P 46,426,524,000.00)",
+  "words_value": 126524000,
+  "numeral_value": 46426524000.0
+ },
+ {
+  "kind": "fullcorpus-sum-vs-total",
+  "law": "ra-9358",
+  "unit": "sec-001",
+  "file": "ra\\2006\\9358\\sec-001.md",
+  "quote": "Total P 46,426,524,000.00",
+  "stated_total": 46426524000.0,
+  "listed_sum": 23692403000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9359",
+  "unit": "sec-002",
+  "file": "ra\\2006\\9359\\sec-002.md",
+  "quote": "n of Overseas Filipino Workers in the amount of Fifty million pesos (P50,000,000,00)",
+  "words_value": 50000000,
+  "numeral_value": 5000000000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-9525",
+  "unit": "sec-001",
+  "file": "ra\\2009\\9525\\sec-001.md",
+  "quote": "llion three hundred one million seven hundred ninety thousand pesos (P11,301,790,000.00)",
+  "words_value": 301790000,
+  "numeral_value": 11301790000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-10822",
+  "unit": "sec-018",
+  "file": "ra\\2016\\10822\\sec-018.md",
+  "quote": "hundred pesos (P500.00)",
+  "words_value": 100,
+  "numeral_value": 500.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11235",
+  "unit": "sec-012",
+  "file": "ra\\2019\\11235\\sec-012.md",
+  "quote": "but not more than One hundred pesos (P100,000.00)",
+  "words_value": 100,
+  "numeral_value": 100000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11346",
+  "unit": "sec-002",
+  "file": "ra\\2020\\11346\\sec-002.md",
+  "quote": "Ten pesos (P10,00)",
+  "words_value": 10,
+  "numeral_value": 1000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11346",
+  "unit": "sec-012",
+  "file": "ra\\2020\\11346\\sec-012.md",
+  "quote": "but not more than Five hundred million pesos (P500,000.00)",
+  "words_value": 500000000,
+  "numeral_value": 500000.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11467",
+  "unit": "sec-002",
+  "file": "ra\\2020\\11467\\sec-002.md",
+  "quote": "he ad valorem tax herein imposed, a specific tax of Fifty-two pesos (P59.00)",
+  "words_value": 52,
+  "numeral_value": 59.0
+ },
+ {
+  "kind": "fullcorpus-figure-words-vs-numerals",
+  "law": "ra-11467",
+  "unit": "sec-008",
+  "file": "ra\\2020\\11467\\sec-008.md",
+  "quote": "recycled tax stamps in excess of the amount of Fifty million pesos (P50,000,000,00)",
+  "words_value": 50000000,
+  "numeral_value": 5000000000.0
+ }
+]

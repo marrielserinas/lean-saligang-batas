@@ -1,5 +1,104 @@
 [
  {
+  "law_id": "eo-866-1983",
+  "unit_id": "sec-011",
+  "citing_quote": "Three Hundred Million Pesos (P300,00,000)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 300,000,000 pesos but parenthesised numeral is 30,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "eo-866-1983 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/90347 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-1319",
+  "unit_id": "sec-008",
+  "citing_quote": "fifty thousand pesos (P50,00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 50,000 pesos but parenthesised numeral is 50 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-1319 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/20836 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-1606",
+  "unit_id": "sec-014",
+  "citing_quote": "Five Million Pesos (P5,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 5,000,000 pesos but parenthesised numeral is 5,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-1606 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/60031 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-1631",
+  "unit_id": "sec-007",
+  "citing_quote": "ten million pesos (P10,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 10,000,000 pesos but parenthesised numeral is 10,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-1631 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/31615 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-1648",
+  "unit_id": "sec-007",
+  "citing_quote": "Ten Billion Pesos (P10,000,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 10,000,000,000 pesos but parenthesised numeral is 10,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-1648 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/31552 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-1722",
+  "unit_id": "sec-014",
+  "citing_quote": "Fifty Million Pesos (P50,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 50,000,000 pesos but parenthesised numeral is 50,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-1722 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/15299 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-2030",
+  "unit_id": "sec-010",
+  "citing_quote": "one thousand pesos (P10,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 1,000 pesos but parenthesised numeral is 10,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-2030 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/18939 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-398",
+  "unit_id": "sec-002",
+  "citing_quote": "The sum of Nine Hundred Thousand Pesos (P9,000)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 900,000 pesos but parenthesised numeral is 9,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-398 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/25430 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd-6a",
+  "unit_id": "sec-008",
+  "citing_quote": "ten million pesos (P10,000,00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 10,000,000 pesos but parenthesised numeral is 10,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "pd-6a official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/25786 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
   "law_id": "pd442",
   "unit_id": "art-199",
   "citing_quote": "His income benefit shall not be less than twenty-six pesos (726)",
@@ -30,6 +129,127 @@
   "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
   "verified_date": "2026-12-11",
   "basis": "reading",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-11346",
+  "unit_id": "sec-012",
+  "citing_quote": "Five hundred million pesos (P500,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 500,000,000 pesos but parenthesised numeral is 500,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-11346 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/92803 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-11467",
+  "unit_id": "sec-002",
+  "citing_quote": "Fifty-two pesos (P59.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 52 pesos but parenthesised numeral is 59 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-11467 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/92612 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-11524",
+  "unit_id": "sec-009",
+  "citing_quote": "Five million pesos (P5,000,000,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 5,000,000 pesos but parenthesised numeral is 5,000,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-11524 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/92829 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-11539",
+  "unit_id": "sec-018",
+  "citing_quote": "One million pesos (P1,000,000,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 1,000,000 pesos but parenthesised numeral is 1,000,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-11539 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/93198 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-12066",
+  "unit_id": "sec-001",
+  "citing_quote": "One hundred million pesos (P1,000,000,000)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 100,000,000 pesos but parenthesised numeral is 1,000,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-12066 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/98085 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-12216",
+  "unit_id": "sec-005",
+  "citing_quote": "Five billion pesos (P5,000,000,00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 5,000,000,000 pesos but parenthesised numeral is 5,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-12216 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/99208 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-6675",
+  "unit_id": "sec-012",
+  "citing_quote": "not exceeding ten thousand pesos (P1,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 10,000 pesos but parenthesised numeral is 1,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-6675 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/6411 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-7942",
+  "unit_id": "sec-109",
+  "citing_quote": "Five thousand pesos (P15,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 5,000 pesos but parenthesised numeral is 15,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-7942 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/3617 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-9267",
+  "unit_id": "sec-039",
+  "citing_quote": "Two billion pesos (P2,000,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 2,000,000,000 pesos but parenthesised numeral is 2,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-9267 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/1499 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-9483",
+  "unit_id": "sec-020",
+  "citing_quote": "Ten million pesos (P10,0000,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 10,000,000 pesos but parenthesised numeral is 100,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-9483 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/237 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "ra-9501",
+  "unit_id": "sec-016",
+  "citing_quote": "One billion pesos (10,000,000,000.00)",
+  "target_finding": "Figure conflict in official text: spelled-out amount is 1,000,000,000 pesos but parenthesised numeral is 10,000,000,000 (agent-read in fetched official text; evidence copy in data/defects/evidence/). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "ra-9501 official witness https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/21416 fetched 2026-12-11 (sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
   "status": "confirmed_defect"
  },
  {

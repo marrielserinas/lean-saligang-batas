@@ -73,7 +73,9 @@ def build_candidates():
                  DATA / "defects" / "semantic-candidates-3.json",
                  DATA / "defects" / "definition-cycles.json",
                  DATA / "defects" / "contradiction-candidates.json",
-                 DATA / "defects" / "contradiction-candidates-2.json"]
+                 DATA / "defects" / "contradiction-candidates-2.json",
+                 DATA / "defects" / "fullcorpus-candidates.json",
+                 DATA / "defects" / "hand-audit-candidates.json"]
     _sem_seen = set()
     for sem_p in sem_files:
       if sem_p.exists():
@@ -95,12 +97,17 @@ def build_candidates():
                               "triage_reason": "temporal candidate (laws.csv finding-aid dates); agent reading required",
                               "evidence_quote": q, "context_quote": q[:400], "status": "unverified"})
                 continue
-            secs = json.loads((DATA / "laws" / law / "sections.json").read_text(encoding="utf-8"))
-            # conflicting-definitions unit field may hold two units; use first
             first_unit = unit.split(",")[0]
-            s = next((x for x in secs if x["unit_key"] == first_unit), None)
-            if not s: continue
-            src = f"data/laws/{law}/{s['file']}"
+            pilot_secs = DATA / "laws" / law / "sections.json"
+            if pilot_secs.exists():
+                secs = json.loads(pilot_secs.read_text(encoding="utf-8"))
+                s = next((x for x in secs if x["unit_key"] == first_unit), None)
+                if not s: continue
+                src = f"data/laws/{law}/{s['file']}"
+            else:
+                # full-corpus candidates: evidence copy under data/defects/evidence/
+                src = f"data/defects/evidence/{law}-{first_unit}.txt"
+                if not (ROOT / src).exists(): continue
             text = (ROOT / src).read_text(encoding="utf-8", errors="replace")
             q = sc.get("quote") or sc.get("verb") or ""
             bi = text.encode("utf-8").find(q.encode("utf-8"))

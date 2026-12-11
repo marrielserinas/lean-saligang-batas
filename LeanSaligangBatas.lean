@@ -29,3 +29,4 @@ import LeanSaligangBatas.Findings.DanglingRefs
 import LeanSaligangBatas.Findings.Bills
 import LeanSaligangBatas.Findings.Mutation
 import LeanSaligangBatas.Findings.Semantics
+import LeanSaligangBatas.Findings.SemanticsFull
