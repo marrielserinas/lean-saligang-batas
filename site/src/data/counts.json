@@ -1,0 +1,24 @@
+{
+ "provisions_total": 5107,
+ "laws_total": 7,
+ "references_total": 432,
+ "references_resolved": 416,
+ "references_unresolved": 6,
+ "defects_confirmed": 2,
+ "candidates_unverified": 158,
+ "corpus_gaps": 7,
+ "extractor_errors": 2,
+ "mutation_score": "695/697",
+ "precision": "49/50",
+ "amendments_applied": 20,
+ "amendments_candidates": 415,
+ "provisions_per_law": {
+  "ra386": 2268,
+  "pd442": 341,
+  "act3815": 367,
+  "ra7160": 536,
+  "eo292": 80,
+  "eo209": 255,
+  "rules": 1260
+ }
+}
