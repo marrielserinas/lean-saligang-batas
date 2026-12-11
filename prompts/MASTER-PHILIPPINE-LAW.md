@@ -53,10 +53,21 @@ delete ceremony that slows you down.
    `faults/confirmed_defects.csv`. Zero-yield classes stated plainly.
 6. Site: add Constitution + IRR coverage counts (from data, never typed).
 
+## Automation (GitHub Actions — the build is CI, not local)
+
+The repo is **public** (free unlimited Actions minutes). All Lean
+building happens in CI (`.github/workflows/build.yml`): a parallel
+matrix builds every module concurrently, plus checks (gen/span/faults
+checks, site build, `node tools/agree.mjs`) and a root+axiom-audit job.
+The agent never babysits local builds: commit → `git push` →
+`gh run watch` (or wait for the run) → read the result. Local builds
+only for fast iteration on ONE small module at a time (parallel local
+`lake build` OOMs on the 15GB dev machine; CI runners don't).
+
 ## Acceptance
 
-- `lake build` (sequential per-module on this 15GB machine — parallel OOMs)
-  and `bash tools/audit.sh` clean; `python tools/gen_lean.py --check` clean.
+- CI green on GitHub Actions (all matrix modules + checks + root/axiom
+  jobs); `python tools/gen_lean.py --check` clean locally or in CI.
 - `node tools/agree.mjs` exits 0. `python site/build.py` exits 0.
 - Every number on the site traces to a named script or theorem.
 

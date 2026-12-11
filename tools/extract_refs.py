@@ -17,10 +17,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SEED = 20261211
-LAWS = ["ra386", "pd442", "act3815", "ra7160", "eo292", "eo209", "rules"]
+LAWS = ["ra386", "pd442", "act3815", "ra7160", "eo292", "eo209", "rules", "const1987"]
+CONST_INDEX = {}
+
+def const_index(law, unit):
+    return CONST_INDEX.get((law, unit), 0)
 LAW_IDX = {l: i for i, l in enumerate(LAWS)}
 
 def unit_number(law: str, unit: str) -> int:
+    if law == "const1987":
+        return CONST_INDEX.get((law, unit), 0)
     if unit.startswith("rule-"):
         m = re.match(r"rule-(\d+)/sec-(\d+)$", unit)
         if m: return int(m.group(1)) * 1000 + int(m.group(2))
@@ -37,6 +43,9 @@ def load_texts():
     out = {}
     for law in LAWS:
         secs = json.loads((DATA / "laws" / law / "sections.json").read_text(encoding="utf-8"))
+        if law == "const1987":
+            for i, s in enumerate(secs):
+                CONST_INDEX[(law, s["unit_key"])] = i
         d = {}
         for s in secs:
             p = DATA / "laws" / law / s["file"]
@@ -53,12 +62,13 @@ def load_texts():
 PATTERNS = [
     ("cross-ra", re.compile(r"(Section|Sec\.?|Article|Art\.)\s*(\d+)\s+of\s+(?:Republic\s+Act|RA)\s*No\.?\s*(\d+)", re.I)),
     ("cross-instr", re.compile(r"(Section|Sec\.?|Article|Art\.)\s*(\d+)\s+of\s+(Presidential\s+Decree|PD|Executive\s+Order|EO|Act)\s*No\.?\s*(\d+)", re.I)),
-    ("cross-named", re.compile(r"(Section|Sec\.?|Article|Art\.)\s*(\d+)\s+of\s+(?:the\s+)?(Civil Code|Labor Code|Revised Penal Code|Local Government Code|Family Code|Administrative Code)", re.I)),
+    ("cross-named", re.compile(r"(Section|Sec\.?|Article|Art\.)\s*(\d+)\s+of\s+(?:the\s+)?(Civil Code|Labor Code|Revised Penal Code|Local Government Code|Family Code|Administrative Code|1987 Constitution)", re.I)),
     ("same-law", re.compile(r"(?<!\w)(Section|Sec\.?|Article|Art\.)\s*(\d+)\b(?!\s+of\b)", re.I)),
     ("rules-cite", re.compile(r"\bRule\s+(\d+)(?:\s*(?:,?\s*Section|Sec\.?)\s*(\d+))?", re.I)),
 ]
 NAMED_LAW = {"civil code": "ra386", "labor code": "pd442", "revised penal code": "act3815",
-             "local government code": "ra7160", "family code": "eo209", "administrative code": "eo292"}
+             "local government code": "ra7160", "family code": "eo209", "administrative code": "eo292",
+             "1987 constitution": "const1987"}
 INSTR_PREFIX = {"presidential decree": "pd", "pd": "pd", "executive order": "eo", "eo": "eo", "act": "act"}
 
 def kind_of(word: str) -> str:
@@ -107,10 +117,27 @@ def extract(texts):
                         target = NAMED_LAW[m.group(3).lower()]
                         tnum, corr, tier = int(m.group(2)), "", "high"
                         ckey = f"{kind_of(m.group(1))}-{int(m.group(2))}"
+                        if target == "const1987":
+                            u = f"art-{int(m.group(2)):02d}"
+                            tnum = CONST_INDEX.get(("const1987", u), -1)
+                            ckey = u; corr = "Article cite resolved to article unit index"
                     elif pid == "same-law":
                         target, tnum, corr, tier = law, int(m.group(2)), "", "medium"
                         ckey = f"{kind_of(m.group(1))}-{int(m.group(2))}"
-                        if law == "rules":
+                        if law == "const1987":
+                            want_sec = int(m.group(2))
+                            prefix = unit.split("-sec-")[0] if "-sec-" in unit else unit
+                            hit = None
+                            for cand in texts[law]:
+                                cm = re.match(r"(art-\d+[a-z]?)-sec-(\d+)$", cand)
+                                if cm and cand.startswith(prefix + "-sec-") and int(cm.group(2)) == want_sec:
+                                    hit = cand; break
+                            if hit:
+                                tnum = CONST_INDEX[("const1987", hit)]
+                                ckey = hit; corr = "bare Section in Constitution read as same-article section"
+                            else:
+                                tnum = -1; ckey = f"{prefix}-sec-{want_sec:02d}"
+                        elif law == "rules":
                             rm = re.match(r"rule-(\d+)/", unit)
                             rnum = int(rm.group(1)) if rm else 0
                             tnum = rnum * 1000 + int(m.group(2))
@@ -158,7 +185,7 @@ def emit_refs_lean(rows, pilot_keys):
     outdir = ROOT / "Generated" / "Refs"; outdir.mkdir(parents=True, exist_ok=True)
     all_keys = sorted(key_code(l, n) for l, nums in pilot_keys.items() for n in nums)
     modname = {"ra386": "Ra386", "pd442": "Pd442", "act3815": "Act3815", "ra7160": "Ra7160",
-               "eo292": "Eo292", "eo209": "Eo209", "rules": "Rules"}
+               "eo292": "Eo292", "eo209": "Eo209", "rules": "Rules", "const1987": "Const1987"}
     for law in LAWS:
         pilot_refs = [(r["_src_num"], key_code(r["target_law_id"], r["_target_num"]))
                       for r in rows if r["law_id"] == law and r["target_law_id"] in pilot_keys]

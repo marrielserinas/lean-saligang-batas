@@ -962,11 +962,11 @@
  {
   "law": "eo209",
   "unit": "art-073",
-  "source": "data/laws/eo209/0073-art-073.txt",
+  "source": "data/replay/eo209/art-073.txt",
   "kind": "duty",
-  "span_start": 230,
-  "span_end": 355,
-  "quote": "shall decide whether or not:\n(1) The objection is proper; and\n(2) Benefit has occurred to the family prior to the objection o",
+  "span_start": 233,
+  "span_end": 362,
+  "quote": "shall decide whether or not: “(1) The objection is proper, and “(2) Benefit has accrued to the family prior to the objection ",
   "basis": "mechanical",
   "read_by": "tools/extract_refs.py mechanical v1",
   "reviewed": false
@@ -974,7 +974,7 @@
  {
   "law": "eo209",
   "unit": "art-073",
-  "source": "data/laws/eo209/0073-art-073.txt",
+  "source": "data/replay/eo209/art-073.txt",
   "kind": "permission",
   "span_start": 23,
   "span_end": 128,

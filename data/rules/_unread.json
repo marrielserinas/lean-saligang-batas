@@ -3206,11 +3206,6 @@
  },
  {
   "law": "eo292",
-  "unit": "sec-004",
-  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
- },
- {
-  "law": "eo292",
   "unit": "sec-005",
   "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
  },
@@ -3222,6 +3217,11 @@
  {
   "law": "eo292",
   "unit": "sec-032",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "eo292",
+  "unit": "sec-041",
   "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
  },
  {
@@ -3827,6 +3827,71 @@
  {
   "law": "rules",
   "unit": "rule-141/sec-016",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-01",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-01",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-02",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-03",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-05",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-08",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-11",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-20",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-22",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-24",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-02-sec-28",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-04-sec-01",
+  "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
+ },
+ {
+  "law": "const1987",
+  "unit": "art-11-sec-01",
   "reason": "no shall/may/penalty/definition mechanical pattern matched (v1)"
  }
 ]

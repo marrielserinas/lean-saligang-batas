@@ -11,11 +11,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "site" / "src" / "data"
 
-LAWS = ["ra386", "pd442", "act3815", "ra7160", "eo292", "eo209", "rules"]
+LAWS = ["ra386", "pd442", "act3815", "ra7160", "eo292", "eo209", "rules", "const1987"]
 LAW_LABEL = {"ra386": "Civil Code (RA 386)", "pd442": "Labor Code (PD 442)",
              "act3815": "Revised Penal Code (Act 3815)", "ra7160": "Local Government Code (RA 7160)",
              "eo292": "Administrative Code (EO 292, partial pin)", "eo209": "Family Code (EO 209)",
-             "rules": "Rules of Court"}
+             "rules": "Rules of Court", "const1987": "1987 Constitution"}
 
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)

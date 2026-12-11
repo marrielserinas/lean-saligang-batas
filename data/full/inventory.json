@@ -1,8 +1,7 @@
 {
  "total_laws": 19191,
- "total_provisions": 141993,
+ "total_provisions": 142300,
  "laws_without_path": [
-  "constitution-1987",
   "ra-10173",
   "ra-11232"
  ],
@@ -51860,8 +51859,8 @@
    "dir": "eo/1986/105"
   },
   "constitution-1987": {
-   "provisions": 0,
-   "dir": null
+   "provisions": 307,
+   "dir": "constitution/constitution"
   },
   "eo-100-1986": {
    "provisions": 11,

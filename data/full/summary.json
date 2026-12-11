@@ -1,11 +1,11 @@
 {
  "laws": 19191,
- "provisions": 141993,
- "references": 15449,
+ "provisions": 142300,
+ "references": 15457,
  "resolution": {
-  "unresolved": 6445,
-  "resolved": 8684,
+  "unresolved": 6447,
+  "resolved": 8690,
   "unresolved-in-corpus": 320
  },
- "note": "mechanical extraction over lexifina pin (finding aid); pilot 7 laws are the witness-proved tier (data/laws)"
+ "note": "mechanical extraction over lexifina pin (finding aid); pilot 7 laws are the witness-proved tier (data/laws); constitution-1987 appended from pilot-tier extraction (references.csv const1987 rows) 2026-12-12"
 }

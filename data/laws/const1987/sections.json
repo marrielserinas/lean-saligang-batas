@@ -1,0 +1,4607 @@
+[
+ {
+  "law": "const1987",
+  "unit_key": "art-01",
+  "file": "0001-art-01.txt",
+  "heading": "Article I",
+  "sha256": "db9b90b30d27721c9aa3813367d633a254c82cb6d0949250698554dc43982c29",
+  "bytes": 532,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 532
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-01",
+  "file": "0002-art-02-sec-01.txt",
+  "heading": "Article II, Section 1",
+  "sha256": "e7cde49433e9435dfc03d3f245ce8572de0c46d5a379bd8d7cc49d5deee9f23a",
+  "bytes": 147,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 147
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-02",
+  "file": "0003-art-02-sec-02.txt",
+  "heading": "Article II, Section 2",
+  "sha256": "bcc16eb78fadef91b2b8e1e72f44da9ac814a313746c2a613792ab78a4a92e34",
+  "bytes": 275,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 275
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-03",
+  "file": "0004-art-02-sec-03.txt",
+  "heading": "Article II, Section 3",
+  "sha256": "f35c76e1f14b426be2f9461614e3442086aab1233d41a422c66a547e3138ecd6",
+  "bytes": 252,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 252
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-04",
+  "file": "0005-art-02-sec-04.txt",
+  "heading": "Article II, Section 4",
+  "sha256": "25ba4035f3be8b289eac4c6525f92aea5f0525216ab142b2607ab0a80434139e",
+  "bytes": 282,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 282
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-05",
+  "file": "0006-art-02-sec-05.txt",
+  "heading": "Article II, Section 5",
+  "sha256": "db31ecd51c0bc1700facf9ffa6bae65cb95cc7d49c4b881f5edd2469e411c124",
+  "bytes": 215,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 215
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-06",
+  "file": "0007-art-02-sec-06.txt",
+  "heading": "Article II, Section 6",
+  "sha256": "65294362384fbdccb266c089b9bfdcb7e11cb8910fdf69cd71c941a5a3de8639",
+  "bytes": 66,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 66
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-07",
+  "file": "0008-art-02-sec-07.txt",
+  "heading": "Article II, Section 7",
+  "sha256": "4e8c86f07e4dd5416cb0d20329c5b6a75b23e014e77fb42f1035db52fcd747eb",
+  "bytes": 237,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 237
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-08",
+  "file": "0009-art-02-sec-08.txt",
+  "heading": "Article II, Section 8",
+  "sha256": "b6497e82d8f419343ffcc39287fdb992f55c211c3acced7fb61b39279cbe449c",
+  "bytes": 144,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 144
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-09",
+  "file": "0010-art-02-sec-09.txt",
+  "heading": "Article II, Section 9",
+  "sha256": "94ef3344b7be8c0e9d7036b0071366d1f594a8b6d44cc5b0705f933e1f9bb6c7",
+  "bytes": 313,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 313
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-10",
+  "file": "0011-art-02-sec-10.txt",
+  "heading": "Article II, Section 10",
+  "sha256": "c595534ea5b249e87087182b278b5e917a6c747e832bb491bad0935fa8e7487d",
+  "bytes": 89,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 89
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-11",
+  "file": "0012-art-02-sec-11.txt",
+  "heading": "Article II, Section 11",
+  "sha256": "627a7e9ac683f2d6cf94cb5ebd08b45a79b02992276c9438e800d529f1a142a4",
+  "bytes": 108,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 108
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-12",
+  "file": "0013-art-02-sec-12.txt",
+  "heading": "Article II, Section 12",
+  "sha256": "0a457ff7307f84e7a4ff4a64f2ac00bad2a453a82aab8be45566720a0f312c2d",
+  "bytes": 421,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 421
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-13",
+  "file": "0014-art-02-sec-13.txt",
+  "heading": "Article II, Section 13",
+  "sha256": "cad6a3452bc1160e824a7ed8b171cc6a2cc828ae599996b69be5688e154f8341",
+  "bytes": 301,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 301
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-14",
+  "file": "0015-art-02-sec-14.txt",
+  "heading": "Article II, Section 14",
+  "sha256": "32e0ae66505adb0a71f649e851664f63e1546c76e35b6701eac3910df884b945",
+  "bytes": 145,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 145
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-15",
+  "file": "0016-art-02-sec-15.txt",
+  "heading": "Article II, Section 15",
+  "sha256": "778eefa86be204375397f1f8d934776487a01ce3612d78707538a8feb94fb810",
+  "bytes": 126,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 126
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-16",
+  "file": "0017-art-02-sec-16.txt",
+  "heading": "Article II, Section 16",
+  "sha256": "48fecc996afe56d7f686cd73c8b6165f087be99f2ff94fbbb107cc598e9df9ce",
+  "bytes": 156,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 156
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-17",
+  "file": "0018-art-02-sec-17.txt",
+  "heading": "Article II, Section 17",
+  "sha256": "f44c11ccbda49344572e56b20e912a913bab5008633ebf736109da859fde40ed",
+  "bytes": 223,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 223
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-18",
+  "file": "0019-art-02-sec-18.txt",
+  "heading": "Article II, Section 18",
+  "sha256": "48335859eeef0f7b37c03782f3df7efef80e8c319420d36fe5e76afbd329fe05",
+  "bytes": 137,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 137
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-19",
+  "file": "0020-art-02-sec-19.txt",
+  "heading": "Article II, Section 19",
+  "sha256": "e8bfff87e35f53b2e01bc72875c698ac27f63f10ed1cde49dae983e4892c0cc8",
+  "bytes": 120,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 120
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-20",
+  "file": "0021-art-02-sec-20.txt",
+  "heading": "Article II, Section 20",
+  "sha256": "0e9741861fcf87593bdf5284465195944ccfdbb12a9853a4573559ca784d45e3",
+  "bytes": 156,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 156
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-21",
+  "file": "0022-art-02-sec-21.txt",
+  "heading": "Article II, Section 21",
+  "sha256": "43484907f1d45e715d7803b72eedec9af37ac930652f7db6c25e985a3d8016d6",
+  "bytes": 88,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 88
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-22",
+  "file": "0023-art-02-sec-22.txt",
+  "heading": "Article II, Section 22",
+  "sha256": "1bebd733cefe2a246299a639cd01bfb6e4656f5cf81b82cd8afc3b5538a5bfbb",
+  "bytes": 147,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 147
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-23",
+  "file": "0024-art-02-sec-23.txt",
+  "heading": "Article II, Section 23",
+  "sha256": "c123441a2b4a1750fce09c56942a8c12f924d1cf2ccdc7ce098388bdc0ad3358",
+  "bytes": 138,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 138
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-24",
+  "file": "0025-art-02-sec-24.txt",
+  "heading": "Article II, Section 24",
+  "sha256": "b229d21ee33248334c6409d33eba2c8148b7799504e1e07c3b60c71a45f0f942",
+  "bytes": 100,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 100
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-25",
+  "file": "0026-art-02-sec-25.txt",
+  "heading": "Article II, Section 25",
+  "sha256": "528f65094465dd866dc9932f9a36db3a2e1135de131197320e1334ba50d24fa2",
+  "bytes": 69,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 69
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-26",
+  "file": "0027-art-02-sec-26.txt",
+  "heading": "Article II, Section 26",
+  "sha256": "fcb73234f4b6009357e58b0af9ca467773ff93b63489b198f70f4ac7594c813a",
+  "bytes": 146,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 146
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-27",
+  "file": "0028-art-02-sec-27.txt",
+  "heading": "Article II, Section 27",
+  "sha256": "9aecd2c8dcbf2fb6b2cef20bf3696cd80e4aea36bed7b46e109b2c4695eea2e5",
+  "bytes": 151,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 151
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-02-sec-28",
+  "file": "0029-art-02-sec-28.txt",
+  "heading": "Article II, Section 28",
+  "sha256": "c0ead3b4acc61d441cb0a1a234f3213c51dc56123fc3ddd071c7f9d92a42bfdd",
+  "bytes": 181,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 181
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-01",
+  "file": "0030-art-03-sec-01.txt",
+  "heading": "Article III, Section 1",
+  "sha256": "8a4e88e1a521b8757583e9e82a8beb930522917608375dc619493340fabe6383",
+  "bytes": 161,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 161
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-02",
+  "file": "0031-art-03-sec-02.txt",
+  "heading": "Article III, Section 2",
+  "sha256": "947257cd53afaf4b1cc818d110bbf467b8a9e47a64203861ec60678a4125f27a",
+  "bytes": 509,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 509
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-03",
+  "file": "0032-art-03-sec-03.txt",
+  "heading": "Article III, Section 3",
+  "sha256": "a366d539ab15ac1f98e0797aa22a7d38dd4ecc55324b7904e54648190f7a7c5f",
+  "bytes": 322,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 322
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-04",
+  "file": "0033-art-03-sec-04.txt",
+  "heading": "Article III, Section 4",
+  "sha256": "15f5c1bb404f918acc9e3412d0cca2e4d875fac283e04cf61ad8e8903160ce86",
+  "bytes": 202,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 202
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-05",
+  "file": "0034-art-03-sec-05.txt",
+  "heading": "Article III, Section 5",
+  "sha256": "b8e80b99084a408e8a2073fc385c7dd8348ece345f90f332a9af98248db3e32e",
+  "bytes": 330,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 330
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-06",
+  "file": "0035-art-03-sec-06.txt",
+  "heading": "Article III, Section 6",
+  "sha256": "20ec03b62eafcb6dcd09910537ea005fe3fdf411750cea569323e60898b0ba80",
+  "bytes": 304,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 304
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-07",
+  "file": "0036-art-03-sec-07.txt",
+  "heading": "Article III, Section 7",
+  "sha256": "c1039abb7d7fd727f7310cfbd6476a93d49e222c6da4844ca334ab011f2b211a",
+  "bytes": 376,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 376
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-08",
+  "file": "0037-art-03-sec-08.txt",
+  "heading": "Article III, Section 8",
+  "sha256": "fda47183b906b55d78b25d97e6856a1ac3b82acc6f6eb988098f5b51b2c6ad51",
+  "bytes": 194,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 194
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-09",
+  "file": "0038-art-03-sec-09.txt",
+  "heading": "Article III, Section 9",
+  "sha256": "bf87a2a0b112ffad6fcf0836b47792e6ae78b6918821f304740d442e6e7de2b0",
+  "bytes": 88,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 88
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-10",
+  "file": "0039-art-03-sec-10.txt",
+  "heading": "Article III, Section 10",
+  "sha256": "6a1acfe85c9d18e323163b030903778187578b0e63c3a3ef94d1a3eceef63a56",
+  "bytes": 73,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 73
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-11",
+  "file": "0040-art-03-sec-11.txt",
+  "heading": "Article III, Section 11",
+  "sha256": "ccc28424f912514c6728224302d0224f3b0f20b77fd84e44b58cea7eeb97add2",
+  "bytes": 149,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 149
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-12",
+  "file": "0041-art-03-sec-12.txt",
+  "heading": "Article III, Section 12",
+  "sha256": "d7c73371fd29a29332104aa89983908de9a1cbcf81aff8c0aafcdffee7b91d1f",
+  "bytes": 942,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 942
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-13",
+  "file": "0042-art-03-sec-13.txt",
+  "heading": "Article III, Section 13",
+  "sha256": "9c1b52c3f6d1e45e3b2a25a91c8ab1eea05b17c8935de2b7219eb89f9e346ef7",
+  "bytes": 391,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 391
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-14",
+  "file": "0043-art-03-sec-14.txt",
+  "heading": "Article III, Section 14",
+  "sha256": "d90c84a49bcc6df9c28f67b84d342bd64ce772f8252fdb4635a1a85523bd9428",
+  "bytes": 706,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 706
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-15",
+  "file": "0044-art-03-sec-15.txt",
+  "heading": "Article III, Section 15",
+  "sha256": "98292bd45c2195443c329a2027ea46d0749859866dae400362a459233d7b658d",
+  "bytes": 154,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 154
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-16",
+  "file": "0045-art-03-sec-16.txt",
+  "heading": "Article III, Section 16",
+  "sha256": "dae0d77152e7cc3986601c1dc5e04036623ea952a3975380cf392ba53d35391e",
+  "bytes": 146,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 146
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-17",
+  "file": "0046-art-03-sec-17.txt",
+  "heading": "Article III, Section 17",
+  "sha256": "eb45bb4d7d8f75b8daf3739a33c8d3fa44097c0a323c2a0020c8951986885e1b",
+  "bytes": 73,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 73
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-18",
+  "file": "0047-art-03-sec-18.txt",
+  "heading": "Article III, Section 18",
+  "sha256": "91a3a70145f950d82575da18ddd1c19fa164d5737846c15a9acb5c859747f38e",
+  "bytes": 240,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 240
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-19",
+  "file": "0048-art-03-sec-19.txt",
+  "heading": "Article III, Section 19",
+  "sha256": "8042996575e883780bf5cd80abfd33ff9cd4935547cccb2b81c45d027d0dfc1b",
+  "bytes": 533,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 533
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-20",
+  "file": "0049-art-03-sec-20.txt",
+  "heading": "Article III, Section 20",
+  "sha256": "4e819c1b23be59d0567ba7f60feedc5e4109252fffdf79ec13ebae1ca78f8e16",
+  "bytes": 80,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 80
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-21",
+  "file": "0050-art-03-sec-21.txt",
+  "heading": "Article III, Section 21",
+  "sha256": "b97f3921d383c2d43086befe57784ce73ab69bc48ae03c84ce67273c580c0d9c",
+  "bytes": 238,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 238
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-03-sec-22",
+  "file": "0051-art-03-sec-22.txt",
+  "heading": "Article III, Section 22",
+  "sha256": "b08c1273570898a4d951f8b15685948cb504f5b3c262adb2ce1a70180bd74153",
+  "bytes": 71,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 71
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-04-sec-01",
+  "file": "0052-art-04-sec-01.txt",
+  "heading": "Article IV, Section 1",
+  "sha256": "8aee6fa543b1a37ed7ab8700cc963d3028e9a7bbdd6229299bf6ebf5a4faffad",
+  "bytes": 408,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 408
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-04-sec-02",
+  "file": "0053-art-04-sec-02.txt",
+  "heading": "Article IV, Section 2",
+  "sha256": "dff091e703668672e69c226f8e1b476ec2d3a816f3c6d8ba88b5e037f09ca780",
+  "bytes": 304,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 304
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-04-sec-03",
+  "file": "0054-art-04-sec-03.txt",
+  "heading": "Article IV, Section 3",
+  "sha256": "406d36edd4bba7e0be555737fedd006169634a14fb4da2d553890d87951491c4",
+  "bytes": 90,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 90
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-04-sec-04",
+  "file": "0055-art-04-sec-04.txt",
+  "heading": "Article IV, Section 4",
+  "sha256": "b15ad09c3accd26f5818fb3e4ed8fe5489031834e7019006484830d65519f896",
+  "bytes": 173,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 173
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-04-sec-05",
+  "file": "0056-art-04-sec-05.txt",
+  "heading": "Article IV, Section 5",
+  "sha256": "6e09b09b8433c2c0e455c2b6bc0dd98d3a7cd6126bff329aac99c999a9533cf5",
+  "bytes": 107,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 107
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-05-sec-01",
+  "file": "0057-art-05-sec-01.txt",
+  "heading": "Article V, Section 1",
+  "sha256": "cce04dd687377e79df3ab8acf31a1481a4df6ee33025c577364fe9403faf2ede",
+  "bytes": 422,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 422
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-05-sec-02",
+  "file": "0058-art-05-sec-02.txt",
+  "heading": "Article V, Section 2",
+  "sha256": "d07f1b9c2260c026053bc18924284fb0f4bf016c7c4f05f8bab313d38dca6a36",
+  "bytes": 459,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 459
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-01",
+  "file": "0059-art-06-sec-01.txt",
+  "heading": "Article VI, Section 1",
+  "sha256": "a8c25be6195a69f86bce470f85dce33ff087a2ee9251eb4fdfea66dafa1bf523",
+  "bytes": 238,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 238
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-02",
+  "file": "0060-art-06-sec-02.txt",
+  "heading": "Article VI, Section 2",
+  "sha256": "cbcb9faeafd6250f9a1c4d505a6100294febdde9258d3f223e0420555a964ac7",
+  "bytes": 164,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 164
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-03",
+  "file": "0061-art-06-sec-03.txt",
+  "heading": "Article VI, Section 3",
+  "sha256": "0502217df53e3966d5a38b199e405f148382818254ceaf60d37b5230e97afa24",
+  "bytes": 319,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 319
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-04",
+  "file": "0062-art-06-sec-04.txt",
+  "heading": "Article VI, Section 4",
+  "sha256": "f0a1dbabcb95660eb9c7d7b5508900efee99c1ea67c665aaf222a70698aa1e1f",
+  "bytes": 426,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 426
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-05",
+  "file": "0063-art-06-sec-05.txt",
+  "heading": "Article VI, Section 5",
+  "sha256": "0b42dc127d8cbf574b3f7908eb5bec9891752a80bc8cc7f62929a66f0ffd831d",
+  "bytes": 1454,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1454
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-06",
+  "file": "0064-art-06-sec-06.txt",
+  "heading": "Article VI, Section 6",
+  "sha256": "b9b8ceb4c011511f064d4eb2a2c9ef9bd873b43fb837d6fcf6ec7c61db45de00",
+  "bytes": 438,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 438
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-07",
+  "file": "0065-art-06-sec-07.txt",
+  "heading": "Article VI, Section 7",
+  "sha256": "483a03b0b2690d98ee9af6a8656ebc4bee0330750da7f068bc68e58dd48f67bc",
+  "bytes": 491,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 491
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-08",
+  "file": "0066-art-06-sec-08.txt",
+  "heading": "Article VI, Section 8",
+  "sha256": "aebd4da7fa579d28e6a42c372f63b441a520f89b13b48213f747b66f4c57540d",
+  "bytes": 172,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 172
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-09",
+  "file": "0067-art-06-sec-09.txt",
+  "heading": "Article VI, Section 9",
+  "sha256": "ed6e9c4f84b3c2d97449e2842031e36d9a2857fed03cbc205d95149a670f304c",
+  "bytes": 278,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 278
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-10",
+  "file": "0068-art-06-sec-10.txt",
+  "heading": "Article VI, Section 10",
+  "sha256": "81c233523d2dbc150d12fcf4ff63f3791ce5e766ab608e57b538dbc88063871e",
+  "bytes": 294,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 294
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-11",
+  "file": "0069-art-06-sec-11.txt",
+  "heading": "Article VI, Section 11",
+  "sha256": "89053926f518226b4c72883d0ee785b6f8672125c12767908df746416974ea56",
+  "bytes": 336,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 336
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-12",
+  "file": "0070-art-06-sec-12.txt",
+  "heading": "Article VI, Section 12",
+  "sha256": "1f3973801fbf4194a32ba9d25cc2c96e4922de90d1f1d00ce58eee4e0a70eb28",
+  "bytes": 328,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 328
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-13",
+  "file": "0071-art-06-sec-13.txt",
+  "heading": "Article VI, Section 13",
+  "sha256": "4fae6bc233705812821243085257f733c5bfcb80f99b80e960b0d259e8e2eecb",
+  "bytes": 451,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 451
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-14",
+  "file": "0072-art-06-sec-14.txt",
+  "heading": "Article VI, Section 14",
+  "sha256": "971dec9023718ff54cd7c6b035a4dd5b265677266a9ef200b05dcc1746c1b42f",
+  "bytes": 692,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 692
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-15",
+  "file": "0073-art-06-sec-15.txt",
+  "heading": "Article VI, Section 15",
+  "sha256": "4dd72f81726259bddf7264d5168997d0b45547e1fea4dde4f8a09745c03e3aeb",
+  "bytes": 402,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 402
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-16",
+  "file": "0074-art-06-sec-16.txt",
+  "heading": "Article VI, Section 16",
+  "sha256": "605b64c95f396b7cfea1528f5c558060e23839504176da4bae3c0279609672e4",
+  "bytes": 1265,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1265
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-17",
+  "file": "0075-art-06-sec-17.txt",
+  "heading": "Article VI, Section 17",
+  "sha256": "47b0ddb5b52ba0364c59bebbd124414a4e0debe88372c1d30bb9ad085796febe",
+  "bytes": 731,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 731
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-18",
+  "file": "0076-art-06-sec-18.txt",
+  "heading": "Article VI, Section 18",
+  "sha256": "f823d91375479c94ad726d51d544e52dccb7b33af188508695f1f278f45e9a1c",
+  "bytes": 636,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 636
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-19",
+  "file": "0077-art-06-sec-19.txt",
+  "heading": "Article VI, Section 19",
+  "sha256": "c99deb04afe4a9855728c718e027bd01953161263332f503cfce2e6fd92d7a22",
+  "bytes": 453,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 453
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-20",
+  "file": "0078-art-06-sec-20.txt",
+  "heading": "Article VI, Section 20",
+  "sha256": "966ccc93e03f87ae54b638a59ca303b5d2496eb64ec3737d3ac7b92071dc2327",
+  "bytes": 293,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 293
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-21",
+  "file": "0079-art-06-sec-21.txt",
+  "heading": "Article VI, Section 21",
+  "sha256": "dc6e8990fc0a536ac070d804a80904f607b8b2d81fc0b80de610692bafb47bd0",
+  "bytes": 277,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 277
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-22",
+  "file": "0080-art-06-sec-22.txt",
+  "heading": "Article VI, Section 22",
+  "sha256": "4c0324ba2e1e1145ad1e320842c10d208ed690b99ca9ad09774b610a61056944",
+  "bytes": 699,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 699
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-23",
+  "file": "0081-art-06-sec-23.txt",
+  "heading": "Article VI, Section 23",
+  "sha256": "489e54c0dbecc96e8e96fef37e2ca6b61d80983f4a40d372807ca6d38772067d",
+  "bytes": 555,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 555
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-24",
+  "file": "0082-art-06-sec-24.txt",
+  "heading": "Article VI, Section 24",
+  "sha256": "17b1fdcde88887421418953e424b92b520479235817b99fb45d72e445f0bc679",
+  "bytes": 263,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 263
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-25",
+  "file": "0083-art-06-sec-25.txt",
+  "heading": "Article VI, Section 25",
+  "sha256": "250da86fe9554e8241b27f7f7cfbf7f2b7ccfc6dd3bfc933ade9d043e4ec158b",
+  "bytes": 1871,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1871
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-26",
+  "file": "0084-art-06-sec-26.txt",
+  "heading": "Article VI, Section 26",
+  "sha256": "b7f9dfb2dcc6d7aa8c7c9b1e97c9213ef21dd525cebfbb1a259a36a4a101f6c8",
+  "bytes": 646,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 646
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-27",
+  "file": "0085-art-06-sec-27.txt",
+  "heading": "Article VI, Section 27",
+  "sha256": "a4221d8cd9a17c668066b4f54308d57bcda8fdfe927e17232518eb4ca3ca33c2",
+  "bytes": 1208,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1208
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-28",
+  "file": "0086-art-06-sec-28.txt",
+  "heading": "Article VI, Section 28",
+  "sha256": "a7510087a80a7eb04af2e88185e4c8c3006d9b5d15cc2b5d506f55d50dd5a9da",
+  "bytes": 865,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 865
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-29",
+  "file": "0087-art-06-sec-29.txt",
+  "heading": "Article VI, Section 29",
+  "sha256": "04a5c292524bf31f8597334605b592e2dcd3bb3ce7ce7db882d7426b8a12eb70",
+  "bytes": 882,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 882
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-30",
+  "file": "0088-art-06-sec-30.txt",
+  "heading": "Article VI, Section 30",
+  "sha256": "b978404cfe2416a8c37046c874becb7519307f912c10025fcbdd0a94ef336222",
+  "bytes": 162,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 162
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-31",
+  "file": "0089-art-06-sec-31.txt",
+  "heading": "Article VI, Section 31",
+  "sha256": "ec9fa336a6e0bae4157a488b79fb8db903806cdeeeaf0185edc19f25e65168a5",
+  "bytes": 76,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 76
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-06-sec-32",
+  "file": "0090-art-06-sec-32.txt",
+  "heading": "Article VI, Section 32",
+  "sha256": "80b8a7e33ae00415f19518bc0df0f24875d7defa444e18f872b594631274510a",
+  "bytes": 531,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 531
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-01",
+  "file": "0091-art-07-sec-01.txt",
+  "heading": "Article VII, Section 1",
+  "sha256": "ddae5a42d2c158a866f3470fce0c18d05aad05a644c993b4dcac6df8d8973507",
+  "bytes": 83,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 83
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-02",
+  "file": "0092-art-07-sec-02.txt",
+  "heading": "Article VII, Section 2",
+  "sha256": "d14c9923bb31a51908768c8295447cbe51db84bf7def7b649ce3f35ef545c169",
+  "bytes": 295,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 295
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-03",
+  "file": "0093-art-07-sec-03.txt",
+  "heading": "Article VII, Section 3",
+  "sha256": "4f29acff3eaec4cb32a41887ee7e802d39ae23cbb55196b922bb5b71e0e7ab77",
+  "bytes": 335,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 335
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-04",
+  "file": "0094-art-07-sec-04.txt",
+  "heading": "Article VII, Section 4",
+  "sha256": "4df2108151d0fe945cdbc01f8d816886a51df680640bdbb98c6e986a688ae96c",
+  "bytes": 2026,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2026
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-05",
+  "file": "0095-art-07-sec-05.txt",
+  "heading": "Article VII, Section 5",
+  "sha256": "6cc00687d14f2dfe345cd9998b98d2fd46220ce8a62bc0920e5d2f2e552b6f29",
+  "bytes": 541,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 541
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-06",
+  "file": "0096-art-07-sec-06.txt",
+  "heading": "Article VII, Section 6",
+  "sha256": "87a56130449e16fa89beac4f66af0ce3ec84c1562c042bb43378d6e1d2f7ad42",
+  "bytes": 434,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 434
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-07",
+  "file": "0097-art-07-sec-07.txt",
+  "heading": "Article VII, Section 7",
+  "sha256": "9e80cf919fec17632c653ae324ef65464a7297e61d0e8dd1c7a564d8b7b9bbc3",
+  "bytes": 1205,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1205
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-08",
+  "file": "0098-art-07-sec-08.txt",
+  "heading": "Article VII, Section 8",
+  "sha256": "b8fdbfda32c721062672464b9e374aa88904b280b05514882d0cbbcf1e755fb5",
+  "bytes": 843,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 843
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-09",
+  "file": "0099-art-07-sec-09.txt",
+  "heading": "Article VII, Section 9",
+  "sha256": "675e36b1f1eeae5679238f18ac5745ba84f9cabc5d3066db1f88e192467bbb5b",
+  "bytes": 363,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 363
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-10",
+  "file": "0100-art-07-sec-10.txt",
+  "heading": "Article VII, Section 10",
+  "sha256": "b0e9580811edadbb868771cc3437afa63c92ee493ce8cbb27b9b68a3b2abd173",
+  "bytes": 1034,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1034
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-11",
+  "file": "0101-art-07-sec-11.txt",
+  "heading": "Article VII, Section 11",
+  "sha256": "8eb3ca865268bac152623081e9d917a4b6a886cc8a96cc6beff02f4bb3ec5057",
+  "bytes": 1852,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1852
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-12",
+  "file": "0102-art-07-sec-12.txt",
+  "heading": "Article VII, Section 12",
+  "sha256": "31d15c3b76e8b6d3dac556d4de1442a63b00e4e88bce8177683e2360bdb0bc4f",
+  "bytes": 321,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 321
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-13",
+  "file": "0103-art-07-sec-13.txt",
+  "heading": "Article VII, Section 13",
+  "sha256": "e6c905557a3a0acef4236cc75f3e4eed97bb194a33bf4697bdc72cfc6d96603e",
+  "bytes": 1047,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1047
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-14",
+  "file": "0104-art-07-sec-14.txt",
+  "heading": "Article VII, Section 14",
+  "sha256": "da168450bfc551f662d194a79423198c1cc59f0ee3b55f6c966bb9c9c52e8b75",
+  "bytes": 186,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 186
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-15",
+  "file": "0105-art-07-sec-15.txt",
+  "heading": "Article VII, Section 15",
+  "sha256": "6fee103cfbdf145b0968ace8f54d43d43135936ae0672888fca81b3ce6d12ec3",
+  "bytes": 308,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 308
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-16",
+  "file": "0106-art-07-sec-16.txt",
+  "heading": "Article VII, Section 16",
+  "sha256": "2fc32a6afd94b47b6e14f284f551a3eebec3c691c5359b13cfa45d4e7c27b353",
+  "bytes": 978,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 978
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-17",
+  "file": "0107-art-07-sec-17.txt",
+  "heading": "Article VII, Section 17",
+  "sha256": "7c4954f12677edc4c478c3a58b180e551f4abee8557a1045892a7e34fb66ffd0",
+  "bytes": 154,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 154
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-18",
+  "file": "0108-art-07-sec-18.txt",
+  "heading": "Article VII, Section 18",
+  "sha256": "7e10891c0d27309fe86959fff435b441d10e4a688f46cae103aea0027c46bd1d",
+  "bytes": 2267,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2267
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-19",
+  "file": "0109-art-07-sec-19.txt",
+  "heading": "Article VII, Section 19",
+  "sha256": "836d19cdd779fd0e2dab0b74adb9a3338c444a1a1ab3d05504c45ae2b4ee4123",
+  "bytes": 337,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 337
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-20",
+  "file": "0110-art-07-sec-20.txt",
+  "heading": "Article VII, Section 20",
+  "sha256": "e40d9976a7a31adbca6d9583271eb9bbfe181c665928552de6b59007d5e9bfff",
+  "bytes": 613,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 613
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-21",
+  "file": "0111-art-07-sec-21.txt",
+  "heading": "Article VII, Section 21",
+  "sha256": "8b0dc15f5b161f13463589a00276e4f5c001d27b388e34f3569b55e41b6c975d",
+  "bytes": 154,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 154
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-22",
+  "file": "0112-art-07-sec-22.txt",
+  "heading": "Article VII, Section 22",
+  "sha256": "d078754ee743fd06363a8706882eeb0d9bc939edb92c58c025c72585554b9c79",
+  "bytes": 280,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 280
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-07-sec-23",
+  "file": "0113-art-07-sec-23.txt",
+  "heading": "Article VII, Section 23",
+  "sha256": "d2a8d09ae6338e33903035396e5d310ce1275915e3492c5edb35ab2a5a370b28",
+  "bytes": 139,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 139
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-01",
+  "file": "0114-art-08-sec-01.txt",
+  "heading": "Article VIII, Section 1",
+  "sha256": "128847f7f240e81aab6bf718b8e588b5cbd4c1f91682127092a299dda4a643b2",
+  "bytes": 456,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 456
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-02",
+  "file": "0115-art-08-sec-02.txt",
+  "heading": "Article VIII, Section 2",
+  "sha256": "7ebe46f1939d8ec0ef478f2286e0ad440aede591e58827b7c71442beefcbe8e1",
+  "bytes": 324,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 324
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-03",
+  "file": "0116-art-08-sec-03.txt",
+  "heading": "Article VIII, Section 3",
+  "sha256": "6fa2fe444cc4a67a4fba295c2d843faaadbb12ef3d344e74243d4dd3887a9e4f",
+  "bytes": 244,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 244
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-04",
+  "file": "0117-art-08-sec-04.txt",
+  "heading": "Article VIII, Section 4",
+  "sha256": "39cc2ea5f2070e54fd2e52ee88770aa230603efc8309efdaab5d2ab0d252282e",
+  "bytes": 1377,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1377
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-05",
+  "file": "0118-art-08-sec-05.txt",
+  "heading": "Article VIII, Section 5",
+  "sha256": "2c8d9089698aec4698eb13f12d2872745cd89757c1c852b900e0edc394551e5e",
+  "bytes": 1939,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1939
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-06",
+  "file": "0119-art-08-sec-06.txt",
+  "heading": "Article VIII, Section 6",
+  "sha256": "9a0e74caa2c9195a50c68aa81e478285e4da518a4a0a0f0c3d594b703a3724b9",
+  "bytes": 109,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 109
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-07",
+  "file": "0120-art-08-sec-07.txt",
+  "heading": "Article VIII, Section 7",
+  "sha256": "f4cd3aa43409bbc1d07715a4dfc3f13a8aa33ff275c8d2061876ff7092345da2",
+  "bytes": 657,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 657
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-08",
+  "file": "0121-art-08-sec-08.txt",
+  "heading": "Article VIII, Section 8",
+  "sha256": "b98730ee1c59c05879e9844bbf61f0f5fdfab47fd342fdb2e63d9c5f480b6a96",
+  "bytes": 1281,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1281
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-09",
+  "file": "0122-art-08-sec-09.txt",
+  "heading": "Article VIII, Section 9",
+  "sha256": "418c043bccf06aa6ec8fc2ab52608358d1a3ac14d1b2c95be3ddf54e1c01cdd4",
+  "bytes": 362,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 362
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-10",
+  "file": "0123-art-08-sec-10.txt",
+  "heading": "Article VIII, Section 10",
+  "sha256": "7468bf44cc5855f30a9caab194a2155fae6d5587a2388bfb6a8582b7ac24f126",
+  "bytes": 221,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 221
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-11",
+  "file": "0124-art-08-sec-11.txt",
+  "heading": "Article VIII, Section 11",
+  "sha256": "6ed636e2406db530f6a961289f9e14c7a811398aab076a12a5f25b00d2574676",
+  "bytes": 455,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 455
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-12",
+  "file": "0125-art-08-sec-12.txt",
+  "heading": "Article VIII, Section 12",
+  "sha256": "aece155967df4cfd76272b399de15f7c000a742fd0f73ce6d72f28fa1faa78b2",
+  "bytes": 176,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 176
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-13",
+  "file": "0126-art-08-sec-13.txt",
+  "heading": "Article VIII, Section 13",
+  "sha256": "b397b9420bd3ba8dfbe8fb9593ea50c1eefd52b73a8d66824ad9a566312d9389",
+  "bytes": 578,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 578
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-14",
+  "file": "0127-art-08-sec-14.txt",
+  "heading": "Article VIII, Section 14",
+  "sha256": "333d8c42f4ced1a05a12b8d7b62395a569c5d045635346b93e31ed8d5ca96322",
+  "bytes": 308,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 308
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-15",
+  "file": "0128-art-08-sec-15.txt",
+  "heading": "Article VIII, Section 15",
+  "sha256": "4638e055c32df535f0483e21557871b4f00298aeaacc1989bce1b8e98d8ec4ab",
+  "bytes": 1141,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1141
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-08-sec-16",
+  "file": "0129-art-08-sec-16.txt",
+  "heading": "Article VIII, Section 16",
+  "sha256": "3917dca5a0292e0338411134ebbada636d2f70b6fdc2dd9e22c3a09d99e3357b",
+  "bytes": 222,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 222
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-01",
+  "file": "0130-art-09-a-sec-01.txt",
+  "heading": "Article IX-A, Section 1",
+  "sha256": "f39f461e146c5f9de3aa6f60c5f86ff7e41e5e219c06b228f9830f2a71ff66d5",
+  "bytes": 162,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 162
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-02",
+  "file": "0131-art-09-a-sec-02.txt",
+  "heading": "Article IX-A, Section 2",
+  "sha256": "945ef948e6bf460f00fc75c8b038250effa48730e40640bf816b0c2214d53908",
+  "bytes": 572,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 572
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-03",
+  "file": "0132-art-09-a-sec-03.txt",
+  "heading": "Article IX-A, Section 3",
+  "sha256": "9e85590226eb39cdccdc445a389264d70138f35b0e56936efece29c12876c6cc",
+  "bytes": 129,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 129
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-04",
+  "file": "0133-art-09-a-sec-04.txt",
+  "heading": "Article IX-A, Section 4",
+  "sha256": "990c9aae40679790eec65d56c23d3a2023f6a6d0ba39b4baab570b4ed483c54e",
+  "bytes": 109,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 109
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-05",
+  "file": "0134-art-09-a-sec-05.txt",
+  "heading": "Article IX-A, Section 5",
+  "sha256": "9409b549d4e208a05bc2ff90932fc06b2d59ebd5bb9598fc0b46f41362993e8a",
+  "bytes": 138,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 138
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-06",
+  "file": "0135-art-09-a-sec-06.txt",
+  "heading": "Article IX-A, Section 6",
+  "sha256": "9f867da0408b38ad8f7a3b4eb3d0d95809868163b3cfab590893ec6995179240",
+  "bytes": 216,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 216
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-07",
+  "file": "0136-art-09-a-sec-07.txt",
+  "heading": "Article IX-A, Section 7",
+  "sha256": "67b92561e43cb9d044b12c1c8c8af9c0b56e6c86ea5213962df702b761b00c4e",
+  "bytes": 616,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 616
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-a-sec-08",
+  "file": "0137-art-09-a-sec-08.txt",
+  "heading": "Article IX-A, Section 8",
+  "sha256": "f885b1cf9fc1ced2836358b7900434833219e6ff14480c3c0d2fc7b97131e386",
+  "bytes": 88,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 88
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-01",
+  "file": "0138-art-09-b-sec-01.txt",
+  "heading": "Article IX-B, Section 1",
+  "sha256": "3a195d589faa21dcaae304633eb3f0e52c81fd1db6cfc4ee7cba205d442dcd4d",
+  "bytes": 944,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 944
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-02",
+  "file": "0139-art-09-b-sec-02.txt",
+  "heading": "Article IX-B, Section 2",
+  "sha256": "84abe6a0ac38fa2f60900bdd2a58dd33476ec9c8b7f32f92086b85765623b93e",
+  "bytes": 887,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 887
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-03",
+  "file": "0140-art-09-b-sec-03.txt",
+  "heading": "Article IX-B, Section 3",
+  "sha256": "403166e8f2daed00a73560536942772d2321442d2ed5932e1fe24f809dd68a3d",
+  "bytes": 552,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 552
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-04",
+  "file": "0141-art-09-b-sec-04.txt",
+  "heading": "Article IX-B, Section 4",
+  "sha256": "5379ee5d5fc1782d28bbb5dc082c090bf1fdae21b34da55518c78bb1fc10abf0",
+  "bytes": 118,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 118
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-05",
+  "file": "0142-art-09-b-sec-05.txt",
+  "heading": "Article IX-B, Section 5",
+  "sha256": "bb5fa6f50475a03a5cd93a52ca5ca6d18a6a9d51c062676959d9a9f0ab090975",
+  "bytes": 326,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 326
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-06",
+  "file": "0143-art-09-b-sec-06.txt",
+  "heading": "Article IX-B, Section 6",
+  "sha256": "9e742060f92d4579562903ae65a6691dee98a3ecae19baffe077959794ee6b37",
+  "bytes": 225,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 225
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-07",
+  "file": "0144-art-09-b-sec-07.txt",
+  "heading": "Article IX-B, Section 7",
+  "sha256": "93edb8cfc22d29f921a55a2569efaf334f65ff9afe5f5a235fb74ba7a2780a8e",
+  "bytes": 440,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 440
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-b-sec-08",
+  "file": "0145-art-09-b-sec-08.txt",
+  "heading": "Article IX-B, Section 8",
+  "sha256": "8c82835c79cd7824ac8e916e525589c15b6db6f34078c9fc81c3db13f5718cf7",
+  "bytes": 388,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 388
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-01",
+  "file": "0146-art-09-c-sec-01.txt",
+  "heading": "Article IX-C, Section 1",
+  "sha256": "327de82efd885a5f16ed205dbb3b02e7b0b2eec2beb4c1137df1c84054e45283",
+  "bytes": 1031,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1031
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-02",
+  "file": "0147-art-09-c-sec-02.txt",
+  "heading": "Article IX-C, Section 2",
+  "sha256": "ec1480b450b7cc1f16efc91ab9cfa4b10ea94da5438d2e5f28fea4c4d3f8dce2",
+  "bytes": 3122,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 3122
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-03",
+  "file": "0148-art-09-c-sec-03.txt",
+  "heading": "Article IX-C, Section 3",
+  "sha256": "f450fdcdc56089447685d090735754504da0b05a56ab6a8b7486eeafbd64cbfd",
+  "bytes": 376,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 376
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-04",
+  "file": "0149-art-09-c-sec-04.txt",
+  "heading": "Article IX-C, Section 4",
+  "sha256": "9a274b591ff2f8823515ae5018eb7d69cbf2cbe3524fd4c7024d3c31fdb325c8",
+  "bytes": 763,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 763
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-05",
+  "file": "0150-art-09-c-sec-05.txt",
+  "heading": "Article IX-C, Section 5",
+  "sha256": "587551da4f9927a549a96ba071f0a9d4f7477a8eaf85ce877a9c572e585d8d79",
+  "bytes": 209,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 209
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-06",
+  "file": "0151-art-09-c-sec-06.txt",
+  "heading": "Article IX-C, Section 6",
+  "sha256": "4f52c58267ab6b4babef458e1589c0408069d9cdc7466da4684cb0f4b705ea80",
+  "bytes": 153,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 153
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-07",
+  "file": "0152-art-09-c-sec-07.txt",
+  "heading": "Article IX-C, Section 7",
+  "sha256": "da0c3cb555974c6e7b4259591da140b57036dd3bd9cc9e2749a5d5447daaa2f6",
+  "bytes": 188,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 188
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-08",
+  "file": "0153-art-09-c-sec-08.txt",
+  "heading": "Article IX-C, Section 8",
+  "sha256": "6ca24be65f4dead51a2e15c83b8ee9a618bad3cb07ca8464e95e2cc5d992f9f8",
+  "bytes": 320,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 320
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-09",
+  "file": "0154-art-09-c-sec-09.txt",
+  "heading": "Article IX-C, Section 9",
+  "sha256": "4ef091e2cd72122237613fd9100d75a3cec6562fa295957a197197f5ee11ee24",
+  "bytes": 180,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 180
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-10",
+  "file": "0155-art-09-c-sec-10.txt",
+  "heading": "Article IX-C, Section 10",
+  "sha256": "0f63f4680b7930fd44f34d57a6cfd774c797c8e46defd06a8cb6077ed638cb1f",
+  "bytes": 116,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 116
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-c-sec-11",
+  "file": "0156-art-09-c-sec-11.txt",
+  "heading": "Article IX-C, Section 11",
+  "sha256": "7b1a5941ad4b43c4916464c54a4d59a106c1da60cce83b233262491e74a613ce",
+  "bytes": 339,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 339
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-d-sec-01",
+  "file": "0157-art-09-d-sec-01.txt",
+  "heading": "Article IX-D, Section 1",
+  "sha256": "8194df274a46406ca5312350a21a28b29e1d02ffea9698d34ad4ec1ff60a26db",
+  "bytes": 1143,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1143
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-d-sec-02",
+  "file": "0158-art-09-d-sec-02.txt",
+  "heading": "Article IX-D, Section 2",
+  "sha256": "3bd281a9ac4e7bf106af5974b6b6b3e3a288123d4c9298288ea498418909084e",
+  "bytes": 1759,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1759
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-d-sec-03",
+  "file": "0159-art-09-d-sec-03.txt",
+  "heading": "Article IX-D, Section 3",
+  "sha256": "4b494d77eb8a0fc5283ec5b189b669ea70bffea36554cfe28198adb59f180a9c",
+  "bytes": 198,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 198
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-09-d-sec-04",
+  "file": "0160-art-09-d-sec-04.txt",
+  "heading": "Article IX-D, Section 4",
+  "sha256": "1458142d4d8457b9ebc9c4ba58597c7c77cbb9a7442a971c91dabd7838cf1485",
+  "bytes": 486,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 486
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-01",
+  "file": "0161-art-10-sec-01.txt",
+  "heading": "Article X, Section 1",
+  "sha256": "4ae6f3fedd61406fd63108e2795ac6cdceca1b95223cd61b3f1e06c68d30aad9",
+  "bytes": 244,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 244
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-02",
+  "file": "0162-art-10-sec-02.txt",
+  "heading": "Article X, Section 2",
+  "sha256": "7610350b8bd12addde00845afe961e7c9776db5a2c9496b3f8b5bddf1ff7d55d",
+  "bytes": 81,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 81
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-03",
+  "file": "0163-art-10-sec-03.txt",
+  "heading": "Article X, Section 3",
+  "sha256": "9da29b8aeccf6248c1dd38810306d714091d7266c455f7ce6c4d87f32d729fd1",
+  "bytes": 580,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 580
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-04",
+  "file": "0164-art-10-sec-04.txt",
+  "heading": "Article X, Section 4",
+  "sha256": "bbc76432882f44012c1f405bc575f89ba0d1c46bd96db2bc48b8f927e666e628",
+  "bytes": 346,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 346
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-05",
+  "file": "0165-art-10-sec-05.txt",
+  "heading": "Article X, Section 5",
+  "sha256": "308f635a15f37584005e8ff41e95ae9d42961f4ab2ee549253dc2afce1d66f0c",
+  "bytes": 338,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 338
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-06",
+  "file": "0166-art-10-sec-06.txt",
+  "heading": "Article X, Section 6",
+  "sha256": "e63eebb40daf135bdd1f4286e508fb293b1d56b6d4d8033ab237b6174a2c3199",
+  "bytes": 149,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 149
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-07",
+  "file": "0167-art-10-sec-07.txt",
+  "heading": "Article X, Section 7",
+  "sha256": "c783b7344d00c955c34c5efe4ab75ae09e379fbc0c094137be0525743d1ff259",
+  "bytes": 279,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 279
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-08",
+  "file": "0168-art-10-sec-08.txt",
+  "heading": "Article X, Section 8",
+  "sha256": "bb973024b13786bcd4d52732ad12fb8a9957955295b01ab8dd904cc625e37214",
+  "bytes": 392,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 392
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-09",
+  "file": "0169-art-10-sec-09.txt",
+  "heading": "Article X, Section 9",
+  "sha256": "40e50ae2cc81f4572a717911883cddb040355cda208ed75daa5b32fbb4186974",
+  "bytes": 114,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 114
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-10",
+  "file": "0170-art-10-sec-10.txt",
+  "heading": "Article X, Section 10",
+  "sha256": "47e69cfb7f3bd0985c8a47a84b9aadff317fa40dedef59b5ca3c27e5c6582002",
+  "bytes": 333,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 333
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-11",
+  "file": "0171-art-10-sec-11.txt",
+  "heading": "Article X, Section 11",
+  "sha256": "b528b3910ee9fd98929c8d605c0b01deae86fdee270a8c528fa3671494478680",
+  "bytes": 437,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 437
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-12",
+  "file": "0172-art-10-sec-12.txt",
+  "heading": "Article X, Section 12",
+  "sha256": "e94d610e1f4e8128b204e10a2989fe8cc2954f8d1366824e7b85a42728445a08",
+  "bytes": 384,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 384
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-13",
+  "file": "0173-art-10-sec-13.txt",
+  "heading": "Article X, Section 13",
+  "sha256": "eada5c8bfc7b06f01edb1dd5dfbb3bb33fc47aa3100d031ccd7c402e206be816",
+  "bytes": 186,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 186
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-14",
+  "file": "0174-art-10-sec-14.txt",
+  "heading": "Article X, Section 14",
+  "sha256": "8f900ef3da0b5d2113ad5d5eaf6e30e43e281b4cb1e376799ec91254c55aaba3",
+  "bytes": 461,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 461
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-15",
+  "file": "0175-art-10-sec-15.txt",
+  "heading": "Article X, Section 15",
+  "sha256": "0053ef6528057ffde46f96a6d6fc63029fe88e8e35261fa215cbb37beca7e07b",
+  "bytes": 439,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 439
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-16",
+  "file": "0176-art-10-sec-16.txt",
+  "heading": "Article X, Section 16",
+  "sha256": "ae38eaa4eb882b53e3f8b8e6dc5138241175970e34dff45afb64c4ec842c0aa8",
+  "bytes": 133,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 133
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-17",
+  "file": "0177-art-10-sec-17.txt",
+  "heading": "Article X, Section 17",
+  "sha256": "2911b074d257325f672c22f8a44ab0b5a5e69e1731326f2f31cb1d3b98f1b9ce",
+  "bytes": 168,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 168
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-18",
+  "file": "0178-art-10-sec-18.txt",
+  "heading": "Article X, Section 18",
+  "sha256": "3acd95e1a7b7ceed828ae96f6324365dbb452ee926f43e086e9f0bc0a1939116",
+  "bytes": 980,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 980
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-19",
+  "file": "0179-art-10-sec-19.txt",
+  "heading": "Article X, Section 19",
+  "sha256": "1d5614109f541d8ddc4132e92e18c97c7f9b6fb37bd4de1c34bdbf2e05ccc424",
+  "bytes": 227,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 227
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-20",
+  "file": "0180-art-10-sec-20.txt",
+  "heading": "Article X, Section 20",
+  "sha256": "f5badfe02be53c127e6cf5427d6e9d1ed904884acad96cf0cf4543e591ead2f5",
+  "bytes": 666,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 666
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-10-sec-21",
+  "file": "0181-art-10-sec-21.txt",
+  "heading": "Article X, Section 21",
+  "sha256": "bc788911c966d065e588d739390638c46e4ed71739d51a259a168d2ce4f59306",
+  "bytes": 318,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 318
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-01",
+  "file": "0182-art-11-sec-01.txt",
+  "heading": "Article XI, Section 1",
+  "sha256": "832d851501bce2a7dc70c70ccf2383ba176d2fb0632a666757e063a2fa241584",
+  "bytes": 252,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 252
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-02",
+  "file": "0183-art-11-sec-02.txt",
+  "heading": "Article XI, Section 2",
+  "sha256": "1e0ab81d19d5d9f8a3b7c391d3fb7a263bb088b5d61640ef503c5308f63d9469",
+  "bytes": 450,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 450
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-03",
+  "file": "0184-art-11-sec-03.txt",
+  "heading": "Article XI, Section 3",
+  "sha256": "2aeb36fcd441855cda5c3d0edee9f603edde608bf370aa3318011fc48159be75",
+  "bytes": 2142,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2142
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-04",
+  "file": "0185-art-11-sec-04.txt",
+  "heading": "Article XI, Section 4",
+  "sha256": "6fb35df5e12f291c0b4065b7fbb4b9b446b7a8f3aa13bb86f952bc5468a5d069",
+  "bytes": 167,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 167
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-05",
+  "file": "0186-art-11-sec-05.txt",
+  "heading": "Article XI, Section 5",
+  "sha256": "96467097e269264e0037541f87ee4745a3b9db1934b1f10948cd3e2273022c1e",
+  "bytes": 286,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 286
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-06",
+  "file": "0187-art-11-sec-06.txt",
+  "heading": "Article XI, Section 6",
+  "sha256": "297be222ceaa64c6847a54cbbb5bccdfbbcd668695176803ef6353580f050940",
+  "bytes": 167,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 167
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-07",
+  "file": "0188-art-11-sec-07.txt",
+  "heading": "Article XI, Section 7",
+  "sha256": "74ff8e2e41099be4e8541b55ef3262b3aff4c82a66f62b321ae3e4eba106a64b",
+  "bytes": 285,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 285
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-08",
+  "file": "0189-art-11-sec-08.txt",
+  "heading": "Article XI, Section 8",
+  "sha256": "f32d0bbe7da6f8593ccd054093c597650b09e061539ef420fe059c0720a6ff56",
+  "bytes": 598,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 598
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-09",
+  "file": "0190-art-11-sec-09.txt",
+  "heading": "Article XI, Section 9",
+  "sha256": "508a66eaa67f0c2b876b08112078b57b409047ef2eae4f5140e04c450ca4958d",
+  "bytes": 337,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 337
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-10",
+  "file": "0191-art-11-sec-10.txt",
+  "heading": "Article XI, Section 10",
+  "sha256": "ec52be9919aa211575cbe025fc7a62270cfc1fac29b53c003b730cb82e0b329c",
+  "bytes": 234,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 234
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-11",
+  "file": "0192-art-11-sec-11.txt",
+  "heading": "Article XI, Section 11",
+  "sha256": "aa3dbf1240e97668bea457f5b61b38d4d7a8a64637860c996c1c3ff90429c367",
+  "bytes": 221,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 221
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-12",
+  "file": "0193-art-11-sec-12.txt",
+  "heading": "Article XI, Section 12",
+  "sha256": "45f22618a1717d8e32f4316839f47be4428542f681e81e1fddf957b7117f0566",
+  "bytes": 401,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 401
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-13",
+  "file": "0194-art-11-sec-13.txt",
+  "heading": "Article XI, Section 13",
+  "sha256": "0f76d9f72e3c02e6d26e3791985a2aa5868e6ed9a728a62d1014b06638858079",
+  "bytes": 1915,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1915
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-14",
+  "file": "0195-art-11-sec-14.txt",
+  "heading": "Article XI, Section 14",
+  "sha256": "6703e87ebf08bfed4185a103641b698d278e0d1f7a7bb555e0f30be9cdd755cb",
+  "bytes": 150,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 150
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-15",
+  "file": "0196-art-11-sec-15.txt",
+  "heading": "Article XI, Section 15",
+  "sha256": "2d02379dcc11860a7c7dbc04338c1698b3b9cf54fbf9bad425450fe5f7cf7ebb",
+  "bytes": 217,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 217
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-16",
+  "file": "0197-art-11-sec-16.txt",
+  "heading": "Article XI, Section 16",
+  "sha256": "d49867bc70ac5507a4b90d1cf9bd8f7c2d9d7328ccd1ce6da6e8716dda6b2321",
+  "bytes": 441,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 441
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-17",
+  "file": "0198-art-11-sec-17.txt",
+  "heading": "Article XI, Section 17",
+  "sha256": "2c2335a052974227184ba1ba0350d2e3755b76d41b8970b409688f5c88581c9b",
+  "bytes": 515,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 515
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-11-sec-18",
+  "file": "0199-art-11-sec-18.txt",
+  "heading": "Article XI, Section 18",
+  "sha256": "707947a7588544fc6f2a44cb144a5bbecd356be62a01c1ae5ea334bc36653b95",
+  "bytes": 276,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 276
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-01",
+  "file": "0200-art-12-sec-01.txt",
+  "heading": "Article XII, Section 1",
+  "sha256": "8a8dc4b6be6b34a6b87171dcf192f9ffa22d3ba2c9e3be6bc1b97d8583e44a8e",
+  "bytes": 1014,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1014
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-02",
+  "file": "0201-art-12-sec-02.txt",
+  "heading": "Article XII, Section 2",
+  "sha256": "b755bdc989c01492dee21953851e28207a40e52609706087eb81f4df4b3aa89f",
+  "bytes": 2147,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2147
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-03",
+  "file": "0202-art-12-sec-03.txt",
+  "heading": "Article XII, Section 3",
+  "sha256": "cb6bc93d93720a83ab5ef9f7885c1ebeb0e1190a8f1c419dbe855d07766c5cb4",
+  "bytes": 1020,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1020
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-04",
+  "file": "0203-art-12-sec-04.txt",
+  "heading": "Article XII, Section 4",
+  "sha256": "66dbe46455453b7fe0edfc82c0c36fae50ee1b4a5abb5189bf884c43a9efebed",
+  "bytes": 433,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 433
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-05",
+  "file": "0204-art-12-sec-05.txt",
+  "heading": "Article XII, Section 5",
+  "sha256": "216055c72e932c070dc7973d443260fce746da13340e0173532ebde0fced3946",
+  "bytes": 425,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 425
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-06",
+  "file": "0205-art-12-sec-06.txt",
+  "heading": "Article XII, Section 6",
+  "sha256": "b584786558bca0c76d6307bc78ed1d8861a6dec0b0d085509685e7bd21a3c5e8",
+  "bytes": 413,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 413
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-07",
+  "file": "0206-art-12-sec-07.txt",
+  "heading": "Article XII, Section 7",
+  "sha256": "a008f09d28cbe54319c6024a5600c5878240bff4982b0bee44441756fc7e0cb3",
+  "bytes": 210,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 210
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-08",
+  "file": "0207-art-12-sec-08.txt",
+  "heading": "Article XII, Section 8",
+  "sha256": "c8cccde138126621973a16dafa45d0ca10bd8a5b28f8446af1a9b1680fbe2990",
+  "bytes": 231,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 231
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-09",
+  "file": "0208-art-12-sec-09.txt",
+  "heading": "Article XII, Section 9",
+  "sha256": "c8087995f14930efa74838296d3820096985c1f6879d90bb2a7cd8f012686186",
+  "bytes": 509,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 509
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-10",
+  "file": "0209-art-12-sec-10.txt",
+  "heading": "Article XII, Section 10",
+  "sha256": "0178f792791c1d7792a4942b3dc3f2cd424f270592fbe28b9afd6644474612dc",
+  "bytes": 810,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 810
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-11",
+  "file": "0210-art-12-sec-11.txt",
+  "heading": "Article XII, Section 11",
+  "sha256": "9789c3de3bc72a113bf8ced510c2a7aa7ec17a9d099782f4e22e52b8c5b6392b",
+  "bytes": 991,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 991
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-12",
+  "file": "0211-art-12-sec-12.txt",
+  "heading": "Article XII, Section 12",
+  "sha256": "b5288fdccb92f281cd0001d825ccacc154cacb81bbadf81ea90604df29af2239",
+  "bytes": 174,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 174
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-13",
+  "file": "0212-art-12-sec-13.txt",
+  "heading": "Article XII, Section 13",
+  "sha256": "a6805190d5df10715c9d431f15ae3e1854ee189c8b1a551ad229c8812d9e16e0",
+  "bytes": 175,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 175
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-14",
+  "file": "0213-art-12-sec-14.txt",
+  "heading": "Article XII, Section 14",
+  "sha256": "1eb210d171253c52c478246b82dab0e258bbcb043a2ea1a5300488b9d2b5a23b",
+  "bytes": 481,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 481
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-15",
+  "file": "0214-art-12-sec-15.txt",
+  "heading": "Article XII, Section 15",
+  "sha256": "b3b0f273dbc47df9c59c66f8ff76be1535ee4bd5bf8ea398fcf8e17949c7a80a",
+  "bytes": 159,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 159
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-16",
+  "file": "0215-art-12-sec-16.txt",
+  "heading": "Article XII, Section 16",
+  "sha256": "c53d8bdd5e04d6fe98c40921edce22b3c4a13daebca79c42a0ec1bff294bbde6",
+  "bytes": 314,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 314
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-17",
+  "file": "0216-art-12-sec-17.txt",
+  "heading": "Article XII, Section 17",
+  "sha256": "4c9474d1a3391c7669be9f41a457ab22f80752e6a9dfa17d24e2985e35b6b12a",
+  "bytes": 289,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 289
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-18",
+  "file": "0217-art-12-sec-18.txt",
+  "heading": "Article XII, Section 18",
+  "sha256": "a15039fc1da1a301b8d9edd15f5ac52f02328def07215b3f665350b3cb571e3b",
+  "bytes": 256,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 256
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-19",
+  "file": "0218-art-12-sec-19.txt",
+  "heading": "Article XII, Section 19",
+  "sha256": "d5ed4897faa025fcf5c66ad1eda8f1197218a2846cde9423aed2d2a268ad270e",
+  "bytes": 175,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 175
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-20",
+  "file": "0219-art-12-sec-20.txt",
+  "heading": "Article XII, Section 20",
+  "sha256": "6e1a2ffb93547065172165cb628f507d7d345b88add1d51c216bbeab7aac238a",
+  "bytes": 821,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 821
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-21",
+  "file": "0220-art-12-sec-21.txt",
+  "heading": "Article XII, Section 21",
+  "sha256": "eaf28c8d24aeb8732cb905fcb3fea94d6b6d6037006430466be6c0b01373626d",
+  "bytes": 224,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 224
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-12-sec-22",
+  "file": "0221-art-12-sec-22.txt",
+  "heading": "Article XII, Section 22",
+  "sha256": "e7a1bbb2196e5efbc67a14715d59c7a8dd1253412e97117748688cb4d048dd71",
+  "bytes": 207,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 207
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-01",
+  "file": "0222-art-13-sec-01.txt",
+  "heading": "Article XIII, Section 1",
+  "sha256": "f47eaf9d995cbb6bcb4c09151a3bfd4fc6f2e49245669abe9f5b2dc1027ea100",
+  "bytes": 425,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 425
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-02",
+  "file": "0223-art-13-sec-02.txt",
+  "heading": "Article XIII, Section 2",
+  "sha256": "2565eb8292af641707d3115e345080ce70f8fca343e32d80ddef059bd81e04ca",
+  "bytes": 154,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 154
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-03",
+  "file": "0224-art-13-sec-03.txt",
+  "heading": "Article XIII, Section 3",
+  "sha256": "d9ac952d3b31a959a84c2928c6ba24483deced115c198461bc3cb1cfd869b467",
+  "bytes": 1109,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1109
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-04",
+  "file": "0225-art-13-sec-04.txt",
+  "heading": "Article XIII, Section 4",
+  "sha256": "5bb74ff708391528039eb864d8e0f8c5093152b7d5597cd935bcd6a3e8f968a5",
+  "bytes": 757,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 757
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-05",
+  "file": "0226-art-13-sec-05.txt",
+  "heading": "Article XIII, Section 5",
+  "sha256": "65fbf91dd21167cd355073dcdb07b488f28129d4aa9f58ad650f8f7288daa59b",
+  "bytes": 395,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 395
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-06",
+  "file": "0227-art-13-sec-06.txt",
+  "heading": "Article XIII, Section 6",
+  "sha256": "28266e90f8d47f9f2d56588a715ae57649f514695d5e81b35cd4dd3197d5504a",
+  "bytes": 558,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 558
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-07",
+  "file": "0228-art-13-sec-07.txt",
+  "heading": "Article XIII, Section 7",
+  "sha256": "220237341c6710023a88b0252b0e6dacb719737ef6f426d3f2415b33febec9e8",
+  "bytes": 646,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 646
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-08",
+  "file": "0229-art-13-sec-08.txt",
+  "heading": "Article XIII, Section 8",
+  "sha256": "85bcc355d28936a19d80bf4ff0d3eff013bb67df7fca804ba273b6597ef3c361",
+  "bytes": 325,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 325
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-09",
+  "file": "0230-art-13-sec-09.txt",
+  "heading": "Article XIII, Section 9",
+  "sha256": "812dceb648c4cab54e0e2417ae43287c3148fdf1a91000767054f757fed267ca",
+  "bytes": 500,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 500
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-10",
+  "file": "0231-art-13-sec-10.txt",
+  "heading": "Article XIII, Section 10",
+  "sha256": "91e229c1f99659ab634d3eb6dff718d3691ba2636f806505295c565f397a8efa",
+  "bytes": 311,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 311
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-11",
+  "file": "0232-art-13-sec-11.txt",
+  "heading": "Article XIII, Section 11",
+  "sha256": "5740f2d39a8d9a7868cd54e5d05af2caf09482e2d36295a138cc3ec531084ed7",
+  "bytes": 396,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 396
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-12",
+  "file": "0233-art-13-sec-12.txt",
+  "heading": "Article XIII, Section 12",
+  "sha256": "03babbc6a8e6009bd08d8c1a68a6751ca4c19683f22b22e039d178d2df0a88cb",
+  "bytes": 218,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 218
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-13",
+  "file": "0234-art-13-sec-13.txt",
+  "heading": "Article XIII, Section 13",
+  "sha256": "422f7648e1dfe180704b03b32e19fc2ab4d60b55c71b7142a8ce736a85697d90",
+  "bytes": 185,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 185
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-14",
+  "file": "0235-art-13-sec-14.txt",
+  "heading": "Article XIII, Section 14",
+  "sha256": "c0085ec37708f99c279a27f29c5bbd21c8d73f7a0a096d292d6774a63d4b0120",
+  "bytes": 295,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 295
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-15",
+  "file": "0236-art-13-sec-15.txt",
+  "heading": "Article XIII, Section 15",
+  "sha256": "28b86bc98af69f0ed4b5676a14245a37a79ecb15f2dd7aae537fe439c493ac5a",
+  "bytes": 433,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 433
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-16",
+  "file": "0237-art-13-sec-16.txt",
+  "heading": "Article XIII, Section 16",
+  "sha256": "3e727c0c31213b87d730d75b00d6c874cbd7fc42be2ed782f4b4ceee4d837d73",
+  "bytes": 280,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 280
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-17",
+  "file": "0238-art-13-sec-17.txt",
+  "heading": "Article XIII, Section 17",
+  "sha256": "885ed6cd5510c594739bb0642dcf3849e732c3119341324f264979ed43c0ee11",
+  "bytes": 652,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 652
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-18",
+  "file": "0239-art-13-sec-18.txt",
+  "heading": "Article XIII, Section 18",
+  "sha256": "555f0cf4878fb9fa4478be2bb26be914bf1b1e1c245899f45719120daeedac32",
+  "bytes": 1611,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1611
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-13-sec-19",
+  "file": "0240-art-13-sec-19.txt",
+  "heading": "Article XIII, Section 19",
+  "sha256": "7a313eda59ea4ca53990819ff9dde0cc3417189ba7aa63258b5031d6c7d4509a",
+  "bytes": 180,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 180
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-01",
+  "file": "0241-art-14-sec-01.txt",
+  "heading": "Article XIV, Section 1",
+  "sha256": "569dd85c66c742bc2baeb404d4907db18f94536fb2373e27c05a0cad790c5aa8",
+  "bytes": 182,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 182
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-02",
+  "file": "0242-art-14-sec-02.txt",
+  "heading": "Article XIV, Section 2",
+  "sha256": "b93d4aa1c55afe5ad56ef8bd703ca60d7f99eaef911987ed0cfad7add4edc88f",
+  "bytes": 971,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 971
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-03",
+  "file": "0243-art-14-sec-03.txt",
+  "heading": "Article XIV, Section 3",
+  "sha256": "762396b8cafc1d1b764fd53a7ae641ae623d6d62089713523e743794832d5467",
+  "bytes": 934,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 934
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-04",
+  "file": "0244-art-14-sec-04.txt",
+  "heading": "Article XIV, Section 4",
+  "sha256": "4d51168d74342f16fc752928f3d5c586a87029136a5b09e296a4d63d038d1f29",
+  "bytes": 1804,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1804
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-05",
+  "file": "0245-art-14-sec-05.txt",
+  "heading": "Article XIV, Section 5",
+  "sha256": "a83690fba25a8ef3894e7dfd45aa43ae744d304ba18ddc51c230e92c041c885d",
+  "bytes": 835,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 835
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-06",
+  "file": "0246-art-14-sec-06.txt",
+  "heading": "Article XIV, Section 6",
+  "sha256": "4e7aaa7030f8bafc376e7032edaaf2c01c078c60c40e72ec81388e21c2797482",
+  "bytes": 422,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 422
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-07",
+  "file": "0247-art-14-sec-07.txt",
+  "heading": "Article XIV, Section 7",
+  "sha256": "f859a933fe3e5199d4e10690e42f72aaffc49c9a78c3b9ab0b3bc16807ebc1d7",
+  "bytes": 365,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 365
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-08",
+  "file": "0248-art-14-sec-08.txt",
+  "heading": "Article XIV, Section 8",
+  "sha256": "fcba406b93ff3779f9206e7ce3616ebe8165b3736157e1c57c9f233f2fa29cdc",
+  "bytes": 149,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 149
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-09",
+  "file": "0249-art-14-sec-09.txt",
+  "heading": "Article XIV, Section 9",
+  "sha256": "8ea6c4e292bb793d8393b91c598ac74a5b88d6e7126a8819760c6e3b3a398b46",
+  "bytes": 275,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 275
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-10",
+  "file": "0250-art-14-sec-10.txt",
+  "heading": "Article XIV, Section 10",
+  "sha256": "b71d1572b701deeb0152d46d15967834e6a1e7b09695618c5ca0a673639d4e55",
+  "bytes": 436,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 436
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-11",
+  "file": "0251-art-14-sec-11.txt",
+  "heading": "Article XIV, Section 11",
+  "sha256": "b0515eea4cf4b732219d6c64e57fc13f5376b52ce11fe47b603689809b9ff82b",
+  "bytes": 356,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 356
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-12",
+  "file": "0252-art-14-sec-12.txt",
+  "heading": "Article XIV, Section 12",
+  "sha256": "957ac0203496c2a79ba700105fb63d8e844eb9f026da164d69fb9f3d8d543bc7",
+  "bytes": 310,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 310
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-13",
+  "file": "0253-art-14-sec-13.txt",
+  "heading": "Article XIV, Section 13",
+  "sha256": "dd34a7bb48dbfd85106c2e07bbdf5f4913197154e358d126c826ac7a1cad2127",
+  "bytes": 261,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 261
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-14",
+  "file": "0254-art-14-sec-14.txt",
+  "heading": "Article XIV, Section 14",
+  "sha256": "c2fabaf8b5830556042e56ced20b7a32269612fbdfe0f3dfd7677468a8cc22a6",
+  "bytes": 221,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 221
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-15",
+  "file": "0255-art-14-sec-15.txt",
+  "heading": "Article XIV, Section 15",
+  "sha256": "bd1875da17006fd390981c38ac1f171ada4af02ab525131cbf04ac1a45802535",
+  "bytes": 210,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 210
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-16",
+  "file": "0256-art-14-sec-16.txt",
+  "heading": "Article XIV, Section 16",
+  "sha256": "40e964b1d049052edf8496d97823711c1376f0f84d48fc4066de57511a136737",
+  "bytes": 189,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 189
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-17",
+  "file": "0257-art-14-sec-17.txt",
+  "heading": "Article XIV, Section 17",
+  "sha256": "7a72f244ae0f7b62e3000f725fdcf67dcaa17faf9f7c25d29ec88f6dad672568",
+  "bytes": 257,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 257
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-18",
+  "file": "0258-art-14-sec-18.txt",
+  "heading": "Article XIV, Section 18",
+  "sha256": "a81a7c59a3151d69c819962cfebbb9a67778b1b397f91b336a242694d0b923c3",
+  "bytes": 336,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 336
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-14-sec-19",
+  "file": "0259-art-14-sec-19.txt",
+  "heading": "Article XIV, Section 19",
+  "sha256": "27da5bbea48594e055473ae8960a6ca1b3bb76272f3dbd60892674ef3688c648",
+  "bytes": 439,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 439
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-15-sec-01",
+  "file": "0260-art-15-sec-01.txt",
+  "heading": "Article XV, Section 1",
+  "sha256": "7f7eb6dbf49d4548a2a52dbeb57918c79cddc8349d618ae46d4eac1e0482547c",
+  "bytes": 176,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 176
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-15-sec-02",
+  "file": "0261-art-15-sec-02.txt",
+  "heading": "Article XV, Section 2",
+  "sha256": "25f6c3d7de8cd8c8b942c7eaeb5e832cdbcc6e63e0b969374535769b18c0d592",
+  "bytes": 126,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 126
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-15-sec-03",
+  "file": "0262-art-15-sec-03.txt",
+  "heading": "Article XV, Section 3",
+  "sha256": "74665e26030b16fe3cc20d76256bc719cbc620de9f7f09501d734f1739be601a",
+  "bytes": 590,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 590
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-15-sec-04",
+  "file": "0263-art-15-sec-04.txt",
+  "heading": "Article XV, Section 4",
+  "sha256": "71533995beec10d3d36e96b170d1027c3bda7b5191a75a0d1d7eb99c7ac03156",
+  "bytes": 137,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 137
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-01",
+  "file": "0264-art-16-sec-01.txt",
+  "heading": "Article XVI, Section 1",
+  "sha256": "8f0fc36068a0714d915d21814aa1ebd2b96f3fb46eadb945e3b8579cf56f65f6",
+  "bytes": 161,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 161
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-02",
+  "file": "0265-art-16-sec-02.txt",
+  "heading": "Article XVI, Section 2",
+  "sha256": "85cbb34e211d61f967781f6ba57edb532921ceec35cefa9dd00ce92a5226eb1b",
+  "bytes": 306,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 306
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-03",
+  "file": "0266-art-16-sec-03.txt",
+  "heading": "Article XVI, Section 3",
+  "sha256": "cd1a4180fe5554d08499d45414de8869c199d39c53ee52520e8fcab461a1a6c2",
+  "bytes": 57,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 57
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-04",
+  "file": "0267-art-16-sec-04.txt",
+  "heading": "Article XVI, Section 4",
+  "sha256": "de53b7e8777fa5bf137bbaf1e9f35aa43ac06f8141b1b98a69b34a288e8557a6",
+  "bytes": 236,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 236
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-05",
+  "file": "0268-art-16-sec-05.txt",
+  "heading": "Article XVI, Section 5",
+  "sha256": "188d08c90b5a1a24b7daade791a7d7bed144a6df8edc9ec23ec6ec97b7c78b89",
+  "bytes": 1294,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1294
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-06",
+  "file": "0269-art-16-sec-06.txt",
+  "heading": "Article XVI, Section 6",
+  "sha256": "ba629b0756e7dc5b7920bb94dd6ae564a63a56a90e0c8623053c15499eca2ccd",
+  "bytes": 298,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 298
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-07",
+  "file": "0270-art-16-sec-07.txt",
+  "heading": "Article XVI, Section 7",
+  "sha256": "ae766b5ec63d0c8985d2731e10b9fb5246daac7b3a4b0dd43347524809333f77",
+  "bytes": 397,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 397
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-08",
+  "file": "0271-art-16-sec-08.txt",
+  "heading": "Article XVI, Section 8",
+  "sha256": "413c4bb294a906d04a0a61c590010966acf3f7aa8e87f2ffbe78a14aed1160d7",
+  "bytes": 160,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 160
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-09",
+  "file": "0272-art-16-sec-09.txt",
+  "heading": "Article XVI, Section 9",
+  "sha256": "0b5609b6637babbdb601b53cd2de6ee1e65d77b02a99d78f8a48af35f5e907f6",
+  "bytes": 112,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 112
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-10",
+  "file": "0273-art-16-sec-10.txt",
+  "heading": "Article XVI, Section 10",
+  "sha256": "513f5a29929d25de0eba6800ef34c107eacfbc2ee48432e5e2239d4c90bc4d4d",
+  "bytes": 361,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 361
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-11",
+  "file": "0274-art-16-sec-11.txt",
+  "heading": "Article XVI, Section 11",
+  "sha256": "8a27de18c9418977d73ae75c026590d95c4fdae07fe46efb16a04ab9d0a73047",
+  "bytes": 1015,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1015
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-16-sec-12",
+  "file": "0275-art-16-sec-12.txt",
+  "heading": "Article XVI, Section 12",
+  "sha256": "19ec94d04583e4552d655b50e81e139577778551341dcd29dffb86d8251dc24a",
+  "bytes": 205,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 205
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-17-sec-01",
+  "file": "0276-art-17-sec-01.txt",
+  "heading": "Article XVII, Section 1",
+  "sha256": "99fae1e308d0d76a3a359c7ab15a0b595d55c42a40dd323213d6def1244ca614",
+  "bytes": 185,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 185
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-17-sec-02",
+  "file": "0277-art-17-sec-02.txt",
+  "heading": "Article XVII, Section 2",
+  "sha256": "cdb232e5a1477d7dd42e4aab16cef3485159d81ac20608de763ca41dd8acc6c5",
+  "bytes": 566,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 566
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-17-sec-03",
+  "file": "0278-art-17-sec-03.txt",
+  "heading": "Article XVII, Section 3",
+  "sha256": "f3e5514721c53a39997f370a34622e4656fe080bd597e76f8c5ea227d2d48ea4",
+  "bytes": 216,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 216
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-17-sec-04",
+  "file": "0279-art-17-sec-04.txt",
+  "heading": "Article XVII, Section 4",
+  "sha256": "d9950d350f692251a6a9830226a188981309d0849eb5a602dc1b48fd25e3b572",
+  "bytes": 567,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 567
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-01",
+  "file": "0280-art-18-sec-01.txt",
+  "heading": "Article XVIII, Section 1",
+  "sha256": "890e00aa8fc1996b4bee62205df1c49e9d9b72edda8d63fd3973533888d166b6",
+  "bytes": 403,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 403
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-02",
+  "file": "0281-art-18-sec-02.txt",
+  "heading": "Article XVIII, Section 2",
+  "sha256": "e668379e4813f1ddd7efb479867c97606002282ea2e6d3513cd908a6b5d408af",
+  "bytes": 340,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 340
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-03",
+  "file": "0282-art-18-sec-03.txt",
+  "heading": "Article XVIII, Section 3",
+  "sha256": "11ac517edf86a230b232f3e8617e8be059db41c85f476d210fe6ea29d72bdf24",
+  "bytes": 226,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 226
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-04",
+  "file": "0283-art-18-sec-04.txt",
+  "heading": "Article XVIII, Section 4",
+  "sha256": "0ae7eb104f9bcb378c48b28a2b8a2e01baf6b2a69321a598a3b5c8da5ac08096",
+  "bytes": 203,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 203
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-05",
+  "file": "0284-art-18-sec-05.txt",
+  "heading": "Article XVIII, Section 5",
+  "sha256": "7066ef928df2647719754b010c7bc5717b32fb1c5a217a1903775ce14d211c73",
+  "bytes": 345,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 345
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-06",
+  "file": "0285-art-18-sec-06.txt",
+  "heading": "Article XVIII, Section 6",
+  "sha256": "05ec04b892335be9123532bfd8e3dfef29699fc731159be2a86d59d988c84555",
+  "bytes": 118,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 118
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-07",
+  "file": "0286-art-18-sec-07.txt",
+  "heading": "Article XVIII, Section 7",
+  "sha256": "2b15fc54680d238b4249149310ba3c9e91fbc4890d0b7952c642bf5058708236",
+  "bytes": 232,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 232
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-08",
+  "file": "0287-art-18-sec-08.txt",
+  "heading": "Article XVIII, Section 8",
+  "sha256": "af4016161601eb8dd5a40b7239a9c2e567e68a985edf9c6858c577c4476051fe",
+  "bytes": 207,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 207
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-09",
+  "file": "0288-art-18-sec-09.txt",
+  "heading": "Article XVIII, Section 9",
+  "sha256": "4f223932e81b9deb4cd8c7c2ca2272eeb34aec3c165098c57c26e9cef7ff0b7f",
+  "bytes": 182,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 182
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-10",
+  "file": "0289-art-18-sec-10.txt",
+  "heading": "Article XVIII, Section 10",
+  "sha256": "4ed462fb8a732c1c4e48032e7f66c35eae7d03cdc2aaad1edde60c45aeff0c10",
+  "bytes": 375,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 375
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-11",
+  "file": "0290-art-18-sec-11.txt",
+  "heading": "Article XVIII, Section 11",
+  "sha256": "2b2194e96dcf24a68bdf3888535f2ba8b66f1bb9d285a22f33c74f1017405f59",
+  "bytes": 207,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 207
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-12",
+  "file": "0291-art-18-sec-12.txt",
+  "heading": "Article XVIII, Section 12",
+  "sha256": "3005fd52ba456d0452abbc3ac2d330859586d09d47612bebd8021be3ec2062b0",
+  "bytes": 358,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 358
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-13",
+  "file": "0292-art-18-sec-13.txt",
+  "heading": "Article XVIII, Section 13",
+  "sha256": "3367b4a09748e09b37ef435e86c8f8d8bfeed37cf59304fa60a9af66acbfcf57",
+  "bytes": 275,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 275
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-14",
+  "file": "0293-art-18-sec-14.txt",
+  "heading": "Article XVIII, Section 14",
+  "sha256": "70c485d688ee3800e84b11a3b2320594d09552743d219fc063971ccf539004be",
+  "bytes": 244,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 244
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-15",
+  "file": "0294-art-18-sec-15.txt",
+  "heading": "Article XVIII, Section 15",
+  "sha256": "7b55da315e9a76cfc6c766c4eaaad0b81ce37c0a59b0376d0ebee6d286f039e2",
+  "bytes": 472,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 472
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-16",
+  "file": "0295-art-18-sec-16.txt",
+  "heading": "Article XVIII, Section 16",
+  "sha256": "a8a3b9c7819a6a35398ff2bd1149a49c6230b7b36e003d1372be00ba8607e49e",
+  "bytes": 800,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 800
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-17",
+  "file": "0296-art-18-sec-17.txt",
+  "heading": "Article XVIII, Section 17",
+  "sha256": "785616626904ba52cbcd499a05b6fe176c7bfade665fb411980378d0206d4379",
+  "bytes": 590,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 590
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-18",
+  "file": "0297-art-18-sec-18.txt",
+  "heading": "Article XVIII, Section 18",
+  "sha256": "0978faf57aaa87562cdfbc55bfd0e4528577a33b40f28d94be8e1005b2b30696",
+  "bytes": 155,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 155
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-19",
+  "file": "0298-art-18-sec-19.txt",
+  "heading": "Article XVIII, Section 19",
+  "sha256": "eb950661d9111461e741f549b77772abacb561f1c9ad90014027856ef0a547dd",
+  "bytes": 320,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 320
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-20",
+  "file": "0299-art-18-sec-20.txt",
+  "heading": "Article XVIII, Section 20",
+  "sha256": "42fdf43c628cd9104e1a0283decfadb99f408db41feb224a637826d3988f78d7",
+  "bytes": 149,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 149
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-21",
+  "file": "0300-art-18-sec-21.txt",
+  "heading": "Article XVIII, Section 21",
+  "sha256": "adb14db4f2384f9ab956d6f4ba9af865cc3f2dfb632e15c4975202e42c2c6265",
+  "bytes": 443,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 443
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-22",
+  "file": "0301-art-18-sec-22.txt",
+  "heading": "Article XVIII, Section 22",
+  "sha256": "fcbbfb550bc390e57a48d7a28ce13198bf36d659f4832a4ed515571ecbfe8951",
+  "bytes": 208,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 208
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-23",
+  "file": "0302-art-18-sec-23.txt",
+  "heading": "Article XVIII, Section 23",
+  "sha256": "a6c5ee1606e242a6974263d7b943a38fb32de312b08ae29e78eb058a5d0e1da6",
+  "bytes": 256,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 256
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-24",
+  "file": "0303-art-18-sec-24.txt",
+  "heading": "Article XVIII, Section 24",
+  "sha256": "6b583c29d22f13c17cfe3d9541bf46decfa12f54701fdca6674f392542662b40",
+  "bytes": 332,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 332
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-25",
+  "file": "0304-art-18-sec-25.txt",
+  "heading": "Article XVIII, Section 25",
+  "sha256": "845f798ac2bc937879961c74e7c3775ad19f37f6024919bc0140eff8b3db4494",
+  "bytes": 495,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 495
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-26",
+  "file": "0305-art-18-sec-26.txt",
+  "heading": "Article XVIII, Section 26",
+  "sha256": "97fc834b75695ab44163dd7e4bcdbeb4c6b45340c7458ff6155847f4a50ab310",
+  "bytes": 1012,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1012
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "art-18-sec-27",
+  "file": "0306-art-18-sec-27.txt",
+  "heading": "Article XVIII, Section 27",
+  "sha256": "5accc02c5a2699179007387001963bba37dc7cec9a4bf06e53b449d5913bdd32",
+  "bytes": 198,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 198
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ },
+ {
+  "law": "const1987",
+  "unit_key": "preamble",
+  "file": "0307-preamble.txt",
+  "heading": "Preamble",
+  "sha256": "402339837edaa9b013259fd13c2d1f309418053e8ecfaba26ef7cb876b417663",
+  "bytes": 467,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 467
+   }
+  ],
+  "source": "lexifina-pin finding aid; Gazette fingerprint in data/fingerprint-const.json"
+ }
+]

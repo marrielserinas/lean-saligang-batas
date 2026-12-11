@@ -88,6 +88,36 @@
   url: https://github.com/lexifina/philippines-law
   tool: browser
   notes: Pin recorded in data/corpus/pin.json; re-fingerprint against W1/W2 before proving
+- id: w1-gazette-constitution-1987
+  role: witness
+  url: https://www.officialgazette.gov.ph/constitutions/1987-constitution/
+  tool: browser
+  notes: Inline full text (browser-read 200, 2026-12-12, P13 wave-10); lexifina clone constitution/constitution/ 308 files as finding aid
+- id: w1-gazette-irr-ra-index
+  role: witness
+  url: https://www.officialgazette.gov.ph/section/laws/republic-acts/implementing-rules-and-regulations/
+  tool: browser
+  notes: IRR index (browser 200, 2026-12-12); entries paginated (page/2 verified with real IRR posts); urllib 403 recorded by fetch.py
+- id: w1-gazette-irr-eo-index
+  role: witness
+  url: https://www.officialgazette.gov.ph/section/laws/executive-issuances/executive-orders/implementing-rules-and-regulations-executive-orders/
+  tool: browser
+  notes: IRR of Executive Orders index (browser-verified link from Gazette laws section, 2026-12-12)
+- id: w1-gazette-irr-ra12009
+  role: witness
+  url: https://www.officialgazette.gov.ph/2025/02/10/the-implementing-rules-and-regulations-of-republic-act-no-12009-or-the-new-government-procurement-act/
+  tool: browser
+  notes: IRR of RA 12009 (New Government Procurement Act), listed on IRR index p.2 (browser, 2026-12-12); urllib 403
+- id: w1-gazette-irr-ra11983
+  role: witness
+  url: https://www.officialgazette.gov.ph/2024/06/10/2024-implementing-rules-and-regulations-of-the-new-philippine-passport-act-republic-act-no-11983/
+  tool: browser
+  notes: IRR of RA 11983 (Philippine Passport Act), IRR index p.2 (browser, 2026-12-12); urllib 403
+- id: w1-gazette-irr-ra11981
+  role: witness
+  url: https://www.officialgazette.gov.ph/2024/05/22/implementing-rules-and-regulations-of-republic-act-no-11981-or-the-tatak-pinoy-proudly-filipino-act/
+  tool: browser
+  notes: IRR of RA 11981 (Tatak Pinoy Act), IRR index p.2 (browser, 2026-12-12); urllib 403
 - id: w4-lawphil-statutes
   role: unverified
   url: https://lawphil.net/statutes/

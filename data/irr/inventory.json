@@ -1,0 +1,19 @@
+{
+  "source": "Official Gazette IRR indexes (browser-verified 2026-12-12)",
+  "indexes": [
+    "https://www.officialgazette.gov.ph/section/laws/republic-acts/implementing-rules-and-regulations/",
+    "https://www.officialgazette.gov.ph/section/laws/executive-issuances/executive-orders/implementing-rules-and-regulations-executive-orders/"
+  ],
+  "entries_verified_on_index_page_2": [
+    "IRR of RA 12009 (New Government Procurement Act), 2025-02-10",
+    "IRR of EO 174 s.2022 (Expanded Career Progression, public school teachers), 2024-08-01",
+    "2024 IRR of RA 11983 (Philippine Passport Act), 2024-06-10",
+    "IRR of RA 11981 (Tatak Pinoy Act), 2024-05-22",
+    "IRR of RA 11966, 2024-03-21",
+    "IRR of RA 11962 (Trabaho Para Sa Bayan Act), 2024-03-12",
+    "Revised IRR of RA 11954 (Maharlika Investment Fund), 2023-11-10",
+    "IRR of RA 11772, 2023-06-22"
+  ],
+  "stored_texts": 0,
+  "gap": "Gazette HTML returns 403 to urllib (same as pilot-code pages); IRR entry URLs are recorded in data/sources.yaml and manifest as browser-verified. Full texts not yet stored locally — browser-side fetch only. Coverage beyond index page 2 not enumerated. Pilot-law IRRs (Labor Code DOLE IRR, LGC IRR) not yet sourced."
+}

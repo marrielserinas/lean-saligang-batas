@@ -1,0 +1,11 @@
+{
+  "law": "const1987",
+  "witness": "w1-gazette-constitution-1987 (https://www.officialgazette.gov.ph/constitutions/1987-constitution/)",
+  "method": "Browser (browse MCP): navigate Gazette page (200), JS fetch of lexifina pin constitution files from page origin, aggressive normalization (casefold, punctuation stripped, whitespace collapsed), whole-body or prefix-stripped containment vs page innerText",
+  "date": "2026-12-12",
+  "matched": 302,
+  "total": 307,
+  "unmatched_count": 5,
+  "unmatched": ["art-08-sec-11", "art-09-a-sec-02", "art-10-sec-11", "art-13-sec-07", "art-13-sec-09"],
+  "note": "302/307 contained. 5 unmatched recorded as witness-wording candidates (not individually ruled; see docs/STATUS.md). urllib fetch of Gazette HTML returns 403 (recorded in manifest); browser read is the witness evidence."
+}

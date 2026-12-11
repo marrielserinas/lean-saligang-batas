@@ -236,6 +236,12 @@ Ordering notes. P3 can start before P2 finishes. P5 needs P2+P4. P6 needs P4; P7
 
 ## 8. Master prompts and how to run them
 
+> **Superseded (owner decision 2026-12-11):** the main prompt is now
+> [prompts/MASTER-PHILIPPINE-LAW.md](prompts/MASTER-PHILIPPINE-LAW.md)
+> (simple side-project build: Constitution + all statutes + IRR, CI on
+> GitHub Actions). The P0–P13 prompts and gate system below are retained
+> in git history for reference only.
+
 ### 8.1 How a phase is run
 
 1. Open `prompts/NN-<phase>.md`.

@@ -18,7 +18,9 @@ def count_eo209 : Nat := 255
 theorem count_eo209_eq : count_eo209 = 255 := rfl
 def count_rules : Nat := 1260
 theorem count_rules_eq : count_rules = 1260 := rfl
-def provisionCount : Nat := 5107
-theorem provisionCount_eq : provisionCount = 5107 := rfl
+def count_const1987 : Nat := 307
+theorem count_const1987_eq : count_const1987 = 307 := rfl
+def provisionCount : Nat := 5414
+theorem provisionCount_eq : provisionCount = 5414 := rfl
 
 end SuriBatas.Generated.Inventory

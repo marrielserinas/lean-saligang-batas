@@ -19,7 +19,7 @@ sys.set_int_max_str_digits(1000000)
 
 LAWS = [("ra386", "Ra386", "art"), ("pd442", "Pd442", "art"), ("act3815", "Act3815", "art"),
         ("ra7160", "Ra7160", "sec"), ("eo292", "Eo292", "sec"), ("eo209", "Eo209", "art"),
-        ("rules", "Rules", "rule")]
+        ("rules", "Rules", "rule"), ("const1987", "Const1987", "art")]
 
 def enc_code(bs: bytes) -> int:
     # base-256 least-significant-first == little-endian integer
@@ -29,6 +29,12 @@ def ident(law: str, unit: str) -> str:
     return (law + "_" + unit.replace("/", "_").replace("-", "_"))
 
 def unit_number(unit: str) -> int:
+    if unit == "preamble":
+        return 0
+    m = re.match(r"art-(\d+)-sec-(\d+)$", unit)
+    if m: return int(m.group(1)) * 1000 + int(m.group(2))
+    m = re.match(r"art-(\d+)[a-z]?$", unit)
+    if m and unit.count("-") == 1: return int(m.group(1)) * 1000
     if unit.startswith("rule-"):
         m = re.match(r"rule-(\d+)/sec-(\d+)$", unit)
         if m: return int(m.group(1)) * 1000 + int(m.group(2))
@@ -83,7 +89,10 @@ def render_law(law_id: str, mod: str) -> str:
     if tier2 or tier3:
         print(f"{law_id}: {tier2} tier2 (>{4096}B), {tier3} tier3 (>32768B) provisions")
     lines.append("")
-    keys = sorted(keys)  # rules bundles sort into place; document order = sorted keys here
+    if law_id == "const1987":
+        keys = list(range(len(secs)))  # document order = sections.json order (art shapes vary)
+    else:
+        keys = sorted(keys)  # rules bundles sort into place; document order = sorted keys here
     lines.append(f"def keys : List Nat := {keys}")
     lines.append(f"theorem keys_length : keys.length = {len(keys)} := by decide")
     if len(keys) <= 800:
@@ -109,7 +118,7 @@ def render() -> dict:
         total += len(secs)
         inv_lines.append(f"def count_{law_id} : Nat := {len(secs)}")
         inv_lines.append(f"theorem count_{law_id}_eq : count_{law_id} = {len(secs)} := rfl")
-        charter.append(f"def keys_{law_id} : List Nat := {sorted(keys)}")
+        charter.append(f"def keys_{law_id} : List Nat := {list(range(len(secs))) if law_id == 'const1987' else sorted(keys)}")
         if len(keys) <= 800:
             charter.append(f"theorem dup_{law_id} : SuriBatas.Kernel.Scan.dupScan keys_{law_id} = {dup_list(keys)} := by decide")
         else:

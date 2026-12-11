@@ -1178,11 +1178,23 @@
  {
   "law": "ra386",
   "unit": "art-0095",
-  "source": "data/laws/ra386/0095-art-0095.txt",
+  "source": "data/replay/ra386/art-0095.txt",
+  "kind": "duty",
+  "span_start": 347,
+  "span_end": 472,
+  "quote": "shall be valid for a period of three years, shall expire on the thirty-first day of December of every third year, and shall b",
+  "basis": "mechanical",
+  "read_by": "tools/extract_refs.py mechanical v1",
+  "reviewed": false
+ },
+ {
+  "law": "ra386",
+  "unit": "art-0095",
+  "source": "data/replay/ra386/art-0095.txt",
   "kind": "permission",
-  "span_start": 288,
-  "span_end": 402,
-  "quote": "may also by regulations fix and collect fees for the authorization of priests and ministers to solemnize marriages",
+  "span_start": 1150,
+  "span_end": 1273,
+  "quote": "may apply for authorization and or renewal of such authorization through their bishop, head of religious order or congregat",
   "basis": "mechanical",
   "read_by": "tools/extract_refs.py mechanical v1",
   "reviewed": false
@@ -15722,11 +15734,11 @@
  {
   "law": "ra386",
   "unit": "art-1387",
-  "source": "data/laws/ra386/1387-art-1387.txt",
+  "source": "data/replay/ra386/art-1387.txt",
   "kind": "permission",
-  "span_start": 645,
-  "span_end": 712,
-  "quote": "may be proved in any other manner recognized by the law of evidence",
+  "span_start": 38,
+  "span_end": 161,
+  "quote": "may alienate, encumber or mortgage or otherwise dispose of her paraphernal property, and appear in court to litigate with r",
   "basis": "mechanical",
   "read_by": "tools/extract_refs.py mechanical v1",
   "reviewed": false

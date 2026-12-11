@@ -13,6 +13,7 @@ import Generated.Laws.Ra7160
 import Generated.Laws.Eo292
 import Generated.Laws.Eo209
 import Generated.Laws.Rules
+import Generated.Laws.Const1987
 import Charter.Structure
 import Generated.Replay
 import Generated.Refs.Ra386
@@ -22,6 +23,7 @@ import Generated.Refs.Ra7160
 import Generated.Refs.Eo292
 import Generated.Refs.Eo209
 import Generated.Refs.Rules
+import Generated.Refs.Const1987
 import Generated.Census
 import LeanSaligangBatas.Lang.Bill
 import LeanSaligangBatas.Findings.Cliffs

@@ -17,14 +17,20 @@ PY=$(command -v python3 || command -v python)
 for t in LeanSaligangBatas.Kernel.Text LeanSaligangBatas.Kernel.Provenance \
          LeanSaligangBatas.Kernel.Scan LeanSaligangBatas.Kernel.Cite \
          LeanSaligangBatas.Kernel.Search LeanSaligangBatas.Kernel.Examples \
-         LeanSaligangBatas.Model.Effectivity \
+         LeanSaligangBatas.Model.Effectivity LeanSaligangBatas.Lang.Bill \
          Generated.Laws.Eo209 Generated.Laws.Pd442 Generated.Laws.Act3815 \
          Generated.Laws.Eo292 Generated.Laws.Ra7160 Generated.Laws.Rules \
-         Generated.Laws.Ra386 Generated.Inventory Charter.Structure \
+         Generated.Laws.Ra386 Generated.Laws.Const1987 Generated.Inventory \
+         Generated.Census Charter.Structure \
          Generated.Replay \
          Generated.Refs.Eo292 Generated.Refs.Eo209 Generated.Refs.Pd442 \
          Generated.Refs.Act3815 Generated.Refs.Ra7160 Generated.Refs.Rules \
-         Generated.Refs.Ra386 LeanSaligangBatas; do
+         Generated.Refs.Ra386 Generated.Refs.Const1987 \
+         LeanSaligangBatas.Findings.Cliffs LeanSaligangBatas.Findings.DanglingRefs \
+         LeanSaligangBatas.Findings.Semantics LeanSaligangBatas.Findings.SemanticsFull \
+         LeanSaligangBatas.Findings.HandAudit LeanSaligangBatas.Findings.Bills \
+         LeanSaligangBatas.Findings.Mutation \
+         LeanSaligangBatas; do
   lake build "$t"
 done
 fail=0

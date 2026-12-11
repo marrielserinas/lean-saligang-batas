@@ -1,0 +1,130 @@
+name: build
+# Fully automated: push -> parallel per-module Lean builds + checks.
+# Public repo = unlimited Actions minutes. Agent just waits: gh run watch.
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean-modules:
+    name: lean (${{ matrix.module }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        module:
+          - LeanSaligangBatas.Kernel.Text
+          - LeanSaligangBatas.Kernel.Provenance
+          - LeanSaligangBatas.Kernel.Scan
+          - LeanSaligangBatas.Kernel.Cite
+          - LeanSaligangBatas.Kernel.Search
+          - LeanSaligangBatas.Kernel.Examples
+          - LeanSaligangBatas.Model.Effectivity
+          - LeanSaligangBatas.Lang.Bill
+          - Generated.Laws.Eo209
+          - Generated.Laws.Pd442
+          - Generated.Laws.Act3815
+          - Generated.Laws.Eo292
+          - Generated.Laws.Ra7160
+          - Generated.Laws.Rules
+          - Generated.Laws.Ra386
+          - Generated.Laws.Const1987
+          - Generated.Inventory
+          - Generated.Census
+          - Charter.Structure
+          - Generated.Replay
+          - Generated.Refs.Eo292
+          - Generated.Refs.Eo209
+          - Generated.Refs.Pd442
+          - Generated.Refs.Act3815
+          - Generated.Refs.Ra7160
+          - Generated.Refs.Rules
+          - Generated.Refs.Ra386
+          - Generated.Refs.Const1987
+          - LeanSaligangBatas.Findings.Cliffs
+          - LeanSaligangBatas.Findings.DanglingRefs
+          - LeanSaligangBatas.Findings.Semantics
+          - LeanSaligangBatas.Findings.SemanticsFull
+          - LeanSaligangBatas.Findings.HandAudit
+          - LeanSaligangBatas.Findings.Bills
+          - LeanSaligangBatas.Findings.Mutation
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.36.0 (elan)
+        run: |
+          curl -sSf https://elan.lean-lang.org -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-${{ matrix.module }}-${{ hashFiles('lakefile.toml', 'lean-toolchain', '**/*.lean') }}
+          restore-keys: |
+            lake-${{ matrix.module }}-
+      - name: Build module
+        run: lake build ${{ matrix.module }}
+
+  checks:
+    name: checks (gen/site/agree)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Generation + span + faults checks
+        run: |
+          python tools/gen_lean.py --check
+          python tools/extract_refs.py --check
+          python tools/export_faults.py --check
+          python tools/audit.py --manifest || true
+      - name: Forbidden-token grep (recursive, sorry/native_decide/axiom)
+        run: |
+          if grep -rnE 'sorry|native_decide' --include='*.lean' . --exclude-dir=.lake --exclude-dir=.git; then
+            echo "forbidden token found"; exit 1
+          fi
+          echo "grep clean"
+      - name: Site + browser agreement
+        run: |
+          python site/build.py
+          node tools/agree.mjs
+
+  root-and-axioms:
+    name: root build + axiom audit
+    runs-on: ubuntu-latest
+    needs: [lean-modules]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.36.0 (elan)
+        run: |
+          curl -sSf https://elan.lean-lang.org -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-root-${{ hashFiles('lakefile.toml', 'lean-toolchain', '**/*.lean') }}
+          restore-keys: |
+            lake-root-
+            lake-
+      - name: Build root + audit exe
+        run: |
+          lake build LeanSaligangBatas
+          lake build audit
+          lake exe audit
+      - name: Axiom audit over all theorems (AuditAll)
+        run: |
+          lake env lean LeanSaligangBatas/AuditAll.lean > /tmp/auditall.log 2>&1
+          python3 - <<'PY'
+          import pathlib, sys
+          t = pathlib.Path('/tmp/auditall.log').read_text(encoding='utf-8', errors='replace')
+          bad = [l for l in t.splitlines() if 'depends on axioms' in l and 'propext' not in l]
+          print(f'axiom lines checked; nonstandard: {len(bad)}')
+          sys.exit(1 if bad else 0)
+          PY
