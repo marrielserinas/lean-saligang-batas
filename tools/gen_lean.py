@@ -121,6 +121,31 @@ def render() -> dict:
     inv_lines.append("")
     inv_lines.append("end SuriBatas.Generated.Inventory")
     files["Inventory.lean"] = "\n".join(inv_lines) + "\n"
+    # Census (P12): full-corpus counts from data/full/inventory.json +
+    # data/corpus/laws-census.json. Python-counted from the lexifina pin
+    # (finding aid); NOT witness-proved per provision (pilot = proved tier).
+    census_p = DATA / "corpus" / "laws-census.json"
+    full_p = DATA / "full" / "inventory.json"
+    if census_p.exists():
+        cen = json.loads(census_p.read_text(encoding="utf-8"))
+        cl = [HEADER,
+              "-- Level-1 structural census (P12): counts computed by tools/parse_all.py",
+              "-- from the pinned lexifina finding aid; not witness-proved per provision.",
+              "import LeanSaligangBatas.Kernel.Text", "",
+              "namespace SuriBatas.Generated.Census", ""]
+        cl.append(f"def totalLaws : Nat := {cen['total']}")
+        cl.append(f"theorem totalLaws_eq : totalLaws = {cen['total']} := rfl")
+        for fam, n in cen.get("by_family_label", {}).items():
+            key = re.sub(r"[^A-Za-z0-9]", "_", fam)
+            cl.append(f"def laws_{key} : Nat := {n}")
+            cl.append(f"theorem laws_{key}_eq : laws_{key} = {n} := rfl")
+        if full_p.exists():
+            full = json.loads(full_p.read_text(encoding="utf-8"))
+            cl.append(f"def totalProvisions : Nat := {full['total_provisions']}")
+            cl.append(f"theorem totalProvisions_eq : totalProvisions = {full['total_provisions']} := rfl")
+        cl.append("")
+        cl.append("end SuriBatas.Generated.Census")
+        files["Census.lean"] = "\n".join(cl) + "\n"
     charter.append("end SuriBatas.Charter")
     files["../Charter/Structure.lean"] = "\n".join(charter) + "\n"
     return files

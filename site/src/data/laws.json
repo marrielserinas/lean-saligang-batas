@@ -570,8 +570,14 @@
    {
     "unit": "art-0095",
     "heading": "Article 95",
-    "history": [],
-    "snippet": "ART. 95. The public official in charge of registration of priests and ministers, with the approval of the proper head of Department, is hereby authorized to prepare the necessary forms and to promulgate regulations for the purpose of enforc"
+    "history": [
+     {
+      "amending_law": "ra-6514",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 95. The public official in charge of registration of priests, ministers or rabbis with the approval of the proper head of department, is hereby authorized to prepare the necessary forms and to promulgate rules and regulations for the p"
    },
    {
     "unit": "art-0096",
@@ -8322,8 +8328,14 @@
    {
     "unit": "art-1387",
     "heading": "Article 1387",
-    "history": [],
-    "snippet": "ART. 1387. All contracts by virtue of which the debtor alienates property by gratuitous title are presumed to have been entered into in fraud of creditors, when the donor did not reserve sufficient property to pay all debts contracted befor"
+    "history": [
+     {
+      "amending_law": "act-3922",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 1387. The married woman, of age, may alienate, encumber or mortgage or otherwise dispose of her paraphernal property, and appear in court to litigate with regard to the same, without necessity of the permission or presence of the husba"
    },
    {
     "unit": "art-1388",
@@ -13650,8 +13662,14 @@
    {
     "unit": "art-006",
     "heading": "Article 6",
-    "history": [],
-    "snippet": "ART. 6. Applicability to Agricultural Workers. — In addition to the rights conferred upon them by Republic Act Numbered Thirty-eight Hundred and Forty-four, as amended, otherwise known as the Code of Agrarian Reforms of the Philippines, agr"
+    "history": [
+     {
+      "amending_law": "pd-570a",
+      "day": 19741101,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 6. Applicability. —All rights and benefits granted to workers under this Code shall, except as may otherwise be provided herein, apply alike to all workers, whether agricultural, or non-agricultural."
    },
    {
     "unit": "art-007",
@@ -13842,8 +13860,14 @@
    {
     "unit": "art-038",
     "heading": "Article 38",
-    "history": [],
-    "snippet": "ART. 38. Penalty. — Persons who arc licensees or holders of authority under the provisions of this Title found violating or causing another to violate any provisions of this Title or of the rules and regulations issued thereunder shall, upo"
+    "history": [
+     {
+      "amending_law": "pd-1693",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "\" Article 38. Illegal Recruitment The following recruitment activities are deemed illegal and punishable as provided herein: Those undertaken in any form or manner by non-licenses or non-holders of authority; Participation in the exaction o"
    },
    {
     "unit": "art-039",
@@ -14190,8 +14214,14 @@
    {
     "unit": "art-096",
     "heading": "Article 96",
-    "history": [],
-    "snippet": "ART. 96. Application of Title. — This Title shall not apply to farm tenancy or leasehold, domestic service and persons working in their respective homes in needlework or in any cottage industry duly registered in accordance with law."
+    "history": [
+     {
+      "amending_law": "ra-11360",
+      "day": 20191001,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 96. Service Charges. - All service charges collected by hotels, restaurants and similar establishments shall be distributed completely and equally among the covered workers except managerial employees. \"In the event that the minimum wa"
    },
    {
     "unit": "art-097",
@@ -14388,8 +14418,14 @@
    {
     "unit": "art-128",
     "heading": "Article 128",
-    "history": [],
-    "snippet": "ART. 128. Night Work Prohibition. — No woman, regardless of age, shall be employed or permitted or suffered to work, with or without compensation:\na. In any industrial undertaking or branch thereof between ten o'clock at night and six o'clo"
+    "history": [
+     {
+      "amending_law": "ra-7730",
+      "day": 19940624,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 128. Visitorial and Enforcement Power. - \"(b) Notwithstanding the provisions of Articles 129 and 217 of this Code to the contrary, and in cases where the relationship of employer-employee still exists, the Secretary of Labor and Employ"
    },
    {
     "unit": "art-129",
@@ -14430,8 +14466,14 @@
    {
     "unit": "art-135",
     "heading": "Article 135",
-    "history": [],
-    "snippet": "ART. 135. Prohibited Acts. — (a) It shall he unlawful for any employer:\n1. To deny any woman employee the benefits provided for in this Chapter or to discharge any woman employed by him for the purpose of preventing her from enjoying any of"
+    "history": [
+     {
+      "amending_law": "ra-6725",
+      "day": 19890601,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 135. Discrimination Prohibited. — It shall be unlawful for any employer to discriminate against .any woman employee with respect to terms and conditions of employment solely on account of her sex. \"The following are acts of discriminat"
    },
    {
     "unit": "art-136",
@@ -14898,14 +14940,26 @@
    {
     "unit": "art-212",
     "heading": "Article 212",
-    "history": [],
-    "snippet": "ART. 212. Change in Dependents. — Upon the cessation of income benefits under the preceding Article to any person, the income benefits of the remaining persons entitled to the same for the unexpired part of the period during which their inc"
+    "history": [
+     {
+      "amending_law": "bp-227",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "(o) 'Strike-breaker' means any person who obstructs, impedes, or interferes with by force violence, coercion, threats or intimidation any peaceful picketing by employees during any labor controversy affecting wages, hours or conditions of w"
    },
    {
     "unit": "art-213",
     "heading": "Article 213",
-    "history": [],
-    "snippet": "ART. 213. Effect of Erroneous Payment. — If the System in good faith pays income benefits to a dependent who is inferior in right to another dependent or with whom another dependent is entitled to share, such payment shall discharge the Sys"
+    "history": [
+     {
+      "amending_law": "ra-9347",
+      "day": 20060826,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 213. National Labor Relations Commission. – There shall be a National Labor Relations Commission which shall be attached to the Department of Labor and Employment solely for program and policy coordination, composed of a Chairman and t"
    },
    {
     "unit": "art-214",
@@ -14946,8 +15000,14 @@
    {
     "unit": "art-220",
     "heading": "Article 220",
-    "history": [],
-    "snippet": "ART. 220. Form of Notice. — The notice of injury or death shall be sufficient if the same contains the name and address of the employee and of his employer and a statement of the time, place, nature and cause of the injury or death."
+    "history": [
+     {
+      "amending_law": "ra-10741",
+      "day": 20160308,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 220. National Labor Relations Commission. – There shall be a National Labor Relations Commission which shall be attached to the Department of Labor and Employment solely for program and policy coordination, composed of a Chairman and t"
    },
    {
     "unit": "art-221",
@@ -15282,8 +15342,14 @@
    {
     "unit": "art-275",
     "heading": "Article 275",
-    "history": [],
-    "snippet": "ART. 275. Issuance of Subpoenas. — The Bureau shall have the power to require the appearance of any person or the production of any paper, document, or matter relevant to a labor dispute under its jurisdiction either at the request of any i"
+    "history": [
+     {
+      "amending_law": "ra-10395",
+      "day": 20130411,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 275. Tripartism, Tripartite Conferences, and Tripartite Industrial Peace Councils. – (a) Tripartism in labor relations is hereby declared a State policy. Towards this end, workers and employers shall, as far as practicable, be represen"
    },
    {
     "unit": "art-276",
@@ -15450,8 +15516,14 @@
    {
     "unit": "art-302",
     "heading": "Article 302",
-    "history": [],
-    "snippet": "ART. 302. Appeal. — Decisions, awards, or orders of the Labor Arbiters or compulsory arbitrators are final and executory unless appealed to the Commission by any or both of the parties within ten (10) days from receipt of such awards, order"
+    "history": [
+     {
+      "amending_law": "ra-10757",
+      "day": 20160427,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Article 302. Retirement. – Any employee may be .retired upon reaching the retirement age established in the collective bargaining agreement or other applicable employment contract. “In case of retirement, the employee shall be entitled to r"
    },
    {
     "unit": "art-303",
@@ -15702,8 +15774,14 @@
    {
     "unit": "art-002",
     "heading": "Article 2",
-    "history": [],
-    "snippet": "ART. 2. Application of its provisions.—Except as provided in the treaties and laws of preferential application, the provisions of this Code shall be enforced not within the Philippine Archipelago, including its atmosphere, its interior wate"
+    "history": [
+     {
+      "amending_law": "ra-4885",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 2. By means of any of the following false pretenses or fraudulent acts executed prior to or simultaneously with the commission of the fraud: \"( d ) By postdating a check, or issuing a check in payment of an obligation when the offender"
    },
    {
     "unit": "art-003",
@@ -15866,12 +15944,12 @@
     "heading": "Article 29",
     "history": [
      {
-      "amending_law": "ra-6127",
-      "day": null,
+      "amending_law": "ra-10592",
+      "day": 20130622,
       "kind": "whole-replace (P5 replay)"
      }
     ],
-    "snippet": "Art. 29. Period of preventive imprisonment deducted from term of imprisonment. -Offenders who have undergone preventive imprisonment shall be credited in the service of their sentence consisting of deprivation of liberty, with the full time"
+    "snippet": "ART. 29. Period of preventive imprisonment deducted from term of imprisonment. – Offenders or accused who have undergone preventive imprisonment shall be credited in the service of their sentence consisting of deprivation of liberty, with t"
    },
    {
     "unit": "art-030",
@@ -15932,12 +16010,12 @@
     "heading": "Article 39",
     "history": [
      {
-      "amending_law": "ra-5465",
-      "day": null,
+      "amending_law": "ra-10159",
+      "day": 20120502,
       "kind": "whole-replace (P5 replay)"
      }
     ],
-    "snippet": "Art. 39. subsidiary penalty ,—if the convict has no property with which to meet the fine mentioned in paragraph 3 of the next preceding article, he shall be subject to a subsidiary personal liability at the rate of one day for each eight pe"
+    "snippet": "“Art. 39. Subsidiary Penalty. – If the convict has no property with which to meet the fine mentioned in paragraph 3 of the next preceding article, he shall be subject to a subsidiary personal liability at the rate of one day for each amount"
    },
    {
     "unit": "art-040",
@@ -16182,8 +16260,14 @@
    {
     "unit": "art-080",
     "heading": "Article 80",
-    "history": [],
-    "snippet": "ART. 80. Suspension of sentence of minor delinquents.—Whenever a minor under eighteen years of age, of either sex, be accused of a crime, the court, after hearing the evidence in the proper proceedings, instead of pronouncing judgment, shal"
+    "history": [
+     {
+      "amending_law": "ra-47",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 80. Suspension of sentence of minor delinquents.— Whenever a minor of either sex, under sixteen years of age at the date of the commission of a grave or less grave felony, is accused thereof, the court, after hearing the evidence in th"
    },
    {
     "unit": "art-081",
@@ -16242,8 +16326,14 @@
    {
     "unit": "art-090",
     "heading": "Article 90",
-    "history": [],
-    "snippet": "ART. 90. Prescription of crimes.—Crimes punishable by death, reclusion perpetua or reclusion temporal shall prescribe in twenty years.\nCrimes punishable by other afflictive penalties shall prescribe in fifteen years.\nThose punishable by a c"
+    "history": [
+     {
+      "amending_law": "ra-4661",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 90. Prescription of crimes .—Crimes punishable by death, reclusion perpetua or reclusion temporal shall prescribe in twenty years. \"Crimes punishable by other afflictive penalties shall prescribe in fifteen years. \"Those punishable by "
    },
    {
     "unit": "art-091",
@@ -16614,8 +16704,14 @@
    {
     "unit": "art-150",
     "heading": "Article 150",
-    "history": [],
-    "snippet": "ART. 150. Disobedience to summons issued by a legislative body or committee, and refusal to testify before same.—The penalty of arresto mayor or a fine ranging from 200 mittee, and refusal to to 1,000 pesos, or both such fine and imprisonme"
+    "history": [
+     {
+      "amending_law": "ca-52",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 150. Disobedience to summons issued by the National Assembly, its committees or subcommittees, by the Constitutional Commissions, its committees, subcommittees or divisions.—The penalty of arresto mayor or a fine ranging from two hundr"
    },
    {
     "unit": "art-151",
@@ -16626,8 +16722,14 @@
    {
     "unit": "art-152",
     "heading": "Article 152",
-    "history": [],
-    "snippet": "ART. 152. Person in authority—Who shall be deemed as such.—In applying the provisions of the preceding and other articles of this Code, any person directly vested with jurisdiction, whether as an individual or as a member of some court or g"
+    "history": [
+     {
+      "amending_law": "pd-299",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 152 . Persons in Authority and Agents of Persons in Authority — Who shall be deemed as such. — In applying the provisions of the preceding and other articles of this Code, any person directly vested with jurisdiction, whether as an ind"
    },
    {
     "unit": "art-153",
@@ -16698,8 +16800,14 @@
    {
     "unit": "art-163",
     "heading": "Article 163",
-    "history": [],
-    "snippet": "Art. 163. Making and importing and uttering false coins.—Any person who makes, imports, or utters false coins, in connivance with counterfeiters or importers, shall suffer:\n1. Prision mayor in its minimum and medium periods and a fine not t"
+    "history": [
+     {
+      "amending_law": "ra-4202",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 163. Making and importing and uttering false coins. -Any person who makes, imports, or utters false coins, in connivance with counterfeiters or importers, shall suffer: Prision Mayor in its minimum and medium periods and a fine not to "
    },
    {
     "unit": "art-164",
@@ -16782,8 +16890,14 @@
    {
     "unit": "art-177",
     "heading": "Article 177",
-    "history": [],
-    "snippet": "ART. 177. Usurpation of official functions.—Any person who, under pretense of official position, shall perform any act pertaining to any person in authority or public officer, without being lawfully entitled to do so, shall suffer the penal"
+    "history": [
+     {
+      "amending_law": "ra-379",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 177. Usurpation of authority or official functions. —Any person who shall knowingly and falsely represent himself to be an officer, agent or representative of any department or agency of the Philippine Government or of any foreign gove"
    },
    {
     "unit": "art-178",
@@ -16842,8 +16956,14 @@
    {
     "unit": "art-186",
     "heading": "Article 186",
-    "history": [],
-    "snippet": "ART. 186. Monopolies and combinations in restraint of trade.—The penalty of prision correccional in its minimum period or a fine ranging from 200 to 6,000 pesos, or both, shall be imposed upon:\n1. Any person who shall enter into any contrac"
+    "history": [
+     {
+      "amending_law": "ra-1956",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 186. Monopolies and combinations in restraint of trade. —The penalty of prision correccional in its minimum period or a fine ranging from two hundred to six thousand pesos, or both, shall be imposed upon: \"1. Any person who shall enter"
    },
    {
     "unit": "art-187",
@@ -16866,8 +16986,14 @@
    {
     "unit": "art-190",
     "heading": "Article 190",
-    "history": [],
-    "snippet": "ART. 190. Possession, preparation and use of prohibited drugs, and maintenance of opium dens.—The penalty of arresto mayor in its medium period to prision correccional in its minimum period and a fine ranging from 300 to 10,000 pesos shall "
+    "history": [
+     {
+      "amending_law": "ra-2060",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 190. Possession, preparation and use of prohibited drugs, and maintenance of opium dens. —The penalty of arresto mayor in its medium period to prision correecional in its minimum period and a fine ranging from three hundred to ten thou"
    },
    {
     "unit": "art-191",
@@ -16896,8 +17022,14 @@
    {
     "unit": "art-195",
     "heading": "Article 195",
-    "history": [],
-    "snippet": "ART. 195. What acts are punishable in gambling.—The penalty of arresto menor or a fine not exceeding 200 pesos, and, in case of recidivism, the penalty of arresto mayor or a fine ranging from 200 to 6,000 pesos, shall be imposed upon:\n1. An"
+    "history": [
+     {
+      "amending_law": "ca-235",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 195. What acts are punishable in gambling. — (a) The penalty of arresto menor or a fine not exceeding two hundred pesos, and, in case of recidivism, the penalty of arresto mayor or a fine ranging from two hundred to six thousand pesos,"
    },
    {
     "unit": "art-196",
@@ -16938,8 +17070,14 @@
    {
     "unit": "art-202",
     "heading": "Article 202",
-    "history": [],
-    "snippet": "ART. 202. Vagrants and prostitutes—Penalty.—The following are vagrants:\n1. Any person having no apparent means of subsistence, who has the physical ability to work and who neglects to apply himself or herself to some lawful calling;\n2. Any "
+    "history": [
+     {
+      "amending_law": "ra-10158",
+      "day": 20120529,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Article 202. Prostitutes; Penalty. – For the purposes of this article, women who, for money or profit, habitually indulge in sexual intercourse or lascivious conduct, are deemed to be prostitutes. “Any person found guilty of any of the offe"
    },
    {
     "unit": "art-203",
@@ -17328,14 +17466,26 @@
    {
     "unit": "art-266",
     "heading": "Article 266",
-    "history": [],
-    "snippet": "ART. 266. Slight physical injuries and maltreatment.—The crime of slight physical inj uries shall be punished:\n1. By arresto menor when the offender has inflicted physical injuries which shall incapacitate the offended party for labor from "
+    "history": [
+     {
+      "amending_law": "ra-11648",
+      "day": 20220323,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Article 266-A. Rape; When and How Committed. - Rape is committed: \"1) By a person who shall have carnal knowledge of another person under any of the following circumstances: \"x x x \" d) When the offended party is under sixteen (16) years of"
    },
    {
     "unit": "art-267",
     "heading": "Article 267",
-    "history": [],
-    "snippet": "ART. 267. Serious illegal detention.—Any private individual who shall kidnap or detain another, or in any other manner deprive him of his liberty, shall suffer the penalty of reclusion temporal.\n1. If the locking up or detention shall have "
+    "history": [
+     {
+      "amending_law": "ra-1084",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 267. Kidnapping and serious illegal detention. — Any private individual who shall kidnap or detain another, r in any other manner deprive him of his liberty, shall suffer the penalty of reclusion perpetua to death: If the kidnapping or"
    },
    {
     "unit": "art-268",
@@ -17448,8 +17598,14 @@
    {
     "unit": "art-286",
     "heading": "Article 286",
-    "history": [],
-    "snippet": "ART. 286. Grave coercions.—The penalty of arresto mayor and a fine not exceeding 500 pesos shall be imposed upon any person who, without authority of law, shall, by means of violence, prevent another from doing something not prohibited by l"
+    "history": [
+     {
+      "amending_law": "ra-7890",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 286. Grave Coercions. - The penalty of prision correccional and a fine not exceeding Six thousand pesos shall be imposed upon any person who, without any authority of law, shall by means of violence, threats or intimidation, prevent an"
    },
    {
     "unit": "art-287",
@@ -17496,8 +17652,14 @@
    {
     "unit": "art-294",
     "heading": "Article 294",
-    "history": [],
-    "snippet": "ART. 294. Robbery with violence against or intimidation of persons—Penalties.—Any person guilty of robbery with the use of violence against or intimidation of any person shall suffer:\n1. The penalty of reclusion perpetua to death, when by r"
+    "history": [
+     {
+      "amending_law": "pd-767",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "\" ART. 294 . Robbery with violence against or intimidation of persons—Penalties .—Any person guilty of robbery with the use of violence against or intimidation of any person shall suffer: ******* The penalty of reclusion temporal in its med"
    },
    {
     "unit": "art-295",
@@ -17634,8 +17796,14 @@
    {
     "unit": "art-315",
     "heading": "Article 315",
-    "history": [],
-    "snippet": "ART. 315. Swindling (estafa).—Any person who shall defraud another by any of the means mentioned hereinbelow shall be punished by:\n1st. The penalty of prision correccional in its maximum period to prision mayor in its minimum period, if the"
+    "history": [
+     {
+      "amending_law": "ca-157",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "(e) By obtaining any food, refreshment or accommodation at a hotel, inn, restaurant, boarding house, lodging house, or apartment house and the like, without paying therefor, with intent to defraud the proprietor or manager thereof, or by ob"
    },
    {
     "unit": "art-316",
@@ -17718,8 +17886,14 @@
    {
     "unit": "art-329",
     "heading": "Article 329",
-    "history": [],
-    "snippet": "ART. 329. Other mischiefs.—The mischiefs not included in the next preceding article shall be punished:\n1. By arresto mayor in its medium and maximum periods, if the value of the damage caused exceeds 1,000 pesos;\n2. By arresto mayor in its "
+    "history": [
+     {
+      "amending_law": "act-3999",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 329. Other mischiefs .—The mischiefs not included in the next preceding article shall be punished: \"1. By arresto mayor in its medium and maximum periods, if the value of the damage caused exceeds 1,000 Pesos; \"2. By arresto mayor in i"
    },
    {
     "unit": "art-330",
@@ -17754,8 +17928,14 @@
    {
     "unit": "art-335",
     "heading": "Article 335",
-    "history": [],
-    "snippet": "ART. 335. When and how rape is committed.—Rape is committed by having carnal knowledge of a woman under any of the following circumstances:\n1. By using force or intimidation;\n2. When the woman is deprived of reason or otherwise unconscious;"
+    "history": [
+     {
+      "amending_law": "ra-4111",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "\"ART. 335. When and how rape is committed—Penalties. —Rape is committed by having carnal knowledge of a woman under any of the following circumstances: By using force or intimidation; When the woman is deprived of reason or otherwise uncons"
    },
    {
     "unit": "art-336",
@@ -17784,14 +17964,26 @@
    {
     "unit": "art-340",
     "heading": "Article 340",
-    "history": [],
-    "snippet": "ART. 340. Corruption of minors.—Any person who shall habitually or with abuse of authority or confidence, promote or facilitate the prostitution or corruption of persons under age to satisfy the lust of another, shall be punished by prision"
+    "history": [
+     {
+      "amending_law": "bp-92",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "ART. 340. Corruption of Minors .—Any person who shall promote or facilitate the prostitution or corruption: of persons underage to satisfy the lust of another, shall be punished by prision mayor , and if the culprit is a public officer or e"
    },
    {
     "unit": "art-341",
     "heading": "Article 341",
-    "history": [],
-    "snippet": "ART. 341. White slave trade.—The penalty of prision correccional in its medium and maximum periods shall be imposed upon any person who, in any manner, or under any pretext, shall engage in the business or shall profit by prostitution or sh"
+    "history": [
+     {
+      "amending_law": "bp-186",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": ". \"ART. 341. White Slave Trade–The penalty of prision mayor in its medium and maximum periods shall be imposed upon any person who in any manner, or under any pretext, shall engage in the business or shall profit by prostitution or shall en"
    },
    {
     "unit": "art-342",
@@ -17904,8 +18096,14 @@
    {
     "unit": "art-360",
     "heading": "Article 360",
-    "history": [],
-    "snippet": "ART. 360. Persons responsible.—Any person who shall publish, exhibit or cause the publication or exhibition of any defamation in writing or by similar means, shall be responsible for the same.\nThe author or editor of a book or pamphlet, or "
+    "history": [
+     {
+      "amending_law": "ra-4363",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 360. Persons responsible. — Any person who shall publish, exhibit, or cause the publication or exhibition of any defamation in writing or by similar means, shall be responsible for the same. \"The author or editor of a book or pamphlet,"
    },
    {
     "unit": "art-361",
@@ -17958,8 +18156,14 @@
    {
     "unit": "sec-001",
     "heading": "Section 1",
-    "history": [],
-    "snippet": "SECTION 1. Title. - This Act shall be known and cited as the \"Local Government Code of 1991\"."
+    "history": [
+     {
+      "amending_law": "ra-10656",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SECTION 1. Date of Election. – There shall be synchronized barangay and sangguniang kabataan elections which shall be held on July 15, 2002. Subsequent synchronized barangay and sangguniang kabataan elections shall be held on the last Monda"
    },
    {
     "unit": "sec-002",
@@ -18372,8 +18576,14 @@
    {
     "unit": "sec-070",
     "heading": "Section 70",
-    "history": [],
-    "snippet": "SECTION 70. Initiation of the Recall Process. - (a) may be initiated by a preparatory recall assembly or by the registered voters of the local government unit to which the local elective official subject to such recall belongs.\n(b) There sh"
+    "history": [
+     {
+      "amending_law": "ra-9244",
+      "day": 20040316,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Section 70. Initiation of the Recall Process. - The Recall of any elective provincial, city, municipal or barangay official shall be commenced by a petition of a registered voter in the local government unit concerned and supported by the r"
    },
    {
     "unit": "sec-071",
@@ -20622,8 +20832,14 @@
    {
     "unit": "sec-443",
     "heading": "Section 443",
-    "history": [],
-    "snippet": "SECTION 443. Officials of the Municipal Government. - (a) There shall be in each municipality a municipal mayor, a municipal vice-mayor, sangguniang bayan members, a secretary to the sangguniang bayan, a municipal treasurer, a municipal ass"
+    "history": [
+     {
+      "amending_law": "ra-11535",
+      "day": 20210511,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 443. Officials of the Municipal Government. - (a) There shall be in each municipality a municipal mayor, a municipal vice-mayor, sangguniang bayan members, a secretary to the sangguniang bayan, a municipal treasurer, a municipal assess"
    },
    {
     "unit": "sec-444",
@@ -21162,8 +21378,14 @@
    {
     "unit": "sec-532",
     "heading": "Section 532",
-    "history": [],
-    "snippet": "SECTION 532. Elections for the Sangguniang Kabataan. - (a) The first elections for the sangguniang kabataan to be conducted under this Code shall be held thirty (30) days after the next local elections: Provided, That, the regular elections"
+    "history": [
+     {
+      "amending_law": "ra-7808",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 532. Elections for the Sangguniang Kabataan. - \"(a) The first elections for the sangguniang kabataan to be conducted under this Code shall be held thirty (30) days after the next local elections: Provided, That the succeeding regular e"
    },
    {
     "unit": "sec-533",
@@ -21198,8 +21420,14 @@
    {
     "unit": "sec-001",
     "heading": "Section 1",
-    "history": [],
-    "snippet": "Section 1. Title. - This Act shall be known as the \"Administrative Code of 1987.\""
+    "history": [
+     {
+      "amending_law": "act-2805",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "( m ) In loans to provincial and municipal governments, for the construction of permanent public improvements: Provided, That these loans shall be repaid in not more than ten annual installments with interest at not to exceed five per centu"
    },
    {
     "unit": "sec-002",
@@ -21216,8 +21444,14 @@
    {
     "unit": "sec-004",
     "heading": "Section 4",
-    "history": [],
-    "snippet": "Section 4. Territorial Subdivision of the Philippines. - The territorial and political subdivisions of the Philippines are the autonomous regions, provinces, subprovinces, cities, municipalities and barangays."
+    "history": [
+     {
+      "amending_law": "ra-9406",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 4. Organizational Structure . - The Department shall consist of the following constituent units: Department Proper; Office of the Government Corporate Counsel; National Bureau of Investigation; Public Attorney's Office (as an attached "
    },
    {
     "unit": "sec-005",
@@ -21246,8 +21480,14 @@
    {
     "unit": "sec-009",
     "heading": "Section 9",
-    "history": [],
-    "snippet": "Section 9. Dual Allegiance. - Dual allegiance is inimical to the national interest and shall be dealt with by law."
+    "history": [
+     {
+      "amending_law": "act-3030",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Behind the space occupied by the table of the board of inspectors there shall also be another guard rail, one meter high, which shall separate said board of inspectors from the watchers; the table of the board shall be placed eighty centime"
    },
    {
     "unit": "sec-010",
@@ -21264,8 +21504,14 @@
    {
     "unit": "sec-012",
     "heading": "Section 12",
-    "history": [],
-    "snippet": "Section 12. National Flag. - (1) The flag of the Philippines shall be red, white and blue, with a sun and three stars, as consecrated and honored by the people and recognized by law.\n(2) The custody, ceremonial use, occasion and manner of d"
+    "history": [
+     {
+      "amending_law": "act-2835",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "( l ) The conditions to be observed by revenue officers, provincial fiscals, and other officials respecting the enforcement of Article XI imposing a tax on inheritances, legacies, and other acquisitions mortis causa and such other rules and"
    },
    {
     "unit": "sec-013",
@@ -21300,8 +21546,14 @@
    {
     "unit": "sec-018",
     "heading": "Section 18",
-    "history": [],
-    "snippet": "Section 18. When Laws Take Effect. - Laws shall take effect after fifteen (15) days following the completion of their publication in the Official Gazette or in a newspaper of general circulation, unless it is otherwise provided."
+    "history": [
+     {
+      "amending_law": "ca-614",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC 18. Arms and Great Seal of the Commonwealth of the Philippines. —The Arms and Great Seal of the Commonwealth of the Philippines are these: \"Arms.—Paleways of two pieces, azure and gules; a chief argent studded with three golden stars eq"
    },
    {
     "unit": "sec-019",
@@ -21318,8 +21570,14 @@
    {
     "unit": "sec-021",
     "heading": "Section 21",
-    "history": [],
-    "snippet": "Section 21. No Implied Revival of Repealed Law.- When a law which expressly repeals a prior law itself repealed, the law first repealed shall not be thereby revived unless expressly so provided."
+    "history": [
+     {
+      "amending_law": "act-2732",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 21. Officials authorized to administer oaths. —The following officers have general authority to administer oaths, to wit: \"Notaries public; judges of courts; clerks of Courts of First Instance and the Clerk of the Supreme Court; the Se"
    },
    {
     "unit": "sec-022",
@@ -21348,8 +21606,14 @@
    {
     "unit": "sec-026",
     "heading": "Section 26",
-    "history": [],
-    "snippet": "Section 26. Regular Holidays and Nationwide Special Days. - 1. Unless otherwise modified by law, order or proclamation, the following regular holidays and special days shall be observed in this country:\n(A) Regular Holidays\nNew Year's Day\nJ"
+    "history": [
+     {
+      "amending_law": "ra-9849",
+      "day": 20100309,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 26. Regular Holidays and Nationwide Special Days. — (1) Unless otherwise modified by law, order, or proclamation, the following regular holidays and special days shall be observed in the country: \"(a) Regular Holidays New Year's Day - "
    },
    {
     "unit": "sec-027",
@@ -21366,14 +21630,26 @@
    {
     "unit": "sec-029",
     "heading": "Section 29",
-    "history": [],
-    "snippet": "Section 29. Official Use of Metric System. - The metric system of weights and measures shall be used in the Philippines for all products, articles, goods, commodities, materials, merchandise, utilities, services, as well as for commercial t"
+    "history": [
+     {
+      "amending_law": "ra-6682",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Sec. 29. Effectivity.-This Code shall take effect two years after its publication in the Official Gazette."
    },
    {
     "unit": "sec-030",
     "heading": "Section 30",
-    "history": [],
-    "snippet": "Section 30. Mandatory Nation-wide Use. - The metric system shall be fully adopted in all agricultural, commercial, industrial, scientific and other sectors. Persons or entities allowed under existing laws to use the English system or other "
+    "history": [
+     {
+      "amending_law": "ra-1745",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 30. Special holiday declared by the President of the Philippines. —The President of the Philippines may, in his discretion, proclaim any other day a special public holiday for a particular date, and in calling a special election for a "
    },
    {
     "unit": "sec-031",
@@ -21438,8 +21714,14 @@
    {
     "unit": "sec-041",
     "heading": "Section 41",
-    "history": [],
-    "snippet": "Section 41. Officers Authorized to Administer Oath. - (1) The following officers have general authority to administer oath: Notaries public, members of the judiciary, clerks of courts, the Secretary of the either House of the Congress of th"
+    "history": [
+     {
+      "amending_law": "ra-10755",
+      "day": 20160416,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 41. Officers Authorized to Administer Oath. – The following officers have general authority to administer oaths: President; Vice President; Members and Secretaries of both Houses of Congress; Members of the Judiciary; Secretaries of De"
    },
    {
     "unit": "sec-042",
@@ -21600,8 +21882,14 @@
    {
     "unit": "sec-068",
     "heading": "Section 68",
-    "history": [],
-    "snippet": "Section 68. Disputes Involving Questions of Fact and Law. - Cases involving mixed questions of law and of fact or only factual issues shall be submitted to and settled or adjudicated by:\n(1) The Solicitor General, if the dispute, claim or c"
+    "history": [
+     {
+      "amending_law": "act-2929",
+      "day": null,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "SEC. 68. General auhority of Governor-General to fix boundaries and make new subdivisions. -The Governor General may be executive order define the boundary, or boundaries, of any province, subprovince, municipality, township, or other polit"
    },
    {
     "unit": "sec-069",
@@ -22122,8 +22410,14 @@
    {
     "unit": "art-073",
     "heading": "Article 73",
-    "history": [],
-    "snippet": "Art. 73. Either spouse may exercise any legitimate profession, occupation, business or activity without the consent of the other. The latter may object only on valid, serious, and moral grounds.\nIn case of disagreement, the court shall deci"
+    "history": [
+     {
+      "amending_law": "ra-10572",
+      "day": 20130615,
+      "kind": "whole-replace (P5 replay)"
+     }
+    ],
+    "snippet": "Art. 73. Either spouse may exercise any legitimate profession, occupation, business or activity without the consent of the other. The latter may object only on valid, serious, and moral grounds. “In case of disagreement, the court shall dec"
    },
    {
     "unit": "art-074",

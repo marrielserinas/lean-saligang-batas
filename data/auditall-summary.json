@@ -1,0 +1,7 @@
+{
+ "theorems_checked": 5267,
+ "no_axioms": 5254,
+ "standard_subset_lines": 13,
+ "nonstandard": 0,
+ "method": "LeanSaligangBatas/AuditAll.lean #print axioms over every theorem in Generated/, Charter/, Findings/, Lang/ (tools/gen_auditall.py); ran lake env lean 2026-12-11 exit 0; log classified: none / [propext, Quot.sound] / [propext, Classical.choice, Quot.sound] / wrapped [propext] subsets only"
+}

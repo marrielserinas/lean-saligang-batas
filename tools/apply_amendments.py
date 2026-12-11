@@ -121,6 +121,61 @@ def effectivity(witness: str, published: str, lex_day: str):
         return add_days(pub_ymd, 365), "one-year clause + publication (365d approx — leap gap recorded)", "365-day approx may miss leap day; flagged", clause
     return None, None, "effectivity clause pattern not computed mechanically", clause
 
+ONES = {"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,
+        "ten":10,"eleven":11,"twelve":12,"thirteen":13,"fourteen":14,"fifteen":15,"sixteen":16,
+        "seventeen":17,"eighteen":18,"nineteen":19}
+TENS = {"twenty":20,"thirty":30,"forty":40,"fifty":50,"sixty":60,"seventy":70,"eighty":80,"ninety":90}
+
+def word_number(s: str):
+    """'three hundred and twenty' -> 320; 'thirteen hundred eighty-seven' -> 1387."""
+    toks = [t for t in re.split(r"[\s\-]+", s.lower()) if t and t != "and"]
+    total = 0; current = 0
+    for t in toks:
+        if t in ONES: current += ONES[t]
+        elif t in TENS: current += TENS[t]
+        elif t == "hundred": current = (current or 1) * 100
+        elif t == "thousand":
+            total += (current or 1) * 1000; current = 0
+        else: return None
+    return total + current or None
+
+def parse_title_target(title: str, claimed: str):
+    """Target from the amending law's title: digit or spelled-out article/section
+    number plus instrument keyword. Returns (law, num) or (claimed, num) or (None, None)."""
+    if not title: return None, None
+    low = title.upper()
+    law = None
+    for pat, l in INSTRUMENT_LAW:
+        if re.search(pat, title, re.I): law = l
+    m = re.search(r"(?:ARTICLE|SECTION|SEC\.?|ART\.)\s*(\d+)", low)
+    if m: return law, int(m.group(1))
+    m = re.search(r"(?:ARTICLE|SECTION)\s+([A-Z][A-Z \\-]{2,60}?)(?:\s+OF\b|\s*,|\s*$)", low)
+    if m:
+        n = word_number(m.group(1))
+        if n: return law, n
+    return law, None
+
+def loose_target(window: str, title: str, claimed: str):
+    """Loose body target: last '(Article|Section) N (is hereby|,) ...' or
+    '(Article|Section) N of this Code' in window, with an instrument keyword
+    somewhere in window or title. Number must later match the quote marker.
+    Also spelled-out numbers ('Article Three Hundred and Twenty ...')."""
+    nums = [int(x) for x in re.findall(r"(?:Article|Section|Sec\.?|Art\.)\s*(\d+)", window, re.I)]
+    if not nums:
+        for m in re.finditer(r"(?:Article|Section)\s+([A-Za-z][A-Za-z \-]{2,50}?)\s+(?:is hereby|of this|of the)\b", window, re.I):
+            n = word_number(m.group(1))
+            if n: nums.append(n)
+    if not nums: return None, None
+    law = None
+    for pat, l in INSTRUMENT_LAW:
+        if re.search(pat, window + " " + (title or ""), re.I): law = l
+    if law is None:
+        law = claimed
+    return law, nums[-1]
+
+Q = r"[\"“]"
+QC = r"[\"”]"
+
 def main() -> int:
     events = json.loads((DATA / "amendments.json").read_text(encoding="utf-8"))
     lex = Path(r"C:\Users\Mark\AppData\Local\Temp\opencode\lexifina-ph")
@@ -156,16 +211,35 @@ def main() -> int:
         day, basis, gap, clause = effectivity(witness, row.get("published") or "", (row.get("in_force_days") or "").split(";")[0])
         rec.update({"effectivity_computed_day": day, "effectivity_basis": basis,
                     "effectivity_gap": gap, "effectivity_clause_quote": clause})
-        # Pattern A: amended to read as follows: "..."
-        mA = re.search(r"amended to read as follows\s*:?\s*\"(.{10,12000}?)\"\s*(?:SEC\.|SECTION|Approved\b|—|–|-{2,}|$)", witness, re.I)
-        mB = re.search(r"the words?\s+\"[^\"]+\"\s+(?:is|are)\s+hereby\s+(?:substituted|replaced)\s+by\s+\"([^\"]+)\"", witness, re.I)
+        # Pattern A: amended to read as follows: "..." (straight or curly quotes)
+        mA = re.search(r"amended to read as follows\s*:?\s*" + Q + r"(.{10,12000}?)" + QC + r"\s*(?:SEC\.|SECTION|Approved\b|—|–|-{2,}|$)", witness, re.I)
+        if not mA:
+            # Pattern A2: unquoted block after the colon, up to next section/approval
+            mA2 = re.search(r"amended to read as follows\s*:?\s*(.{10,12000}?)\s*(?:SEC\.\s*\d|SECTION\s+\d+\.|Approved[,:]|$)", witness, re.I)
+            if mA2 and re.search(r"(?:Art\.|Article|Section|Sec\.?)\s*\d+", mA2.group(1)[:80], re.I):
+                mA = mA2
+        # Pattern C: insertion of a new paragraph ("adding ... : \"...\"")
+        mC = re.search(r"(?:hereby\s+)?amended by adding[^:]{0,120}:\s*" + Q + r"(.{10,12000}?)" + QC + r"\s*(?:SEC\.|SECTION|Approved\b|$)", witness, re.I)
+        # Pattern B: word substitution, either direction, straight/curly quotes
+        mB = re.search(r"the words?\s+" + Q + r"([^" + QC + r"]{1,80})" + QC + r"\s+(?:is|are)\s+hereby\s+(?:substituted|replaced)\s+(?:by|with)\s+" + Q + r"([^" + QC + r"]{1,80})" + QC +
+                       r"|substituting\s+(?:the\s+words?\s+)?" + Q + r"([^" + QC + r"]{1,80})" + QC + r"\s+(?:with|by)\s+" + Q + r"([^" + QC + r"]{1,80})" + QC, witness, re.I)
         done = False
+        lex_day = (row.get("in_force_days") or "").split(";")[0].replace("-", "") or None
         if mA:
             quoted = mA.group(1).strip()
             window = witness[max(0, mA.start() - 1200):mA.start()]
             law, num = find_target_strict(window)
+            how = "strict"
             if num is None:
-                rec["reason"] = "operative words located but no strict '(Article|Section) N of <named pilot instrument>' target sentence — not guessed"
+                tl, tn = parse_title_target(ev.get("amending_title") or row.get("title") or "", ev.get("target_law"))
+                if tn is not None and re.search(rf"(?:Art\.|Article|Section|Sec\.?)\s*{tn}\b", quoted[:160], re.I):
+                    law, num, how = (tl or ev.get("target_law")), tn, "title"
+            if num is None:
+                ll, ln = loose_target(window, ev.get("amending_title") or row.get("title") or "", ev.get("target_law"))
+                if ln is not None and re.search(rf"(?:Art\.|Article|Section|Sec\.?)\s*{ln}\b", quoted[:160], re.I):
+                    law, num, how = ll, ln, "loose-body"
+            if num is None:
+                rec["reason"] = "operative words located but no strict/title/loose target with matching quote marker — not guessed"
             elif not re.search(rf"(?:Art\.|Article|Section|Sec\.?)\s*{num}\b", quoted[:160], re.I):
                 rec["reason"] = f"quoted text does not carry target marker for provision {num} in its first 160 chars — not applied"
                 rec.update({"target_law": law, "target_unit": unit_key(law, num)})
@@ -175,13 +249,54 @@ def main() -> int:
                     rec["reason"] = f"target {law}/{unit} not in pilot corpus"
                     rec.update({"target_law": law, "target_unit": unit})
                 else:
-                    lex_day = (row.get("in_force_days") or "").split(";")[0].replace("-", "") or None
-                    pending.append({"rec": rec, "law": law, "unit": unit, "quoted": quoted,
-                                    "day": day, "lex_day": lex_day, "key": key})
+                    pending.append({"rec": rec, "law": law, "unit": unit, "quoted": quoted, "edit_kind": "whole-replace",
+                                    "target_how": how, "day": day, "lex_day": lex_day, "key": key})
                     done = True
-        if not done and mB and "reason" not in rec:
-            rec["reason"] = "substitution pattern present but whole-replace absent; substitution splice not attempted in P5 v1 (recorded candidate)"
-        if not mA and not mB:
+        if not done and mC:
+            quoted = mC.group(1).strip()
+            window = witness[max(0, mC.start() - 1200):mC.start()]
+            law, num = find_target_strict(window)
+            how = "strict"
+            if num is None:
+                tl, tn = parse_title_target(ev.get("amending_title") or row.get("title") or "", ev.get("target_law"))
+                if tn is not None: law, num, how = (tl or ev.get("target_law")), tn, "title"
+            if num is None:
+                ll, ln = loose_target(window, ev.get("amending_title") or row.get("title") or "", ev.get("target_law"))
+                if ln is not None: law, num, how = ll, ln, "loose-body"
+            if num is None:
+                rec["reason"] = "insertion words located but target provision not parseable — not applied"
+            else:
+                unit = unit_key(law, num)
+                if unit not in current.get(law, {}):
+                    rec["reason"] = f"insertion target {law}/{unit} not in pilot corpus"
+                else:
+                    pending.append({"rec": rec, "law": law, "unit": unit, "quoted": quoted, "edit_kind": "insert-paragraph",
+                                    "target_how": how, "day": day, "lex_day": lex_day, "key": key})
+                    done = True
+        if not done and mB:
+            anchor = mB.group(1) or mB.group(3)
+            repl = mB.group(2) or mB.group(4)
+            window = witness[max(0, mB.start() - 800):mB.start()]
+            law, num = find_target_strict(window)
+            how = "strict"
+            if num is None:
+                law2, num2 = loose_target(window, ev.get("amending_title") or "", ev.get("target_law"))
+                law, num, how = law2, num2, "loose-body"
+            if num is None or law not in UNIT_FMT:
+                rec["reason"] = "substitution words located but target provision not parseable — not applied"
+            else:
+                unit = unit_key(law, num)
+                if unit not in current.get(law, {}):
+                    rec["reason"] = f"substitution target {law}/{unit} not in pilot corpus"
+                elif current[law][unit].count(anchor) != 1:
+                    rec["reason"] = f"substitution anchor occurs {current[law][unit].count(anchor)} times in {law}/{unit} at parse time — reconciliation at apply time decides"
+                    pending.append({"rec": rec, "law": law, "unit": unit, "quoted": None, "edit_kind": "substitution",
+                                    "anchor": anchor, "repl": repl, "target_how": how, "day": day, "lex_day": lex_day, "key": key})
+                else:
+                    pending.append({"rec": rec, "law": law, "unit": unit, "quoted": None, "edit_kind": "substitution",
+                                    "anchor": anchor, "repl": repl, "target_how": how, "day": day, "lex_day": lex_day, "key": key})
+                done = True
+        if not done and "reason" not in rec:
             rec["reason"] = "no whole-replace or single-word-substitution operative pattern located verbatim in witness"
         results.append(rec)
     # Apply strict-parsed edits in effectivity order (computed day, else lexifina day labelled)
@@ -189,15 +304,46 @@ def main() -> int:
         d = p["day"] or (int(p["lex_day"]) if p["lex_day"] and p["lex_day"].isdigit() else None)
         return (d is None, d or 99999999, p["key"] or "")
     for p in sorted(pending, key=sort_key):
-        law, unit, quoted = p["law"], p["unit"], p["quoted"]
+        law, unit = p["law"], p["unit"]
         before = current[law][unit]
-        current[law][unit] = quoted
-        snapshots.setdefault((law, unit), []).append(
-            {"day": p["day"], "amending": p["key"], "kind": "whole-replace",
-             "before": before, "after": quoted, "quote": quoted})
-        p["rec"].update({"status": "applied", "target_law": law, "target_unit": unit,
-                         "operative_quote": quoted, "edit_kind": "whole-replace",
-                         "applied_day_basis": "computed effectivity" if p["day"] else "lexifina in-force day (finding aid) — effectivity gap recorded"})
+        if p["edit_kind"] == "substitution":
+            anchor, repl = p["anchor"], p["repl"]
+            if before.count(anchor) != 1:
+                p["rec"]["reason"] = f"substitution anchor occurs {before.count(anchor)} times in replayed {law}/{unit} at apply time — refused"
+                continue
+            i = before.index(anchor)
+            after = before[:i] + repl + before[i + len(anchor):]
+            start_byte = len(before[:i].encode("utf-8"))
+            current[law][unit] = after
+            snapshots.setdefault((law, unit), []).append(
+                {"day": p["day"], "amending": p["key"], "kind": "substitution",
+                 "before": before, "after": after, "quote": anchor + " -> " + repl,
+                 "anchor": anchor, "repl": repl, "start_byte": start_byte})
+            p["rec"].update({"status": "applied", "target_law": law, "target_unit": unit,
+                             "operative_quote": f"{anchor!r} substituted by {repl!r}", "edit_kind": "substitution",
+                             "target_how": p["target_how"],
+                             "applied_day_basis": "computed effectivity" if p["day"] else "lexifina in-force day (finding aid) — effectivity gap recorded"})
+        elif p["edit_kind"] == "insert-paragraph":
+            quoted = p["quoted"]
+            after = before + "\n" + quoted
+            current[law][unit] = after
+            snapshots.setdefault((law, unit), []).append(
+                {"day": p["day"], "amending": p["key"], "kind": "insert-paragraph",
+                 "before": before, "after": after, "quote": quoted})
+            p["rec"].update({"status": "applied", "target_law": law, "target_unit": unit,
+                             "operative_quote": quoted, "edit_kind": "insert-paragraph",
+                             "target_how": p["target_how"],
+                             "applied_day_basis": "computed effectivity" if p["day"] else "lexifina in-force day (finding aid) — effectivity gap recorded"})
+        else:
+            quoted = p["quoted"]
+            current[law][unit] = quoted
+            snapshots.setdefault((law, unit), []).append(
+                {"day": p["day"], "amending": p["key"], "kind": "whole-replace",
+                 "before": before, "after": quoted, "quote": quoted})
+            p["rec"].update({"status": "applied", "target_law": law, "target_unit": unit,
+                             "operative_quote": quoted, "edit_kind": "whole-replace",
+                             "target_how": p["target_how"],
+                             "applied_day_basis": "computed effectivity" if p["day"] else "lexifina in-force day (finding aid) — effectivity gap recorded"})
         p["rec"].pop("reason", None)
         applied += 1
     # write final texts
@@ -248,6 +394,12 @@ def emit_replay_lean(snapshots: dict):
             lines.append(f"def {tag}_after : Text := \u27e8{len(after_b)}, 0x{enc_hex(after_b)}\u27e9")
             if sn["kind"] == "whole-replace":
                 lines.append(f"-- whole-provision replacement by {sn['amending']}; day={sn['day']}")
+                lines.append(f"theorem {tag}_step : {tag}_after.bytes = {list(after_b)} := by decide")
+            elif sn["kind"] == "insert-paragraph":
+                lines.append(f"-- paragraph insertion by {sn['amending']}; day={sn['day']}")
+                lines.append(f"theorem {tag}_step : {tag}_after.bytes = {list(after_b)} := by decide")
+            elif sn["kind"] == "substitution":
+                lines.append(f"-- word substitution {sn['anchor']!r} -> {sn['repl']!r} by {sn['amending']}; day={sn['day']}; anchor at byte {sn['start_byte']}")
                 lines.append(f"theorem {tag}_step : {tag}_after.bytes = {list(after_b)} := by decide")
             lines.append("")
     lines.append("end SuriBatas.Generated.Replay")
