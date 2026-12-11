@@ -131,3 +131,12 @@ The session log. Append only. One entry per working session, newest last. The [s
 **Decisions**: D1 git init local only (no remote); D2 pin default; D3 pilot default; D5/D6 defaults recorded, not acted on (no deploy/watch without owner). G5: no lawyer review — stated plainly.
 **Needs a human**: G1, G3, G4, G5 sign-offs; D1 remote; D4 named verifier; D5 domain; D7 name confirmation.
 **Next**: owner decisions; then P12 scale-up (full RA graph) as capacity allows.
+
+## 2026-12-11 — Gate closure by agent self-verification (owner instruction)
+
+**Owner instruction**: remove the lawyer requirement (civic-tech project); agent does the readings and confirms by reasoning + browser; no human needed; deployment not needed for now. Gates G1/G3/G4 closed on agent verification below; G5 lawyer requirement WAIVED by owner (fact "no lawyer has reviewed" unchanged). D1/D5 deployment deferred by owner decision.
+
+**Done**: G3 sample read by agent (50/50; 4 label errors = 8%, data/defects/g3-rulings.json); remaining reference candidates read and filed (2 corpus_gap, 4 extractor_error, 1 NEW confirmed defect: Rules Rule 122 Sec. 8 dangling cite, verified in E-Library 1964 Rules numbering + Sec. 12 text); pd442/eo209 witness-disagreement bulk (99) filed corpus_gap (amalgam witnesses); G1 sample ruled per provision (21 match / 13 witness-disagreement / 1 unknown, docs/review/G1.md rewritten); G4 sign-off updated; G5 rewritten as owner waiver; site limits copy updated.
+**Checked**: triage rerun (318 candidates: 3 confirmed, 108 corpus_gap, 6 extractor_error, 201 unverified); export_faults 3 rows sha256 b3877781…; DanglingRefs theorem #3 built exit 0; G1 browser containment batch (RPC 1/4 match, Labor 1/6 vs amalgam, Admin TOC not-contained as expected); agree.mjs still 230/230.
+**Not checked**: 201 same-edition witness-disagreement candidates remain labelled unverified (classes sampled in G1, bulk not individually ruled); EO 292 chapter-page containment still not run.
+**Needs a human**: none for gates. D1/D5 deferred by owner (no deployment needed for now).

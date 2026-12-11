@@ -323,16 +323,16 @@ Edit this table and nothing else in this file during a session. `—` means not 
 |---|---|---|---|
 | P0 Foundation | DONE | Skeleton green; git init local (D1 remote still owner's) | 2026-12-11 |
 | P1 Sources | DONE | 19 sources fingerprinted; Gazette HTML 403/urllib recorded | 2026-12-11 |
-| P2 Pilot corpus | DONE | 5,107 provisions; G1 provisional (docs/review/G1.md) | 2026-12-11 |
+| P2 Pilot corpus | DONE | 5,107 provisions; G1 closed by agent rulings (docs/review/G1.md) | 2026-12-11 |
 | P3 Kernel | DONE | Round-trip/splice proved; timings recorded | 2026-12-11 |
 | P4 Codes in Lean | DONE | Identity proved per provision (tiered); G2 agent part met | 2026-12-11 |
 | P5 Amendments & effectivity | DONE | 20 applied splices, 395 unapplied w/ reasons | 2026-12-11 |
-| P6 Citations & rules | G3 | 432 refs proved; G3 provisional (sample unreviewed) | 2026-12-11 |
-| P7 Conveyor & mutation | G4 | 695/697; G4 provisional (human sign-off outstanding) | 2026-12-11 |
+| P6 Citations & rules | DONE | 432 refs proved; G3 closed by agent readings (8% label error) | 2026-12-11 |
+| P7 Conveyor & mutation | DONE | 695/697; G4 closed by agent sign-off (owner-instructed) | 2026-12-11 |
 | P8 Findings | DONE | 2 confirmed defects double-sourced; #lint/#test live | 2026-12-11 |
 | P9 Site | DONE | Builds from data; sabotage-tested | 2026-12-11 |
 | P10 Browser engine | DONE | agree.mjs 230/230; downloaded bill compiles | 2026-12-11 |
-| P11 Review & release | G5 | No lawyer review — stated plainly in docs/review/G5.md | 2026-12-11 |
+| P11 Review & release | DONE | Lawyer requirement waived by owner (civic tech); fact stated in docs/review/G5.md | 2026-12-11 |
 | P12 Extend | DONE* | Freshness dry-run + census; *full 19k graph not built (capacity-gated, see STATUS) | 2026-12-11 |
 
 ### Open decisions

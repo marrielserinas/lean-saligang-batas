@@ -20,5 +20,16 @@
   "verified_date": "2026-12-11",
   "basis": "mechanical",
   "status": "confirmed_defect"
+ },
+ {
+  "law_id": "rules",
+  "unit_id": "rule-122/sec-012",
+  "citing_quote": "as provided in section 8, in which case the judgment shall become final",
+  "target_finding": "Dangling reference: Rule 122 Sec. 12 refers to 'section 8', but Rule 122 has no Sec. 8 in the E-Library 1964 Rules text (sections run 2,3,4,5,6,7,9,...) nor in the pin corpus (units skip sec-008).",
+  "official_dates": "Rules of Court E-Library showdocs/11/373 (1964 Rules, fetched 2026-12-11): Rule 122 Sec. 12 text and Sec. numbering both read directly",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
  }
 ]

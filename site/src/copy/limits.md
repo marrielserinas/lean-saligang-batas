@@ -2,8 +2,9 @@
 
 - Independent civic project, built largely by AI models under one
   person's direction; **not reviewed by lawyers** and not legal advice.
-  No lawyer has reviewed this site (see docs/review/G5.md in the
-  repository).
+  No lawyer has reviewed this site. The project owner has recorded
+  that no lawyer review is required for this civic-tech release
+  (2026-12-11; see docs/review/G5.md in the repository).
 - Structural proofs certify that the scan matches the data files; they
   do not certify the extraction captured the law correctly. Hand
   findings certify consequences of an encoding; fidelity to the statute
