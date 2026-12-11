@@ -1,0 +1,95 @@
+# Sources for Suri Batas (P1). Every URL below was opened in the browser
+# (2026-12-11) before recording; see docs/research/03-sources-and-witnesses.md.
+# role: witness = official source of as-made text; finding-aid = never proved
+# against directly; unverified = not yet successfully read.
+- id: w1-gazette-laws-index
+  role: witness
+  url: https://www.officialgazette.gov.ph/section/laws/
+  tool: browser
+- id: w1-gazette-ra-index
+  role: witness
+  url: https://www.officialgazette.gov.ph/section/laws/republic-acts/
+  tool: browser
+- id: w1-gazette-ra386-civil-code
+  role: witness
+  url: https://www.officialgazette.gov.ph/1949/06/18/republic-act-no-386/
+  tool: browser
+  notes: Inline full text; original-only as presented (no amendment annotations seen 2026-12-11)
+- id: w1-gazette-pd442-labor-code
+  role: witness
+  url: https://www.officialgazette.gov.ph/1974/05/01/presidential-decree-no-442-s-1974/
+  tool: browser
+  notes: Inline; amalgam as amended into the 1990s (heading lists amending PDs/BPs/EOs/RAs)
+- id: w1-gazette-act3815-rpc
+  role: witness
+  url: https://www.officialgazette.gov.ph/1930/12/08/act-no-3815-s-1930/
+  tool: browser
+  notes: Inline full text; original-only as presented
+- id: w1-gazette-ra7160-lgc
+  role: witness
+  url: https://www.officialgazette.gov.ph/1991/10/10/republic-act-no-7160/
+  tool: browser
+  notes: Inline full text; original as presented
+- id: w1-gazette-eo292-admin-code-landing
+  role: witness
+  url: https://www.officialgazette.gov.ph/1987/07/25/executive-order-no-292-s-1987/
+  tool: browser
+  notes: TOC landing page linking per-chapter sub-pages; PDF below
+- id: w1-gazette-eo292-admin-code-pdf
+  role: witness
+  url: https://www.officialgazette.gov.ph/downloads/1987/07jul/19870725-EO-0292-CCA.pdf
+  tool: browser
+  notes: PDF linked from landing page (PDF-capable read required)
+- id: w1-gazette-eo209-family-code
+  role: witness
+  url: https://www.officialgazette.gov.ph/1987/07/06/executive-order-no-209-s-1987/
+  tool: browser
+  notes: Inline; partially annotated amalgam (e.g. As amended by EO 227 / RA 8533 notes)
+- id: w2-elibrary-ra-index
+  role: witness
+  url: https://elibrary.judiciary.gov.ph/republic_acts
+  tool: browser
+- id: w2-elibrary-rules-index
+  role: witness
+  url: https://elibrary.judiciary.gov.ph/thebookshelf/11
+  tool: browser
+- id: w2-elibrary-rules-373
+  role: witness
+  url: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/373
+  tool: browser
+  notes: Rules of Court effective 1 January 1964, inline full text
+- id: w2-elibrary-rules-374
+  role: witness
+  url: https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/374
+  tool: browser
+  notes: 1997 Rules of Civil Procedure as amended (Rules 1-71), inline
+- id: w1-gazette-ra386-civil-pdf
+  role: witness
+  url: https://www.officialgazette.gov.ph/downloads/1949/06jun/19490618-RA-0386-JPL.pdf
+  tool: browser
+  notes: PDF linked from the Gazette RA 386 page (browser-read 2026-12-11)
+- id: w1-gazette-pd442-labor-pdf
+  role: witness
+  url: https://www.officialgazette.gov.ph/downloads/1974/01may/19740501-PD-0442-FM.pdf
+  tool: browser
+  notes: PDF linked from Gazette PD 442 page but 404 in browser too (2026-12-11); HTML page is the witness
+- id: w1-gazette-ra7160-lgc-pdf
+  role: witness
+  url: https://www.officialgazette.gov.ph/downloads/1991/10oct/19911010-RA-7160-CCA.pdf
+  tool: browser
+  notes: PDF linked from the Gazette RA 7160 page (browser-read 2026-12-11)
+- id: w1-gazette-eo209-family-pdf
+  role: witness
+  url: https://www.officialgazette.gov.ph/downloads/1987/07jul/19870706-EO-209-CCA.pdf
+  tool: browser
+  notes: PDF linked from Gazette EO 209 page but 404 in browser too (2026-12-11); HTML page is the witness
+- id: w3-lexifina-repo
+  role: finding-aid
+  url: https://github.com/lexifina/philippines-law
+  tool: browser
+  notes: Pin recorded in data/corpus/pin.json; re-fingerprint against W1/W2 before proving
+- id: w4-lawphil-statutes
+  role: unverified
+  url: https://lawphil.net/statutes/
+  tool: browser
+  notes: Returned 403 Forbidden in browser 2026-12-11; unverified until a successful read

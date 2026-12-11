@@ -1,0 +1,212 @@
+[
+  {
+    "id": "w1-gazette-act3815-rpc",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/1930/12/08/act-no-3815-s-1930/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "Inline full text; original-only as presented"
+  },
+  {
+    "id": "w1-gazette-eo209-family-code",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/1987/07/06/executive-order-no-209-s-1987/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "Inline; partially annotated amalgam (e.g. As amended by EO 227 / RA 8533 notes)"
+  },
+  {
+    "id": "w1-gazette-eo209-family-pdf",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/downloads/1987/07jul/19870706-EO-209-CCA.pdf",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "tool": "browser",
+    "notes": "PDF linked from Gazette EO 209 page but 404 in browser too (2026-12-11); HTML page is the witness"
+  },
+  {
+    "id": "w1-gazette-eo292-admin-code-landing",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/1987/07/25/executive-order-no-292-s-1987/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "TOC landing page linking per-chapter sub-pages; PDF below"
+  },
+  {
+    "id": "w1-gazette-eo292-admin-code-pdf",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/downloads/1987/07jul/19870725-EO-0292-CCA.pdf",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 62410965,
+    "sha256": "09561de5eb43c1eb1f2834f72da241f74a7ad1c1b90f4d8bcf9e3493ce5ff176",
+    "raw_path": "data/raw/09561de5eb43c1eb1f2834f72da241f74a7ad1c1b90f4d8bcf9e3493ce5ff176",
+    "tool": "browser",
+    "notes": "PDF linked from landing page (PDF-capable read required)"
+  },
+  {
+    "id": "w1-gazette-laws-index",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/section/laws/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser"
+  },
+  {
+    "id": "w1-gazette-pd442-labor-code",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/1974/05/01/presidential-decree-no-442-s-1974/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "Inline; amalgam as amended into the 1990s (heading lists amending PDs/BPs/EOs/RAs)"
+  },
+  {
+    "id": "w1-gazette-pd442-labor-pdf",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/downloads/1974/01may/19740501-PD-0442-FM.pdf",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 404: Not Found",
+    "tool": "browser",
+    "notes": "PDF linked from Gazette PD 442 page but 404 in browser too (2026-12-11); HTML page is the witness"
+  },
+  {
+    "id": "w1-gazette-ra-index",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/section/laws/republic-acts/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser"
+  },
+  {
+    "id": "w1-gazette-ra386-civil-code",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/1949/06/18/republic-act-no-386/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "Inline full text; original-only as presented (no amendment annotations seen 2026-12-11)"
+  },
+  {
+    "id": "w1-gazette-ra386-civil-pdf",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/downloads/1949/06jun/19490618-RA-0386-JPL.pdf",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1122764,
+    "sha256": "cdb52f8d2b1c8fbb04daf7949025a6dda6faa1fe91ae5248eceb75cafb451a3a",
+    "raw_path": "data/raw/cdb52f8d2b1c8fbb04daf7949025a6dda6faa1fe91ae5248eceb75cafb451a3a",
+    "tool": "browser",
+    "notes": "PDF linked from the Gazette RA 386 page (browser-read 2026-12-11)"
+  },
+  {
+    "id": "w1-gazette-ra7160-lgc",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/1991/10/10/republic-act-no-7160/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "Inline full text; original as presented"
+  },
+  {
+    "id": "w1-gazette-ra7160-lgc-pdf",
+    "role": "witness",
+    "url": "https://www.officialgazette.gov.ph/downloads/1991/10oct/19911010-RA-7160-CCA.pdf",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1045916,
+    "sha256": "e270e8bc7bd84ba8ad7b6fe6780c12a3e5a6103e2b9395db13084266a5ff1fff",
+    "raw_path": "data/raw/e270e8bc7bd84ba8ad7b6fe6780c12a3e5a6103e2b9395db13084266a5ff1fff",
+    "tool": "browser",
+    "notes": "PDF linked from the Gazette RA 7160 page (browser-read 2026-12-11)"
+  },
+  {
+    "id": "w2-elibrary-ra-index",
+    "role": "witness",
+    "url": "https://elibrary.judiciary.gov.ph/republic_acts",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 25572,
+    "sha256": "1fedb1ff9ba3d4b20a5d9c8580ff3309d1f9e6bacf4af8c3f83b779ba11703a8",
+    "raw_path": "data/raw/1fedb1ff9ba3d4b20a5d9c8580ff3309d1f9e6bacf4af8c3f83b779ba11703a8",
+    "tool": "browser"
+  },
+  {
+    "id": "w2-elibrary-rules-373",
+    "role": "witness",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/373",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 788248,
+    "sha256": "df9d6207b49c797778b74a9a6cf8d9977f1d987b5379b46fa58ff667873f7d9d",
+    "raw_path": "data/raw/df9d6207b49c797778b74a9a6cf8d9977f1d987b5379b46fa58ff667873f7d9d",
+    "tool": "browser",
+    "notes": "Rules of Court effective 1 January 1964, inline full text"
+  },
+  {
+    "id": "w2-elibrary-rules-374",
+    "role": "witness",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/11/374",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 419589,
+    "sha256": "17c059c258c0ae21f9d9a2fb5516aef1635f413708705a1234646d161202b0c3",
+    "raw_path": "data/raw/17c059c258c0ae21f9d9a2fb5516aef1635f413708705a1234646d161202b0c3",
+    "tool": "browser",
+    "notes": "1997 Rules of Civil Procedure as amended (Rules 1-71), inline"
+  },
+  {
+    "id": "w2-elibrary-rules-index",
+    "role": "witness",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/11",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 53607,
+    "sha256": "4db7e9513d096ca246d947d99289dbfe80e8f03abd4c5726c50fb6a75c7402ac",
+    "raw_path": "data/raw/4db7e9513d096ca246d947d99289dbfe80e8f03abd4c5726c50fb6a75c7402ac",
+    "tool": "browser"
+  },
+  {
+    "id": "w3-lexifina-repo",
+    "role": "finding-aid",
+    "url": "https://github.com/lexifina/philippines-law",
+    "retrieved": "2026-12-11",
+    "http_status": 200,
+    "content_type": "text/html",
+    "bytes": 290901,
+    "sha256": "077bb53e8d9ecbdd5d55c447202f7eb24a3e241af8c6306e1ddda7d36c5462d3",
+    "raw_path": "data/raw/077bb53e8d9ecbdd5d55c447202f7eb24a3e241af8c6306e1ddda7d36c5462d3",
+    "tool": "browser",
+    "notes": "Pin recorded in data/corpus/pin.json; re-fingerprint against W1/W2 before proving"
+  },
+  {
+    "id": "w4-lawphil-statutes",
+    "role": "unverified",
+    "url": "https://lawphil.net/statutes/",
+    "retrieved": "2026-12-11",
+    "http_status": null,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "tool": "browser",
+    "notes": "Returned 403 Forbidden in browser 2026-12-11; unverified until a successful read"
+  }
+]

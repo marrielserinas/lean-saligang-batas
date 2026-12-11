@@ -44,15 +44,19 @@ def main() -> int:
         sid, url = src.get("id"), src.get("url")
         if not sid or not url:
             print(f"skip entry without id/url: {src}", file=sys.stderr); continue
+        if sid in by_id and src.get("notes") and by_id[sid].get("notes") != src["notes"]:
+            by_id[sid]["notes"] = src["notes"]; changed += 1
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 SuriBatas/0.1"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 body, status, ctype = r.read(), r.status, r.headers.get_content_type()
         except Exception as e:  # recorded, not omitted
             if sid not in by_id:
-                by_id[sid] = {"id": sid, "role": src.get("role", ""), "url": url,
-                              "retrieved": str(date.today()), "http_status": None,
-                              "error": f"{type(e).__name__}: {e}", "tool": src.get("tool", "urllib")}
+                entry = {"id": sid, "role": src.get("role", ""), "url": url,
+                         "retrieved": str(date.today()), "http_status": None,
+                         "error": f"{type(e).__name__}: {e}", "tool": src.get("tool", "urllib")}
+                if src.get("notes"): entry["notes"] = src["notes"]
+                by_id[sid] = entry
                 changed += 1
             continue
         sha = hashlib.sha256(body).hexdigest()
@@ -60,10 +64,12 @@ def main() -> int:
         old = by_id.get(sid)
         if old and old.get("sha256") == sha:
             continue  # unchanged: keep retrieval date (idempotent)
-        by_id[sid] = {"id": sid, "role": src.get("role", ""), "url": url,
-                      "retrieved": str(date.today()), "http_status": status,
-                      "content_type": ctype, "bytes": len(body), "sha256": sha,
-                      "raw_path": f"data/raw/{sha}", "tool": src.get("tool", "urllib")}
+        entry = {"id": sid, "role": src.get("role", ""), "url": url,
+                 "retrieved": str(date.today()), "http_status": status,
+                 "content_type": ctype, "bytes": len(body), "sha256": sha,
+                 "raw_path": f"data/raw/{sha}", "tool": src.get("tool", "urllib")}
+        if src.get("notes"): entry["notes"] = src["notes"]
+        by_id[sid] = entry
         changed += 1
     MANIFEST.write_text(json.dumps(sorted(by_id.values(), key=lambda e: e["id"]), indent=2) + "\n", encoding="utf-8")
     print(f"fetch.py: {len(entries)} sources, {changed} entries changed")

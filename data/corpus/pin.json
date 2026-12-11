@@ -1,0 +1,15 @@
+{
+  "repo": "https://github.com/lexifina/philippines-law",
+  "commit": "19fa5b5295b4a67d5c22e1109905ccb0aa8abd6d",
+  "role": "finding-aid (CC0 layer); re-fingerprint against W1/W2 before proving",
+  "files": {
+    "data/laws.csv": {
+      "bytes": 6190508,
+      "sha256": "3560e0235db6b3d45d2c05d56cbc88772b231becff81f89d7480c3b0fe997d61"
+    },
+    "data/paths.json": {
+      "bytes": 543624,
+      "sha256": "590406d8fb70242c91a7f7e0a1019659b309ce7c240705083ef13bd3dedea828"
+    }
+  }
+}
