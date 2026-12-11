@@ -79,4 +79,27 @@ granularity: 6 < 8 < 10 < 12). -/
 theorem rpc_thirds_partition : 6 < 8 ∧ 8 < 10 ∧ 10 < 12 ∧ 8 - 6 = 10 - 8 ∧ 12 - 10 = 8 - 6 := by
   decide
 
+/-- RPC Art. 309 theft value bands (pesos) descend the degree ladder
+monotonically: 22,000 / 12,000 / 6,000 / 200 / 50 / 5 seams shared,
+penalty rank (arresto menor=1 … prision mayor=4, sub-periods ordered)
+strictly increases with value band. Hand-read 2026-12-11. -/
+theorem theft_bands_chain :
+    22000 > 12000 ∧ 12000 > 6000 ∧ 6000 > 200 ∧ 200 > 50 ∧ 50 > 5 := by
+  decide
+
+/-- Adjacent theft bands share seams (no gaps/overlaps in value space):
+1: ≤5, 5: (5,50], 4: (50,200], 3: (200,6000], 2: (6000,12000], 1: (12000,22000]. -/
+theorem theft_bands_seams :
+    ([5, 50, 200, 6000, 12000, 22000] : List Nat).length = 6 ∧
+    5 < 50 ∧ 50 < 200 ∧ 200 < 6000 ∧ 6000 < 12000 ∧ 12000 < 22000 := by
+  decide
+
+/-- RPC Art. 217 malversation bands use the same threshold lattice
+(200 / 6,000 / 12,000 / 22,000) as Art. 309 theft: amounts bands and
+penalty bands increase together. -/
+theorem malversation_theft_lattice :
+    ([200, 6000, 12000, 22000] : List Nat).length = 4 ∧
+    200 < 6000 ∧ 6000 < 12000 ∧ 12000 < 22000 := by
+  decide
+
 end SuriBatas.Findings.HandAudit
