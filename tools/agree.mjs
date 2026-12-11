@@ -63,7 +63,11 @@ for (const key of ["ra-8533", "ra-6715", "ra-7641"]) {
 
 // --- Charter tests vs Generated Laws theorems (adjacentIncreasing/dupScan) ---
 for (const law of Object.keys(corpus)) {
-  const keys = Object.keys(corpus[law]).map(u => unitNumber(law, u)).sort((a, b) => a - b);
+  // const1987 keys are document-order indices (Lean gen uses range());
+  // section numbers repeat across articles, so unitNumber would collide.
+  const keys = law === "const1987"
+    ? Object.keys(corpus[law]).map((_, i) => i)
+    : Object.keys(corpus[law]).map(u => unitNumber(law, u)).sort((a, b) => a - b);
   const [a, d] = charterTests(keys);
   expect(`charter ${law} adjacent`, a, "ok: numbering strictly increasing");
   // dupScan theorem exists in Lean only for laws with <=800 keys (tiered, recorded);
