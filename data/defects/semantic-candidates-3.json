@@ -1,0 +1,3307 @@
+[
+ {
+  "kind": "definition-cycle",
+  "law": "ra386",
+  "unit": "art-1525",
+  "quote": "seller -> seller",
+  "cycle": [
+   "seller",
+   "seller"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra386",
+  "unit": "art-1636",
+  "quote": "goods -> goods",
+  "cycle": [
+   "goods",
+   "goods"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra386",
+  "unit": "art-1636",
+  "quote": "goods -> quality of goods -> goods",
+  "cycle": [
+   "goods",
+   "quality of goods",
+   "goods"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra386",
+  "unit": "art-1636",
+  "quote": "goods -> quality of goods -> specific goods -> goods",
+  "cycle": [
+   "goods",
+   "quality of goods",
+   "specific goods",
+   "goods"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "death -> death",
+  "cycle": [
+   "death",
+   "death"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> death -> gsis",
+  "cycle": [
+   "gsis",
+   "death",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> death -> injury -> medical and related benefits -> supplies -> gsis",
+  "cycle": [
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "supplies -> supplies",
+  "cycle": [
+   "supplies",
+   "supplies"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> subcontractor",
+  "cycle": [
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "subcontractor"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> death",
+  "cycle": [
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "death"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> gsis",
+  "cycle": [
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> injury",
+  "cycle": [
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "injury"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> death",
+  "cycle": [
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "death"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> gsis",
+  "cycle": [
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> medical and related benefits",
+  "cycle": [
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "medical and related benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> injury",
+  "cycle": [
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "injury"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> death",
+  "cycle": [
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "death"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> medical and related benefits",
+  "cycle": [
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "medical and related benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "contractor -> disability -> income benefits -> appliance -> contractor",
+  "cycle": [
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "contractor"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> medical and related benefits",
+  "cycle": [
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "medical and related benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "income benefits -> appliance -> income benefits",
+  "cycle": [
+   "income benefits",
+   "appliance",
+   "income benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> compensation -> death",
+  "cycle": [
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "compensation",
+   "death"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "contractor -> disability -> income benefits -> appliance -> compensation -> contractor",
+  "cycle": [
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "compensation",
+   "contractor"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> compensation -> medical and related benefits",
+  "cycle": [
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "compensation",
+   "medical and related benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> compensation -> injury",
+  "cycle": [
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "compensation",
+   "injury"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "disability -> income benefits -> appliance -> compensation -> disability",
+  "cycle": [
+   "disability",
+   "income benefits",
+   "appliance",
+   "compensation",
+   "disability"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "income benefits -> appliance -> compensation -> income benefits",
+  "cycle": [
+   "income benefits",
+   "appliance",
+   "compensation",
+   "income benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> compensation -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "compensation",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "contractor -> disability -> income benefits -> appliance -> commission -> contractor",
+  "cycle": [
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "contractor"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> medical and related benefits",
+  "cycle": [
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "medical and related benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "company union -> legitimate labor organization -> company union",
+  "cycle": [
+   "company union",
+   "legitimate labor organization",
+   "company union"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "legitimate labor organization -> legitimate labor organization",
+  "cycle": [
+   "legitimate labor organization",
+   "legitimate labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "labor organization -> company union -> legitimate labor organization -> labor organization",
+  "cycle": [
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "legitimate labor organization -> bargaining representative -> legitimate labor organization",
+  "cycle": [
+   "legitimate labor organization",
+   "bargaining representative",
+   "legitimate labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "labor organization -> company union -> legitimate labor organization -> bargaining representative -> labor organization",
+  "cycle": [
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> labor organization -> company union -> legitimate labor organization -> bargaining representative -> unfair labor practice -> labor dispute -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "unfair labor practice",
+   "labor dispute",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "unfair labor practice -> unfair labor practice",
+  "cycle": [
+   "unfair labor practice",
+   "unfair labor practice"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "employer -> employ -> employer",
+  "cycle": [
+   "employer",
+   "employ",
+   "employer"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "commission -> labor organization -> company union -> legitimate labor organization -> bargaining representative -> employer -> employ -> commission",
+  "cycle": [
+   "commission",
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "employer",
+   "employ",
+   "commission"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> labor organization -> company union -> legitimate labor organization -> bargaining representative -> employer -> employ -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "employer",
+   "employ",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "labor organization -> company union -> legitimate labor organization -> bargaining representative -> employer -> labor organization",
+  "cycle": [
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "employer",
+   "labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> labor organization -> company union -> legitimate labor organization -> bargaining representative -> employer -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "employer",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> labor organization -> company union -> legitimate labor organization -> bargaining representative -> employer -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "labor organization",
+   "company union",
+   "legitimate labor organization",
+   "bargaining representative",
+   "employer",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "employer -> employer",
+  "cycle": [
+   "employer",
+   "employer"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "labor organization -> company union -> labor organization",
+  "cycle": [
+   "labor organization",
+   "company union",
+   "labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "labor organization -> labor organization",
+  "cycle": [
+   "labor organization",
+   "labor organization"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "income benefits -> appliance -> commission -> income benefits",
+  "cycle": [
+   "income benefits",
+   "appliance",
+   "commission",
+   "income benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "bureau -> bureau",
+  "cycle": [
+   "bureau",
+   "bureau"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> bureau -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "bureau",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> bureau -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "bureau",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> appliance -> commission -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "appliance",
+   "commission",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "commission -> commission",
+  "cycle": [
+   "commission",
+   "commission"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> injury",
+  "cycle": [
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "injury"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> income benefits -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "income benefits",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> disability -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "system -> sss -> contractor -> disability -> system",
+  "cycle": [
+   "system",
+   "sss",
+   "contractor",
+   "disability",
+   "system"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> contractor -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "contractor",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "system -> sss -> contractor -> system",
+  "cycle": [
+   "system",
+   "sss",
+   "contractor",
+   "system"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> state insurance fund -> gsis",
+  "cycle": [
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "state insurance fund",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> state insurance fund -> subcontractor",
+  "cycle": [
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "state insurance fund",
+   "subcontractor"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "supplies -> system -> sss -> state insurance fund -> supplies",
+  "cycle": [
+   "supplies",
+   "system",
+   "sss",
+   "state insurance fund",
+   "supplies"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> state insurance fund -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "state insurance fund",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "system -> sss -> state insurance fund -> system",
+  "cycle": [
+   "system",
+   "sss",
+   "state insurance fund",
+   "system"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "sss -> state insurance fund -> sss",
+  "cycle": [
+   "sss",
+   "state insurance fund",
+   "sss"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "supplies -> system -> sss -> supplies",
+  "cycle": [
+   "supplies",
+   "system",
+   "sss",
+   "supplies"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> supplies -> system -> sss -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "sss",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "system -> sss -> system",
+  "cycle": [
+   "system",
+   "sss",
+   "system"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> death -> injury -> medical and related benefits -> supplies -> system -> gsis",
+  "cycle": [
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "supplies",
+   "system",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> medical and related benefits -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "medical and related benefits",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> injury -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "injury",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> death -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "death",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> subcontractor -> gsis -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "subcontractor",
+   "gsis",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> subcontractor -> person",
+  "cycle": [
+   "person",
+   "subcontractor",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-013",
+  "quote": "employee -> license -> authority -> person -> employee",
+  "cycle": [
+   "employee",
+   "license",
+   "authority",
+   "person",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-095",
+  "quote": "person -> person",
+  "cycle": [
+   "person",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-057",
+  "quote": "apprenticeship -> apprenticeable occupation -> apprenticeship",
+  "cycle": [
+   "apprenticeship",
+   "apprenticeable occupation",
+   "apprenticeship"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-057",
+  "quote": "apprenticeship -> apprenticeship",
+  "cycle": [
+   "apprenticeship",
+   "apprenticeship"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> dependent",
+  "cycle": [
+   "dependent",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "sister -> sister",
+  "cycle": [
+   "sister",
+   "sister"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> child -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "child",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> child -> grandchild -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> child -> grandchild -> grandparent -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> child -> grandchild -> grandparent -> widow -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "widow",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> child -> grandchild -> grandparent -> widow -> widower -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "widow",
+   "widower",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> child -> grandchild -> grandparent -> widow -> widower -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "widow",
+   "widower",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> child -> grandchild -> grandparent -> widow -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "widow",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> child -> grandchild -> grandparent -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "dependent -> sister -> child -> grandchild -> grandparent -> parent -> dependent",
+  "cycle": [
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "parent",
+   "dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> child -> grandchild -> grandparent -> parent -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "grandparent",
+   "parent",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "parent -> parent",
+  "cycle": [
+   "parent",
+   "parent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "grandchild -> grandchild",
+  "cycle": [
+   "grandchild",
+   "grandchild"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "child -> grandchild -> child",
+  "cycle": [
+   "child",
+   "grandchild",
+   "child"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> child -> grandchild -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "child",
+   "grandchild",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "child -> child",
+  "cycle": [
+   "child",
+   "child"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> child -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "child",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> sister -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "sister",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "actually dependent -> dependent -> actually dependent",
+  "cycle": [
+   "actually dependent",
+   "dependent",
+   "actually dependent"
+  ]
+ },
+ {
+  "kind": "conflicting-definition",
+  "law": "pd442",
+  "unit": "art-013,art-095",
+  "quote": "employee",
+  "scopes": [
+   "",
+   ""
+  ],
+  "definitions": [
+   " any individual employed by an employer or any person hired to perform service of any kind for a valuable consideration, including household or domestic helpers",
+   " any individual employed by an employer; d. \"Agriculture\" includes farming in all its branches and among other things includes the cultivation and tillage of so"
+  ]
+ },
+ {
+  "kind": "conflicting-definition",
+  "law": "pd442",
+  "unit": "art-013,art-260",
+  "quote": "employee",
+  "scopes": [
+   "",
+   ""
+  ],
+  "definitions": [
+   " any individual employed by an employer or any person hired to perform service of any kind for a valuable consideration, including household or domestic helpers",
+   " any person in the employ of an employer. The term shall not be limited to the employees of a particular employer, unless this Code so explicitly states. It sha"
+  ]
+ },
+ {
+  "kind": "conflicting-definition",
+  "law": "pd442",
+  "unit": "art-095,art-260",
+  "quote": "employee",
+  "scopes": [
+   "",
+   ""
+  ],
+  "definitions": [
+   " any individual employed by an employer; d. \"Agriculture\" includes farming in all its branches and among other things includes the cultivation and tillage of so",
+   " any person in the employ of an employer. The term shall not be limited to the employees of a particular employer, unless this Code so explicitly states. It sha"
+  ]
+ },
+ {
+  "kind": "conflicting-definition",
+  "law": "pd442",
+  "unit": "art-095,art-165",
+  "quote": "person",
+  "scopes": [
+   "as used in this title",
+   "in this title"
+  ],
+  "definitions": [
+   " an individual, partnership, association, corporation, business trust, legal representative, or any organized group of persons; b. \"Employer\" includes any perso",
+   " any individual, partnership, firm, association, trust, corporation or legal representative thereof; l. \"SSS\" means the Social Security System created under Rep"
+  ]
+ },
+ {
+  "kind": "conflicting-definition",
+  "law": "pd442",
+  "unit": "art-166,art-166",
+  "quote": "child",
+  "scopes": [
+   "",
+   ""
+  ],
+  "definitions": [
+   " an unmarried child under 18 years of age, or an unmarried child between the ages of 18 and 21, but who is continuing his studies, or an unmarried child who is ",
+   " a posthumous child, a child legally adopted, an actually dependent stepchild or an actually dependent acknowledged illegitimate child; d. \"Grandchild\" means an"
+  ]
+ },
+ {
+  "kind": "conflicting-definition",
+  "law": "pd442",
+  "unit": "art-166,art-166",
+  "quote": "grandchild",
+  "scopes": [
+   "",
+   ""
+  ],
+  "definitions": [
+   " an unmarried offspring of the employee's child who is under 18 years of age or over 18 years of age but physically or mentally incapable of self-support, and a",
+   " the child of an adopted child but not the child of a stepchild, the stepchild of a child, the stepchild of a stepchild, and the stepchild of an adopted stepchi"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "contractor -> contractor",
+  "cycle": [
+   "contractor",
+   "contractor"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "persons -> persons",
+  "cycle": [
+   "persons",
+   "persons"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "charges -> contractor -> persons -> obligations -> receipts -> charges",
+  "cycle": [
+   "charges",
+   "contractor",
+   "persons",
+   "obligations",
+   "receipts",
+   "charges"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "receipts -> income -> receipts",
+  "cycle": [
+   "receipts",
+   "income",
+   "receipts"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "obligations -> receipts -> income -> obligations",
+  "cycle": [
+   "obligations",
+   "receipts",
+   "income",
+   "obligations"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "receipts -> income -> personal services -> receipts",
+  "cycle": [
+   "receipts",
+   "income",
+   "personal services",
+   "receipts"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "charges -> contractor -> persons -> obligations -> receipts -> income -> personal services -> charges",
+  "cycle": [
+   "charges",
+   "contractor",
+   "persons",
+   "obligations",
+   "receipts",
+   "income",
+   "personal services",
+   "charges"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "income -> personal services -> income",
+  "cycle": [
+   "income",
+   "personal services",
+   "income"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "vessel -> vessel",
+  "cycle": [
+   "vessel",
+   "vessel"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "vessel -> wharfage -> vessel",
+  "cycle": [
+   "vessel",
+   "wharfage",
+   "vessel"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "peddler -> peddler",
+  "cycle": [
+   "peddler",
+   "peddler"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "budget document -> capital outlays -> continuing appropriation -> appropriation -> budget document",
+  "cycle": [
+   "budget document",
+   "capital outlays",
+   "continuing appropriation",
+   "appropriation",
+   "budget document"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "capital outlays -> continuing appropriation -> appropriation -> capital outlays",
+  "cycle": [
+   "capital outlays",
+   "continuing appropriation",
+   "appropriation",
+   "capital outlays"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-002",
+  "quote": "officer -> person -> party -> agency proceeding -> license -> agency -> officer",
+  "cycle": [
+   "officer",
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "officer"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> government -> agency",
+  "cycle": [
+   "agency",
+   "government",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "government -> government",
+  "cycle": [
+   "government",
+   "government"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "license -> agency -> licensing -> license",
+  "cycle": [
+   "license",
+   "agency",
+   "licensing",
+   "license"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "agency proceeding -> license -> agency -> licensing -> relief -> agency proceeding",
+  "cycle": [
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency proceeding"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "license -> agency -> licensing -> relief -> license",
+  "cycle": [
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "license"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> adjudication -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "adjudication",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "license -> agency -> licensing -> relief -> adjudication -> license",
+  "cycle": [
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "adjudication",
+   "license"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "licensing -> relief -> adjudication -> licensing",
+  "cycle": [
+   "licensing",
+   "relief",
+   "adjudication",
+   "licensing"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "licensing -> relief -> licensing",
+  "cycle": [
+   "licensing",
+   "relief",
+   "licensing"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "license -> agency -> licensing -> relief -> agency action -> license",
+  "cycle": [
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "license"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> agency action -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "relief -> agency action -> relief",
+  "cycle": [
+   "relief",
+   "agency action",
+   "relief"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> agency proceeding -> license -> agency -> licensing -> relief -> agency action -> sanction -> person",
+  "cycle": [
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "sanction",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "license -> agency -> licensing -> relief -> agency action -> sanction -> license",
+  "cycle": [
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "sanction",
+   "license"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "relief -> agency action -> sanction -> relief",
+  "cycle": [
+   "relief",
+   "agency action",
+   "sanction",
+   "relief"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> agency action -> rule -> rate -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> agency action -> rule -> rate -> rule making -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "party -> agency proceeding -> license -> agency -> licensing -> relief -> agency action -> rule -> rate -> rule making -> contested case -> party",
+  "cycle": [
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "contested case",
+   "party"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> agency action -> rule -> rate -> rule making -> contested case -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "contested case",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> agency proceeding -> license -> agency -> licensing -> relief -> agency action -> rule -> rate -> rule making -> contested case -> person",
+  "cycle": [
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "contested case",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "licensing -> relief -> agency action -> rule -> rate -> rule making -> contested case -> licensing",
+  "cycle": [
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "contested case",
+   "licensing"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "licensing -> relief -> agency action -> rule -> rate -> rule making -> licensing",
+  "cycle": [
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "licensing"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> agency proceeding -> license -> agency -> licensing -> relief -> agency action -> rule -> rate -> rule making -> person",
+  "cycle": [
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "rule making",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "rule -> rate -> rule making -> rule",
+  "cycle": [
+   "rule",
+   "rate",
+   "rule making",
+   "rule"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> agency proceeding -> license -> agency -> licensing -> relief -> agency action -> rule -> rate -> person",
+  "cycle": [
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "rate",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "rule -> rate -> rule",
+  "cycle": [
+   "rule",
+   "rate",
+   "rule"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "agency -> licensing -> relief -> agency action -> rule -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "relief",
+   "agency action",
+   "rule",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> agency proceeding -> license -> agency -> licensing -> relief -> person",
+  "cycle": [
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "relief",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> agency proceeding -> license -> agency -> licensing -> person",
+  "cycle": [
+   "person",
+   "party",
+   "agency proceeding",
+   "license",
+   "agency",
+   "licensing",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "party -> party",
+  "cycle": [
+   "party",
+   "party"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> party -> person",
+  "cycle": [
+   "person",
+   "party",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "person -> person",
+  "cycle": [
+   "person",
+   "person"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "appropriation -> appropriation",
+  "cycle": [
+   "appropriation",
+   "appropriation"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "appropriation -> allotment -> appropriation",
+  "cycle": [
+   "appropriation",
+   "allotment",
+   "appropriation"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "budget -> current operating expenditures -> capital expenditures -> project -> budget",
+  "cycle": [
+   "budget",
+   "current operating expenditures",
+   "capital expenditures",
+   "project",
+   "budget"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "project -> program -> project",
+  "cycle": [
+   "project",
+   "program",
+   "project"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "program -> program",
+  "cycle": [
+   "program",
+   "program"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "appropriation -> allotment -> budget -> current operating expenditures -> capital expenditures -> appropriation",
+  "cycle": [
+   "appropriation",
+   "allotment",
+   "budget",
+   "current operating expenditures",
+   "capital expenditures",
+   "appropriation"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "appropriation -> allotment -> budget -> current operating expenditures -> capital expenditures -> continuing appropriation -> appropriation",
+  "cycle": [
+   "appropriation",
+   "allotment",
+   "budget",
+   "current operating expenditures",
+   "capital expenditures",
+   "continuing appropriation",
+   "appropriation"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "budget -> current operating expenditures -> capital expenditures -> continuing appropriation -> budget",
+  "cycle": [
+   "budget",
+   "current operating expenditures",
+   "capital expenditures",
+   "continuing appropriation",
+   "budget"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "appropriation -> allotment -> budget -> current operating expenditures -> appropriation",
+  "cycle": [
+   "appropriation",
+   "allotment",
+   "budget",
+   "current operating expenditures",
+   "appropriation"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "government funds -> appropriation -> government funds",
+  "cycle": [
+   "government funds",
+   "appropriation",
+   "government funds"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "rules",
+  "unit": "rule-130/sec-039",
+  "quote": "pedigree -> pedigree",
+  "cycle": [
+   "pedigree",
+   "pedigree"
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "pd442",
+  "unit": "art-094",
+  "quote": "4 percentages sum to 140.0",
+  "values": [
+   30.0,
+   30.0,
+   30.0,
+   50.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "pd442",
+  "unit": "art-209",
+  "quote": "8 percentages sum to 350.0",
+  "values": [
+   45.0,
+   50.0,
+   60.0,
+   40.0,
+   50.0,
+   40.0,
+   25.0,
+   40.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-020",
+  "quote": "3 percentages sum to 30.0",
+  "values": [
+   15.0,
+   10.0,
+   5.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-136",
+  "quote": "3 percentages sum to 52.0",
+  "values": [
+   50.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-137",
+  "quote": "3 percentages sum to 52.0",
+  "values": [
+   50.0,
+   1.0,
+   1.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-138",
+  "quote": "4 percentages sum to 110.0",
+  "values": [
+   10.0,
+   30.0,
+   30.0,
+   40.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-143",
+  "quote": "10 percentages sum to 159.0",
+  "values": [
+   1.0,
+   50.0,
+   1.0,
+   2.0,
+   1.0,
+   50.0,
+   1.0,
+   50.0,
+   1.0,
+   2.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-150",
+  "quote": "6 percentages sum to 340.0",
+  "values": [
+   30.0,
+   70.0,
+   70.0,
+   60.0,
+   40.0,
+   70.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-218",
+  "quote": "44 percentages sum to 1825.0",
+  "values": [
+   20.0,
+   40.0,
+   50.0,
+   50.0,
+   50.0,
+   20.0,
+   0.0,
+   10.0,
+   20.0,
+   25.0,
+   30.0,
+   35.0,
+   40.0,
+   50.0,
+   60.0,
+   25.0,
+   30.0,
+   35.0,
+   40.0,
+   45.0,
+   50.0,
+   30.0,
+   35.0,
+   40.0,
+   50.0,
+   60.0,
+   70.0,
+   75.0,
+   80.0,
+   45.0,
+   50.0,
+   55.0,
+   60.0,
+   65.0,
+   70.0,
+   40.0,
+   50.0,
+   80.0,
+   80.0,
+   15.0,
+   15.0,
+   15.0,
+   10.0,
+   10.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-271",
+  "quote": "12 percentages sum to 500.0",
+  "values": [
+   35.0,
+   40.0,
+   25.0,
+   70.0,
+   30.0,
+   50.0,
+   50.0,
+   35.0,
+   35.0,
+   30.0,
+   50.0,
+   50.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-284",
+  "quote": "5 percentages sum to 165.0",
+  "values": [
+   30.0,
+   35.0,
+   40.0,
+   30.0,
+   30.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-285",
+  "quote": "14 percentages sum to 520.0",
+  "values": [
+   23.0,
+   23.0,
+   34.0,
+   20.0,
+   50.0,
+   25.0,
+   25.0,
+   20.0,
+   40.0,
+   60.0,
+   50.0,
+   50.0,
+   60.0,
+   40.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-292",
+  "quote": "7 percentages sum to 300.0",
+  "values": [
+   20.0,
+   45.0,
+   35.0,
+   70.0,
+   30.0,
+   65.0,
+   35.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-325",
+  "quote": "3 percentages sum to 102.0",
+  "values": [
+   45.0,
+   55.0,
+   2.0
+  ]
+ },
+ {
+  "kind": "shares-sum",
+  "law": "ra7160",
+  "unit": "sec-531",
+  "quote": "3 percentages sum to 11.0",
+  "values": [
+   5.0,
+   5.0,
+   1.0
+  ]
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-30",
+  "unit": null,
+  "quote": "enacted 1946-09-25 but in_force 1946-01-01",
+  "enacted": "1946-09-25",
+  "in_force": "1946-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-366",
+  "unit": null,
+  "quote": "enacted 1949-06-09 but in_force 1946-04-24",
+  "enacted": "1949-06-09",
+  "in_force": "1946-04-24"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1",
+  "unit": null,
+  "quote": "enacted 1946-07-15 but in_force 1946-07-01",
+  "enacted": "1946-07-15",
+  "in_force": "1946-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-29",
+  "unit": null,
+  "quote": "enacted 1946-09-25 but in_force 1946-07-01",
+  "enacted": "1946-09-25",
+  "in_force": "1946-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-3",
+  "unit": null,
+  "quote": "enacted 1946-07-19 but in_force 1946-07-04",
+  "enacted": "1946-07-19",
+  "in_force": "1946-07-04"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6",
+  "unit": null,
+  "quote": "enacted 1946-08-05 but in_force 1946-07-04",
+  "enacted": "1946-08-05",
+  "in_force": "1946-07-04"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-48",
+  "unit": null,
+  "quote": "enacted 1946-10-03 but in_force 1946-10-01",
+  "enacted": "1946-10-03",
+  "in_force": "1946-10-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-83",
+  "unit": null,
+  "quote": "enacted 1946-10-29 but in_force 1946-10-01",
+  "enacted": "1946-10-29",
+  "in_force": "1946-10-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-84",
+  "unit": null,
+  "quote": "enacted 1946-10-29 but in_force 1946-10-01",
+  "enacted": "1946-10-29",
+  "in_force": "1946-10-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-56",
+  "unit": null,
+  "quote": "enacted 1946-10-16 but in_force 1946-10-15",
+  "enacted": "1946-10-16",
+  "in_force": "1946-10-15"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-126",
+  "unit": null,
+  "quote": "enacted 1947-06-14 but in_force 1947-01-01",
+  "enacted": "1947-06-14",
+  "in_force": "1947-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-737",
+  "unit": null,
+  "quote": "enacted 1952-06-18 but in_force 1947-06-07",
+  "enacted": "1952-06-18",
+  "in_force": "1947-06-07"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-218",
+  "unit": null,
+  "quote": "enacted 1948-06-05 but in_force 1947-07-01",
+  "enacted": "1948-06-05",
+  "in_force": "1947-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-208",
+  "unit": null,
+  "quote": "enacted 1948-06-01 but in_force 1948-04-15",
+  "enacted": "1948-06-01",
+  "in_force": "1948-04-15"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-325",
+  "unit": null,
+  "quote": "enacted 1948-07-13 but in_force 1948-07-01",
+  "enacted": "1948-07-13",
+  "in_force": "1948-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-335",
+  "unit": null,
+  "quote": "enacted 1948-07-20 but in_force 1948-07-01",
+  "enacted": "1948-07-20",
+  "in_force": "1948-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-347",
+  "unit": null,
+  "quote": "enacted 1949-03-19 but in_force 1948-07-01",
+  "enacted": "1949-03-19",
+  "in_force": "1948-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-878",
+  "unit": null,
+  "quote": "enacted 1953-06-19 but in_force 1948-07-26",
+  "enacted": "1953-06-19",
+  "in_force": "1948-07-26"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1903",
+  "unit": null,
+  "quote": "enacted 1957-06-22 but in_force 1948-07-26",
+  "enacted": "1957-06-22",
+  "in_force": "1948-07-26"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-351",
+  "unit": null,
+  "quote": "enacted 1949-06-04 but in_force 1949-01-01",
+  "enacted": "1949-06-04",
+  "in_force": "1949-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-425",
+  "unit": null,
+  "quote": "enacted 1950-04-28 but in_force 1949-07-01",
+  "enacted": "1950-04-28",
+  "in_force": "1949-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-423",
+  "unit": null,
+  "quote": "enacted 1950-01-06 but in_force 1949-12-31",
+  "enacted": "1950-01-06",
+  "in_force": "1949-12-31"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-674",
+  "unit": null,
+  "quote": "enacted 1952-03-12 but in_force 1950-01-01",
+  "enacted": "1952-03-12",
+  "in_force": "1950-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-628",
+  "unit": null,
+  "quote": "enacted 1951-06-05 but in_force 1950-07-01",
+  "enacted": "1951-06-05",
+  "in_force": "1950-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-576",
+  "unit": null,
+  "quote": "enacted 1950-09-08 but in_force 1950-09-01",
+  "enacted": "1950-09-08",
+  "in_force": "1950-09-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-815",
+  "unit": null,
+  "quote": "enacted 1952-07-14 but in_force 1950-09-07",
+  "enacted": "1952-07-14",
+  "in_force": "1950-09-07"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-592",
+  "unit": null,
+  "quote": "enacted 1951-01-30 but in_force 1951-01-01",
+  "enacted": "1951-01-30",
+  "in_force": "1951-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-595",
+  "unit": null,
+  "quote": "enacted 1951-02-17 but in_force 1951-01-01",
+  "enacted": "1951-02-17",
+  "in_force": "1951-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-610",
+  "unit": null,
+  "quote": "enacted 1951-05-04 but in_force 1951-01-01",
+  "enacted": "1951-05-04",
+  "in_force": "1951-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-812",
+  "unit": null,
+  "quote": "enacted 1952-06-22 but in_force 1951-04-06",
+  "enacted": "1952-06-22",
+  "in_force": "1951-04-06"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-630",
+  "unit": null,
+  "quote": "enacted 1951-06-05 but in_force 1951-05-01",
+  "enacted": "1951-06-05",
+  "in_force": "1951-05-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1564",
+  "unit": null,
+  "quote": "enacted 1956-06-16 but in_force 1951-06-16",
+  "enacted": "1956-06-16",
+  "in_force": "1951-06-16"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-706",
+  "unit": null,
+  "quote": "enacted 1952-05-29 but in_force 1951-07-01",
+  "enacted": "1952-05-29",
+  "in_force": "1951-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-889",
+  "unit": null,
+  "quote": "enacted 1953-06-19 but in_force 1952-06-20",
+  "enacted": "1953-06-19",
+  "in_force": "1952-06-20"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-816",
+  "unit": null,
+  "quote": "enacted 1952-07-15 but in_force 1952-07-01",
+  "enacted": "1952-07-15",
+  "in_force": "1952-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-840",
+  "unit": null,
+  "quote": "enacted 1953-04-07 but in_force 1952-07-01",
+  "enacted": "1953-04-07",
+  "in_force": "1952-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-891",
+  "unit": null,
+  "quote": "enacted 1953-06-19 but in_force 1952-07-01",
+  "enacted": "1953-06-19",
+  "in_force": "1952-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1214",
+  "unit": null,
+  "quote": "enacted 1955-05-10 but in_force 1952-07-01",
+  "enacted": "1955-05-10",
+  "in_force": "1952-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1451",
+  "unit": null,
+  "quote": "enacted 1956-06-14 but in_force 1952-07-01",
+  "enacted": "1956-06-14",
+  "in_force": "1952-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1163",
+  "unit": null,
+  "quote": "enacted 1954-06-18 but in_force 1953-06-20",
+  "enacted": "1954-06-18",
+  "in_force": "1953-06-20"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1193",
+  "unit": null,
+  "quote": "enacted 1954-08-25 but in_force 1954-01-01",
+  "enacted": "1954-08-25",
+  "in_force": "1954-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-978",
+  "unit": null,
+  "quote": "enacted 1954-05-18 but in_force 1954-05-01",
+  "enacted": "1954-05-18",
+  "in_force": "1954-05-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1192",
+  "unit": null,
+  "quote": "enacted 1954-08-25 but in_force 1954-07-01",
+  "enacted": "1954-08-25",
+  "in_force": "1954-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1305",
+  "unit": null,
+  "quote": "enacted 1955-06-16 but in_force 1954-07-01",
+  "enacted": "1955-06-16",
+  "in_force": "1954-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1483",
+  "unit": null,
+  "quote": "enacted 1956-06-16 but in_force 1955-07-01",
+  "enacted": "1956-06-16",
+  "in_force": "1955-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1802",
+  "unit": null,
+  "quote": "enacted 1957-06-22 but in_force 1956-01-01",
+  "enacted": "1957-06-22",
+  "in_force": "1956-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1825",
+  "unit": null,
+  "quote": "enacted 1957-06-22 but in_force 1956-01-01",
+  "enacted": "1957-06-22",
+  "in_force": "1956-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1413",
+  "unit": null,
+  "quote": "enacted 1956-04-21 but in_force 1956-02-01",
+  "enacted": "1956-04-21",
+  "in_force": "1956-02-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-1600",
+  "unit": null,
+  "quote": "enacted 1956-07-11 but in_force 1956-07-01",
+  "enacted": "1956-07-11",
+  "in_force": "1956-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-2054",
+  "unit": null,
+  "quote": "enacted 1958-06-13 but in_force 1957-07-01",
+  "enacted": "1958-06-13",
+  "in_force": "1957-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-2955",
+  "unit": null,
+  "quote": "enacted 1960-06-19 but in_force 1959-06-20",
+  "enacted": "1960-06-19",
+  "in_force": "1959-06-20"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5978",
+  "unit": null,
+  "quote": "enacted 1969-07-05 but in_force 1960-03-16",
+  "enacted": "1969-07-05",
+  "in_force": "1960-03-16"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-2623",
+  "unit": null,
+  "quote": "enacted 1960-05-06 but in_force 1960-03-21",
+  "enacted": "1960-05-06",
+  "in_force": "1960-03-21"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-3108",
+  "unit": null,
+  "quote": "enacted 1961-06-17 but in_force 1960-06-01",
+  "enacted": "1961-06-17",
+  "in_force": "1960-06-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-3109",
+  "unit": null,
+  "quote": "enacted 1961-06-17 but in_force 1960-06-01",
+  "enacted": "1961-06-17",
+  "in_force": "1960-06-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-3483",
+  "unit": null,
+  "quote": "enacted 1962-06-16 but in_force 1960-06-19",
+  "enacted": "1962-06-16",
+  "in_force": "1960-06-19"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6491",
+  "unit": null,
+  "quote": "enacted 1972-06-17 but in_force 1961-06-09",
+  "enacted": "1972-06-17",
+  "in_force": "1961-06-09"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-3457",
+  "unit": null,
+  "quote": "enacted 1962-06-16 but in_force 1962-01-01",
+  "enacted": "1962-06-16",
+  "in_force": "1962-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-4436",
+  "unit": null,
+  "quote": "enacted 1965-06-19 but in_force 1964-07-01",
+  "enacted": "1965-06-19",
+  "in_force": "1964-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-4642",
+  "unit": null,
+  "quote": "enacted 1965-08-11 but in_force 1965-07-01",
+  "enacted": "1965-08-11",
+  "in_force": "1965-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5083",
+  "unit": null,
+  "quote": "enacted 1967-06-17 but in_force 1966-01-01",
+  "enacted": "1967-06-17",
+  "in_force": "1966-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5165",
+  "unit": null,
+  "quote": "enacted 1967-06-17 but in_force 1966-07-01",
+  "enacted": "1967-06-17",
+  "in_force": "1966-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6118",
+  "unit": null,
+  "quote": "enacted 1969-08-04 but in_force 1967-06-18",
+  "enacted": "1969-08-04",
+  "in_force": "1967-06-18"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5170",
+  "unit": null,
+  "quote": "enacted 1967-08-04 but in_force 1967-07-01",
+  "enacted": "1967-08-04",
+  "in_force": "1967-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6103",
+  "unit": null,
+  "quote": "enacted 1969-08-04 but in_force 1967-07-01",
+  "enacted": "1969-08-04",
+  "in_force": "1967-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5312",
+  "unit": null,
+  "quote": "enacted 1968-06-15 but in_force 1968-01-01",
+  "enacted": "1968-06-15",
+  "in_force": "1968-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5317",
+  "unit": null,
+  "quote": "enacted 1968-06-15 but in_force 1968-01-01",
+  "enacted": "1968-06-15",
+  "in_force": "1968-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5450",
+  "unit": null,
+  "quote": "enacted 1968-09-30 but in_force 1968-07-01",
+  "enacted": "1968-09-30",
+  "in_force": "1968-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5444",
+  "unit": null,
+  "quote": "enacted 1968-09-09 but in_force 1968-09-01",
+  "enacted": "1968-09-09",
+  "in_force": "1968-09-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-5470",
+  "unit": null,
+  "quote": "enacted 1969-05-30 but in_force 1969-01-01",
+  "enacted": "1969-05-30",
+  "in_force": "1969-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6268",
+  "unit": null,
+  "quote": "enacted 1971-06-19 but in_force 1969-06-18",
+  "enacted": "1971-06-19",
+  "in_force": "1969-06-18"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6138",
+  "unit": null,
+  "quote": "enacted 1970-08-31 but in_force 1969-06-21",
+  "enacted": "1970-08-31",
+  "in_force": "1969-06-21"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6101",
+  "unit": null,
+  "quote": "enacted 1969-08-04 but in_force 1969-07-01",
+  "enacted": "1969-08-04",
+  "in_force": "1969-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6137",
+  "unit": null,
+  "quote": "enacted 1970-08-31 but in_force 1970-01-01",
+  "enacted": "1970-08-31",
+  "in_force": "1970-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6362",
+  "unit": null,
+  "quote": "enacted 1971-07-30 but in_force 1971-07-01",
+  "enacted": "1971-07-30",
+  "in_force": "1971-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6410",
+  "unit": null,
+  "quote": "enacted 1971-10-04 but in_force 1971-07-01",
+  "enacted": "1971-10-04",
+  "in_force": "1971-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6648",
+  "unit": null,
+  "quote": "enacted 1988-02-06 but in_force 1987-12-01",
+  "enacted": "1988-02-06",
+  "in_force": "1987-12-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-6758",
+  "unit": null,
+  "quote": "enacted 1989-08-21 but in_force 1989-07-01",
+  "enacted": "1989-08-21",
+  "in_force": "1989-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-7078",
+  "unit": null,
+  "quote": "enacted 1991-06-28 but in_force 1991-01-01",
+  "enacted": "1991-06-28",
+  "in_force": "1991-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-8761",
+  "unit": null,
+  "quote": "enacted 2000-02-15 but in_force 2000-01-01",
+  "enacted": "2000-02-15",
+  "in_force": "2000-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-9007",
+  "unit": null,
+  "quote": "enacted 2001-02-21 but in_force 2001-01-01",
+  "enacted": "2001-02-21",
+  "in_force": "2001-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-9010",
+  "unit": null,
+  "quote": "enacted 2001-02-27 but in_force 2001-01-01",
+  "enacted": "2001-02-27",
+  "in_force": "2001-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-9040",
+  "unit": null,
+  "quote": "enacted 2001-03-22 but in_force 2001-01-01",
+  "enacted": "2001-03-22",
+  "in_force": "2001-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-9238",
+  "unit": null,
+  "quote": "enacted 2004-02-05 but in_force 2004-01-01",
+  "enacted": "2004-02-05",
+  "in_force": "2004-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-9648",
+  "unit": null,
+  "quote": "enacted 2009-06-30 but in_force 2009-03-20",
+  "enacted": "2009-06-30",
+  "in_force": "2009-03-20"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-9700",
+  "unit": null,
+  "quote": "enacted 2009-08-07 but in_force 2009-07-01",
+  "enacted": "2009-08-07",
+  "in_force": "2009-07-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-11466",
+  "unit": null,
+  "quote": "enacted 2020-01-08 but in_force 2020-01-01",
+  "enacted": "2020-01-08",
+  "in_force": "2020-01-01"
+ },
+ {
+  "kind": "temporal-in-force-before-enacted",
+  "law": "ra-11467",
+  "unit": null,
+  "quote": "enacted 2020-01-22 but in_force 2020-01-01",
+  "enacted": "2020-01-22",
+  "in_force": "2020-01-01"
+ }
+]

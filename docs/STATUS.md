@@ -153,3 +153,9 @@ The session log. Append only. One entry per working session, newest last. The [s
 **Checked**: triage rerun (365 candidates: 5 confirmed, 348 corpus_gap, 12 extractor_error, 0 unverified); export_faults 5 rows sha256 37cb4ffe…; Semantics module builds.
 **Not checked**: conflicting-rules/duties class not attempted (needs typed rule extraction at scale — stated in research/05 §What this means); count-vs-list and empty-range classes produced **zero candidates** in pilot scan (one count hit agreed).
 **Decisions**: owner pivot recorded (prompts/13-semantics.md, BLUEPRINT P13 row, data/plan.json P13). Agent reading labelled `reading (agent)` — same-agent second reading against official text, not an independent reader.
+
+## 2026-12-11 — P13 wave 2+3 (deeper shapes, zero new confirmed — stated plainly)
+
+**Done**: tools/semantic_scan2.py (duty-vs-prohibition, two-figures, empty windows, reversed ranges, conversions → 9 candidates, all agent-read as extractor errors: conditionals, lump artifacts, negation-blind regex) and tools/semantic_scan3.py + semantic_defs.py (tight definition graph: 31 self-loop/cycle candidates all settleable mentions per lexifina's narrowed circular class; shares-sum 15 = independent rates not shares; conflicting definitions 6 = title-scoped or split-sentence artifacts; temporal 88 = lexifina laws.csv derivation artifacts filed corpus_gap with verbatim rows in data/defects/temporal-rows.json). Unconditional duty-vs-prohibition, two-figures-one-sentence, sum-vs-total, spelled empty ranges, conversions: **zero candidates** from scanners.
+**Checked**: triage rerun — 483 candidates: 5 confirmed, 436 corpus_gap, 42 extractor_error, **0 unverified**; export_faults --check OK (5 rows, sha unchanged 37cb4ffe…).
+**Not checked**: conflicting-rules in CoyStan's hand-model sense (same duty, two incompatible limits across provisions) — needs typed rule extraction, not attempted; stated in research/05.

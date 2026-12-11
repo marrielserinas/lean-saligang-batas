@@ -67,11 +67,32 @@ def build_candidates():
                       "cited_key": r["cited_key"], "resolution": r["resolution"],
                       "triage_category": cat, "triage_reason": why, "evidence_quote": r["matched_text"],
                       "context_quote": ctx.strip()[:400], "status": "unverified"})
-    # semantic candidates (P13, tools/semantic_scan.py)
-    sem_p = DATA / "defects" / "semantic-candidates.json"
-    if sem_p.exists():
+    # semantic candidates (P13, tools/semantic_scan.py + wave-2 shapes)
+    sem_files = [DATA / "defects" / "semantic-candidates.json",
+                 DATA / "defects" / "semantic-candidates-2.json",
+                 DATA / "defects" / "semantic-candidates-3.json",
+                 DATA / "defects" / "definition-cycles.json"]
+    _sem_seen = set()
+    for sem_p in sem_files:
+      if sem_p.exists():
         for sc in json.loads(sem_p.read_text(encoding="utf-8")):
+            if sc.get("kind") == "definition-cycle" and "candidates-3" in sem_p.name:
+                continue  # superseded by tight-graph definition-cycles.json
+            _k = (sc.get("law"), sc.get("unit"), sc.get("quote"))
+            if _k in _sem_seen: continue
+            _sem_seen.add(_k)
             law, unit = sc["law"], sc["unit"]
+            if sc["kind"] == "temporal-in-force-before-enacted":
+                src = "data/defects/temporal-rows.json"
+                q = sc.get("quote") or ""
+                cands.append({"kind": "semantic", "law_id": law, "unit_id": None,
+                              "source": src, "span_start": 0, "span_end": len(q.encode("utf-8")),
+                              "matched_text": q, "semantic_kind": sc["kind"],
+                              "detail": f"enacted {sc.get('enacted')} in_force {sc.get('in_force')}",
+                              "triage_category": "unclear",
+                              "triage_reason": "temporal candidate (laws.csv finding-aid dates); agent reading required",
+                              "evidence_quote": q, "context_quote": q[:400], "status": "unverified"})
+                continue
             secs = json.loads((DATA / "laws" / law / "sections.json").read_text(encoding="utf-8"))
             # conflicting-definitions unit field may hold two units; use first
             first_unit = unit.split(",")[0]
@@ -83,8 +104,14 @@ def build_candidates():
             bi = text.encode("utf-8").find(q.encode("utf-8"))
             if bi < 0:
                 li = text.lower().find(q.lower())
-                if li < 0: continue
-                bi = len(text[:li].encode("utf-8"))
+                if li < 0:
+                    import re as _re
+                    flat = _re.sub(r"\s+", " ", text.lower())
+                    li = flat.find(_re.sub(r"\s+", " ", q.lower()))
+                    if li < 0: continue
+                    bi = li
+                else:
+                    bi = len(text[:li].encode("utf-8"))
             cands.append({"kind": "semantic", "law_id": law, "unit_id": unit,
                           "source": src, "span_start": bi, "span_end": bi + len(q.encode("utf-8")),
                           "matched_text": q, "semantic_kind": sc["kind"],

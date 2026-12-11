@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "ra386",
+  "unit": "art-1678",
+  "quote": "not",
+  "pos": "shall not",
+  "neg": "shall not"
+ },
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "act3815",
+  "unit": "art-282",
+  "quote": "have attained his purpose",
+  "pos": "shall have attained his purpose",
+  "neg": "shall not have attained his purpose"
+ },
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "eo292",
+  "unit": "sec-051",
+  "quote": "not",
+  "pos": "shall not",
+  "neg": "shall not"
+ },
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "apply",
+  "pos": "shall apply",
+  "neg": "shall not apply"
+ },
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "constitute",
+  "pos": "shall constitute",
+  "neg": "shall not constitute"
+ },
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "not",
+  "pos": "shall not",
+  "neg": "shall not"
+ },
+ {
+  "kind": "duty-vs-prohibition",
+  "law": "eo209",
+  "unit": "art-218",
+  "quote": "apply",
+  "pos": "shall apply",
+  "neg": "shall not apply"
+ },
+ {
+  "kind": "two-figures-one-duty",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "Section 71. Rules and Regulations. - The Secretary of Justice shall promulgate the rules and regulations necessary to carry out the provisions of this Chapter. Section 1. Declaration of Policy. - The State shall pursue an independent foreign policy. In its rel",
+  "values": [
+   3,
+   15,
+   30
+  ]
+ },
+ {
+  "kind": "reversed-range",
+  "law": "act3815",
+  "unit": "art-087",
+  "quote": "more than 250 and not less than 25",
+  "lo": 250.0,
+  "hi": 25.0
+ }
+]

@@ -1,0 +1,295 @@
+[
+ {
+  "kind": "definition-self-loop",
+  "law": "ra386",
+  "unit": "art-1525",
+  "quote": "seller",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-057",
+  "quote": "apprenticeship",
+  "scope": "as used in this title"
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employer",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "commission",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "supplies",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "sister",
+  "scope": "as used in this title"
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "child",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-166",
+  "quote": "parent",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "bureau",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "unfair labor practice",
+  "scope": ""
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employee -> employ -> commission -> compensation -> medical and related benefits -> employee",
+  "cycle": [
+   "employee",
+   "employ",
+   "commission",
+   "compensation",
+   "medical and related benefits",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employee -> employ -> commission -> compensation -> medical and related benefits -> income benefits -> death -> injury -> employee",
+  "cycle": [
+   "employee",
+   "employ",
+   "commission",
+   "compensation",
+   "medical and related benefits",
+   "income benefits",
+   "death",
+   "injury",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employee -> employ -> commission -> compensation -> medical and related benefits -> income benefits -> employee",
+  "cycle": [
+   "employee",
+   "employ",
+   "commission",
+   "compensation",
+   "medical and related benefits",
+   "income benefits",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "medical and related benefits -> income benefits -> medical and related benefits",
+  "cycle": [
+   "medical and related benefits",
+   "income benefits",
+   "medical and related benefits"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employee -> employ -> employee",
+  "cycle": [
+   "employee",
+   "employ",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employee -> employ -> employer -> employee",
+  "cycle": [
+   "employee",
+   "employ",
+   "employer",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "employee -> labor dispute -> employee",
+  "cycle": [
+   "employee",
+   "labor dispute",
+   "employee"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "system -> sss -> system",
+  "cycle": [
+   "system",
+   "sss",
+   "system"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "pd442",
+  "unit": "art-165",
+  "quote": "gsis -> system -> gsis",
+  "cycle": [
+   "gsis",
+   "system",
+   "gsis"
+  ]
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "contractor",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "peddler",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "persons",
+  "scope": "in this title"
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "ra7160",
+  "unit": "sec-306",
+  "quote": "income -> receipts -> income",
+  "cycle": [
+   "income",
+   "receipts",
+   "income"
+  ]
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "government",
+  "scope": ""
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "party",
+  "scope": ""
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "agency -> licensing -> license -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "license",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "agency -> licensing -> agency",
+  "cycle": [
+   "agency",
+   "licensing",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-002",
+  "quote": "officer -> person -> agency -> officer",
+  "cycle": [
+   "officer",
+   "person",
+   "agency",
+   "officer"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-080",
+  "quote": "agency -> government -> agency",
+  "cycle": [
+   "agency",
+   "government",
+   "agency"
+  ]
+ },
+ {
+  "kind": "definition-cycle",
+  "law": "eo292",
+  "unit": "sec-071",
+  "quote": "government funds -> appropriation -> government funds",
+  "cycle": [
+   "government funds",
+   "appropriation",
+   "government funds"
+  ]
+ },
+ {
+  "kind": "definition-self-loop",
+  "law": "rules",
+  "unit": "rule-130/sec-039",
+  "quote": "pedigree",
+  "scope": ""
+ }
+]
