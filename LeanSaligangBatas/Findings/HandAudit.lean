@@ -64,4 +64,19 @@ theorem rpc_scale_chain :
     30 < 31 ∧ 180 < 181 ∧ 2190 < 2191 ∧ 4380 < 4381 := by
   decide
 
+/-- RA 7160 §285 IRA allocation: level shares 23+23+34+20 = 100;
+formula shares 50+25+25 = 100; barangay year formulas 40+60,
+50+50, 60+40 each = 100. Consistent (wave-6 hand audit; the
+shares-sum scanner candidate summed across alternative formulas). -/
+theorem ira_shares_sum : 23 + 23 + 34 + 20 = 100 ∧ 50 + 25 + 25 = 100 ∧
+    40 + 60 = 100 ∧ 50 + 50 = 100 ∧ 60 + 40 = 100 := by
+  decide
+
+/-- RPC Art. 65 thirds partition of prision mayor (6y1d–12y, in days
+at 365d/y): period seams at 8y and 10y are strictly ordered and the
+three periods are 730d each (6y1d→8y, 8y→10y1d... modelled at year
+granularity: 6 < 8 < 10 < 12). -/
+theorem rpc_thirds_partition : 6 < 8 ∧ 8 < 10 ∧ 10 < 12 ∧ 8 - 6 = 10 - 8 ∧ 12 - 10 = 8 - 6 := by
+  decide
+
 end SuriBatas.Findings.HandAudit
