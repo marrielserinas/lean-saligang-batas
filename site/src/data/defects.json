@@ -1,6 +1,17 @@
 [
  {
   "law_id": "pd442",
+  "unit_id": "art-199",
+  "citing_quote": "His income benefit shall not be less than twenty-six pesos (726)",
+  "target_finding": "Figure conflict in the official text: spelled-out amount is twenty-six pesos (26) but the parenthesised numeral is 726. Both readings occur verbatim in the pin text and in the E-Library original (showdocs/26/25306). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "PD 442 E-Library https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/25306 fetched 2026-12-11 (same sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd442",
   "unit_id": "art-252",
   "citing_quote": "as provided for under Article 251 (b).",
   "target_finding": "Cited fraccion (b) of Article 251 does not exist: Article 251 as made is a single unlettered paragraph in both the pin text and the E-Library original (showdocs/26/25306). The Gazette amalgam page (browser-read 2026-12-11) likewise contains no '251 (b)' (its Article 251 is the later renumbered collective-bargaining text).",
@@ -8,6 +19,17 @@
   "verified_by": "agent (model) — E-Library original + Gazette amalgam checks 2026-12-11",
   "verified_date": "2026-12-11",
   "basis": "mechanical",
+  "status": "confirmed_defect"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-260",
+  "citing_quote": "\"Unfair labor practice\" means any unfair labor practice as defined by this Code.",
+  "target_finding": "Self-referential definition: the definiens is the term itself ('any unfair labor practice'), deferred to an unnamed provision elsewhere in the Code. Textual circularity (lexifina class: circular definition); operative enumeration lives outside this item and is not named here.",
+  "official_dates": "PD 442 pin text data/laws/pd442/art-260 item (i); E-Library original showdocs/26/25306 fetched 2026-12-11",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading",
   "status": "confirmed_defect"
  },
  {

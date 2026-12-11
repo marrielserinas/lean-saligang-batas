@@ -53,7 +53,10 @@
       "acceptance": ["checklist complete or risks recorded", "limits present", "reviewer named or none stated"] },
     { "id": "P12", "name": "Extend", "prompt": "prompts/12-extend.md", "depends_on": ["P11"],
       "deliverables": ["Generated/Laws/ (all kinds)", "tools/freshness.py", "data/references.csv (full)"],
-      "acceptance": ["new-law ingestion is a data edit", "rebuild-on-effectivity verified", "build time reported"] }
+      "acceptance": ["new-law ingestion is a data edit", "rebuild-on-effectivity verified", "build time reported"] },
+    { "id": "P13", "name": "Semantics (pivot)", "prompt": "prompts/13-semantics.md", "depends_on": ["P8"],
+      "deliverables": ["tools/semantic_scan.py", "Findings/Semantics.lean", "data/defects/semantic-candidates.json"],
+      "acceptance": ["every candidate read + filed once", "numeric conflicts proved by decide", "zero-confirmed classes stated plainly"] }
   ],
   "open_decisions": [
     { "id": "D1", "question": "Connect git (init + remote) and where", "needed_by": "P0", "default": "owner decides; blueprint creation left it unversioned" },

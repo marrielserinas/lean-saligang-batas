@@ -67,6 +67,31 @@ def build_candidates():
                       "cited_key": r["cited_key"], "resolution": r["resolution"],
                       "triage_category": cat, "triage_reason": why, "evidence_quote": r["matched_text"],
                       "context_quote": ctx.strip()[:400], "status": "unverified"})
+    # semantic candidates (P13, tools/semantic_scan.py)
+    sem_p = DATA / "defects" / "semantic-candidates.json"
+    if sem_p.exists():
+        for sc in json.loads(sem_p.read_text(encoding="utf-8")):
+            law, unit = sc["law"], sc["unit"]
+            secs = json.loads((DATA / "laws" / law / "sections.json").read_text(encoding="utf-8"))
+            # conflicting-definitions unit field may hold two units; use first
+            first_unit = unit.split(",")[0]
+            s = next((x for x in secs if x["unit_key"] == first_unit), None)
+            if not s: continue
+            src = f"data/laws/{law}/{s['file']}"
+            text = (ROOT / src).read_text(encoding="utf-8", errors="replace")
+            q = sc.get("quote") or ""
+            bi = text.encode("utf-8").find(q.encode("utf-8"))
+            if bi < 0:
+                li = text.lower().find(q.lower())
+                if li < 0: continue
+                bi = len(text[:li].encode("utf-8"))
+            cands.append({"kind": "semantic", "law_id": law, "unit_id": unit,
+                          "source": src, "span_start": bi, "span_end": bi + len(q.encode("utf-8")),
+                          "matched_text": q, "semantic_kind": sc["kind"],
+                          "detail": json.dumps({k: sc[k] for k in sc if k not in ("quote",)}, ensure_ascii=False)[:300],
+                          "triage_category": "unclear",
+                          "triage_reason": "semantic candidate (P13 scan); agent reading required",
+                          "evidence_quote": q, "context_quote": q[:400], "status": "unverified"})
     # census gaps from inventory report
     rep = DATA / "laws" / "inventory-report.json"
     if rep.exists():

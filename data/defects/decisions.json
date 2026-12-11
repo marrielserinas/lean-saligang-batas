@@ -4282,5 +4282,101 @@
   "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
   "verified_date": "2026-12-11",
   "basis": "mechanical"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-199",
+  "matched_text": "His income benefit shall not be less than twenty-six pesos (726)",
+  "status": "confirmed_defect",
+  "citing_quote": "His income benefit shall not be less than twenty-six pesos (726)",
+  "target_finding": "Figure conflict in the official text: spelled-out amount is twenty-six pesos (26) but the parenthesised numeral is 726. Both readings occur verbatim in the pin text and in the E-Library original (showdocs/26/25306). Which figure governs is for courts/IRR, not stated here.",
+  "official_dates": "PD 442 E-Library https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/25306 fetched 2026-12-11 (same sentence read directly)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-248",
+  "matched_text": "l and surplus equivalent to one million five hundred thousand pesos (P1,500,000)",
+  "status": "extractor_error",
+  "citing_quote": "equivalent to one million five hundred thousand pesos (P1,500,000)",
+  "target_finding": "Not a conflict: words and numeral agree (1,500,000). Scanner's number-words parser lacked 'million' scaling — extractor limitation, since fixed in tools/apply_amendments.py word_number.",
+  "official_dates": "PD 442 pin text data/laws/pd442 (E-Library original fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical"
+ },
+ {
+  "law_id": "ra7160",
+  "unit_id": "sec-442",
+  "matched_text": "cial treasurer, of at least Two million five hundred thousand pesos (P2,500,000.00)",
+  "status": "extractor_error",
+  "citing_quote": "of at least Two million five hundred thousand pesos (P2,500,000.00)",
+  "target_finding": "Not a conflict: words and numeral agree (2,500,000.00). Same 'million' parser limitation as pd442/art-248.",
+  "official_dates": "RA 7160 pin text data/laws/ra7160 (Gazette PDF witness fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "mechanical"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-165,art-260",
+  "matched_text": "commission",
+  "status": "extractor_error",
+  "citing_quote": "\"Commission\" means the Employees Compensation Commission created under this Title",
+  "target_finding": "Not a conflict: title-scoped definitions in two different Titles of PD 442 — Art. 165 (Employees Compensation Commission, 'As used in this Title') vs Art. 260 (National Labor Relations Commission, labor-relations definitions). Each governs its Title; scanner lacked scope check.",
+  "official_dates": "PD 442 pin text data/laws/pd442 arts. 165/260 (E-Library original fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-260",
+  "matched_text": "labor organization",
+  "status": "extractor_error",
+  "citing_quote": "means any union or association of employees which exists in whole or in part for the purpose of collective bargaining",
+  "target_finding": "Not circular: 'labor organization' is defined by union/association purpose; the term recurs in later items (e.g. legitimate labor organization) building a chain, not a cycle. Scanner self-mention heuristic too weak.",
+  "official_dates": "PD 442 pin text data/laws/pd442/art-260 (fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-260",
+  "matched_text": "legitimate labor organization",
+  "status": "extractor_error",
+  "citing_quote": "means any labor organization duly registered with the Department of Labor",
+  "target_finding": "Not circular: chain definition (legitimate labor organization -> labor organization -> union/association). No self-loop.",
+  "official_dates": "PD 442 pin text data/laws/pd442/art-260 (fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-260",
+  "matched_text": "unfair labor practice",
+  "status": "confirmed_defect",
+  "citing_quote": "\"Unfair labor practice\" means any unfair labor practice as defined by this Code.",
+  "target_finding": "Self-referential definition: the definiens is the term itself ('any unfair labor practice'), deferred to an unnamed provision elsewhere in the Code. Textual circularity (lexifina class: circular definition); operative enumeration lives outside this item and is not named here.",
+  "official_dates": "PD 442 pin text data/laws/pd442/art-260 item (i); E-Library original showdocs/26/25306 fetched 2026-12-11",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
+ },
+ {
+  "law_id": "ra7160",
+  "unit_id": "sec-131",
+  "matched_text": "countryside and barangay business enterprise",
+  "status": "extractor_error",
+  "citing_quote": "otherwise known as \"Magna Carta For Countryside And Barangay Business Enterprises (Kalakalan 20)\"",
+  "target_finding": "Not circular: term defined by registration under RA 6810; the phrase recurs in that Act's title ('Magna Carta For Countryside and Barangay Business Enterprises'), not in its own definiens.",
+  "official_dates": "RA 7160 pin text data/laws/ra7160/sec-131 (Gazette PDF witness fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
  }
 ]

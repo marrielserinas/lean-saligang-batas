@@ -230,6 +230,7 @@ Each phase is a prompt in [prompts/](prompts/) and a row in [data/plan.json](dat
 | P10 | Browser engine | Editor/linter in JS agreeing with Lean | `site/src/engine/*`, `tools/agree.mjs` | Agreement on every bill; refusal on spoilt; downloaded bill compiles | — |
 | P11 | Review & release | Safe to publish | `docs/review/`, issue template, limits, checklist | Checklist complete or risks recorded; reviewer named or none stated | **G5** |
 | P12 | Extend | Scale: all-RAs reference graph + freshness pipeline | Generated modules for remaining kinds, freshness watcher | New-law ingestion is a data edit; rebuild-on-effectivity works | — |
+| P13 | Semantics (pivot) | Prove semantic/logical contradictions: conflicting figures, count-vs-list, empty ranges, circular/conflicting definitions | tools/semantic_scan.py, Findings/Semantics.lean, conveyor records | Every candidate read + filed once; numeric cores proved by decide; zero-confirmed classes stated plainly | — |
 
 Ordering notes. P3 can start before P2 finishes. P5 needs P2+P4. P6 needs P4; P7 needs P6; P8 needs P5+P6+P7. P9/P10 need P8. P12 needs P11's discipline, any time after P8.
 
@@ -334,6 +335,7 @@ Edit this table and nothing else in this file during a session. `—` means not 
 | P10 Browser engine | DONE | agree.mjs 230/230; downloaded bill compiles | 2026-12-11 |
 | P11 Review & release | DONE | Lawyer requirement waived by owner (civic tech); fact stated in docs/review/G5.md | 2026-12-11 |
 | P12 Extend | DONE* | Freshness dry-run + census; *full 19k graph not built (capacity-gated, see STATUS) | 2026-12-11 |
+| P13 Semantics (pivot) | DONE | 8 candidates read: 2 confirmed (Art. 199 figure conflict; Art. 260(i) self-referential definition), 6 extractor errors; count-vs-list + empty-range classes zero candidates | 2026-12-11 |
 
 ### Open decisions
 

@@ -136,6 +136,10 @@ def word_number(s: str):
         elif t == "hundred": current = (current or 1) * 100
         elif t == "thousand":
             total += (current or 1) * 1000; current = 0
+        elif t == "million":
+            total += (current or 1) * 1000000; current = 0
+        elif t == "billion":
+            total += (current or 1) * 1000000000; current = 0
         else: return None
     return total + current or None
 

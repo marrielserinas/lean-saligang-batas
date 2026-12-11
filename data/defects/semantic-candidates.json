@@ -1,0 +1,64 @@
+[
+ {
+  "kind": "figure-words-vs-numerals",
+  "law": "pd442",
+  "unit": "art-199",
+  "quote": "His income benefit shall not be less than twenty-six pesos (726)",
+  "words_value": 26,
+  "numeral_value": 726.0
+ },
+ {
+  "kind": "figure-words-vs-numerals",
+  "law": "pd442",
+  "unit": "art-248",
+  "quote": "l and surplus equivalent to one million five hundred thousand pesos (P1,500,000)",
+  "words_value": 500000,
+  "numeral_value": 1500000.0
+ },
+ {
+  "kind": "figure-words-vs-numerals",
+  "law": "ra7160",
+  "unit": "sec-442",
+  "quote": "cial treasurer, of at least Two million five hundred thousand pesos (P2,500,000.00)",
+  "words_value": 500000,
+  "numeral_value": 2500000.0
+ },
+ {
+  "kind": "conflicting-definitions",
+  "law": "pd442",
+  "unit": "art-165,art-260",
+  "quote": "commission",
+  "definitions": [
+   " the Employees Compensation Commission created under this Title; c. \"Compensation\" means all payments made under the provisions of this Titl",
+   " the National Labor Relations Commission established by this Code. b. \"Bureau\" means the Bureau of Labor Relations and/or Labor Relations Di"
+  ]
+ },
+ {
+  "kind": "circular-definition-candidate",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "labor organization",
+  "context": " any union or association of employees which exists in whole or in part for the purpose of collective bargaining concerning terms and conditions of employment. f. \"Legitimate labor organization\" means any labor organizat"
+ },
+ {
+  "kind": "circular-definition-candidate",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "legitimate labor organization",
+  "context": " any labor organization duly registered with the Department of Labor and includes any branch or local thereof. g. \"Company union\" means any labor organization whose function or administration has been assisted by any act"
+ },
+ {
+  "kind": "circular-definition-candidate",
+  "law": "pd442",
+  "unit": "art-260",
+  "quote": "unfair labor practice",
+  "context": " any unfair labor practice as defined by this Code. j. \"Labor dispute\" includes any controversy or matter concerning terms or conditions of employment or the association or representation of persons in negotiating the fi"
+ },
+ {
+  "kind": "circular-definition-candidate",
+  "law": "ra7160",
+  "unit": "sec-131",
+  "quote": "countryside and barangay business enterprise",
+  "context": " any business entity, association, or cooperative registered under the provisions of Republic Act Numbered Sixty-eight hundred ten (R.A. No. 6810), otherwise known as \"Magna Carta For Countryside And Barangay Business En"
+ }
+]
