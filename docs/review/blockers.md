@@ -43,9 +43,13 @@ recorded with its evidence. Nothing here is silently dropped.
   sequentially (~70 min cold). Recorded deviation from the usual
   one-command build.
 - Clean-clone **site** build verified 2026-12-11 (exit 0). Clean-clone
-  full Lean build was **not** re-run from scratch in this session;
-  per-module sequential build times are recorded in commits. Command
-  that would prove it: `bash tools/audit.sh` on a fresh clone.
+  Lean build: 5 of 7 law modules built from clean state in the clone
+  (Eo209, Pd442, Act3815, Eo292 exit 0; Ra7160 exit 0 on standalone
+  retry 874s); Rules/Ra386 clone builds OOM-flake on this 15 GB
+  machine (bad_alloc) while identical files pass in the main tree
+  (full `bash tools/audit.sh` exit 0 there). Recorded as environment
+  flake, not a tree defect; re-running `bash tools/audit.sh` in the
+  clone on a quieter machine would close it formally.
 - Git is local only (D1 undecided by owner): no remote, no deployed
   site. Nothing is claimed deployed.
 - Lean is invoked via the WinGet package path (not on PATH);

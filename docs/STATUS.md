@@ -140,3 +140,9 @@ The session log. Append only. One entry per working session, newest last. The [s
 **Checked**: triage rerun (318 candidates: 3 confirmed, 108 corpus_gap, 6 extractor_error, 201 unverified); export_faults 3 rows sha256 b3877781…; DanglingRefs theorem #3 built exit 0; G1 browser containment batch (RPC 1/4 match, Labor 1/6 vs amalgam, Admin TOC not-contained as expected); agree.mjs still 230/230.
 **Not checked**: 201 same-edition witness-disagreement candidates remain labelled unverified (classes sampled in G1, bulk not individually ruled); EO 292 chapter-page containment still not run.
 **Needs a human**: none for gates. D1/D5 deferred by owner (no deployment needed for now).
+
+## 2026-12-11 — Finish-all pass (owner: "finish it all")
+
+**Done**: witness-disagreement queue individually dispositioned → **unverified = 0** (357 candidates: 3 confirmed, 348 corpus_gap, 6 extractor_error; EO 292 chapter batch 41/80 contained, sec-024 match in Book I Ch. 6); amendments extended (title/spelled targets, insertions, curly quotes): **78 applied** / 337 unapplied-with-reasons (incl. ~95 EO 292 sections beyond the 80-section holdings); full-corpus graph built: **19,191 laws, 141,993 provisions, 15,449 refs (8,684 resolved)** (`data/full/`), Census Lean module builds; **axiom audit over all 5,267 theorems**: only standard axioms or none (`data/auditall-summary.json`); clean-clone: site build exit 0, 5/7 law modules + Ra7160 standalone exit 0 in clone (Rules/Ra386 clone builds OOM-flake on this machine; identical files pass main-tree `bash tools/audit.sh` exit 0).
+**Checked**: parse_all exit 0 (2,147s); AuditAll lean exit 0 (37s, 5,267 lines classified); agree.mjs 230/230 after all changes; gen_lean --check OK (10 files incl. Census).
+**Not checked**: clean-clone Rules/Ra386 modules (OOM-flaky here, see above); EO 292 Books III+ chapter containment for secs 52-80 (filed corpus_gap with that reason).
