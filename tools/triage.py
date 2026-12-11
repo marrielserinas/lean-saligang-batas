@@ -71,7 +71,9 @@ def build_candidates():
     sem_files = [DATA / "defects" / "semantic-candidates.json",
                  DATA / "defects" / "semantic-candidates-2.json",
                  DATA / "defects" / "semantic-candidates-3.json",
-                 DATA / "defects" / "definition-cycles.json"]
+                 DATA / "defects" / "definition-cycles.json",
+                 DATA / "defects" / "contradiction-candidates.json",
+                 DATA / "defects" / "contradiction-candidates-2.json"]
     _sem_seen = set()
     for sem_p in sem_files:
       if sem_p.exists():
@@ -81,7 +83,7 @@ def build_candidates():
             _k = (sc.get("law"), sc.get("unit"), sc.get("quote"))
             if _k in _sem_seen: continue
             _sem_seen.add(_k)
-            law, unit = sc["law"], sc["unit"]
+            law, unit = sc["law"], sc.get("unit") or (sc.get("rules") or [{}])[0].get("unit")
             if sc["kind"] == "temporal-in-force-before-enacted":
                 src = "data/defects/temporal-rows.json"
                 q = sc.get("quote") or ""
@@ -100,7 +102,7 @@ def build_candidates():
             if not s: continue
             src = f"data/laws/{law}/{s['file']}"
             text = (ROOT / src).read_text(encoding="utf-8", errors="replace")
-            q = sc.get("quote") or ""
+            q = sc.get("quote") or sc.get("verb") or ""
             bi = text.encode("utf-8").find(q.encode("utf-8"))
             if bi < 0:
                 li = text.lower().find(q.lower())

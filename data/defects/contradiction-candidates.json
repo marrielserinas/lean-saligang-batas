@@ -1,0 +1,53 @@
+[
+ {
+  "kind": "typed-duty-vs-prohibition",
+  "law": "pd442",
+  "actor": "employer",
+  "verb": "discriminate against any",
+  "rules": [
+   {
+    "unit": "art-133",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "— No employer shall discriminate against any woman with respect to terms and conditions of employment on account of her sex."
+   },
+   {
+    "unit": "art-138",
+    "kinds": [
+     "prohibition"
+    ],
+    "quote": "The employer shall not discriminate against any such person in respect to terms and conditions of employment on account of his age."
+   }
+  ]
+ },
+ {
+  "kind": "typed-duty-vs-prohibition",
+  "law": "rules",
+  "actor": "provisions this rule",
+  "verb": "apply",
+  "rules": [
+   {
+    "unit": "rule-041/sec-023",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "Appeals from the Social Security Commission.— The provisions of this rule shall apply to appeals from the Social Security Commission to the Court of Appeals."
+   },
+   {
+    "unit": "rule-069/sec-013",
+    "kinds": [
+     "duty"
+    ],
+    "quote": "Partition of personal property.— The provisions of this rule shall apply to partitions of estates composed of personal property, or of both real and personal property, in so far as the same may be applicable."
+   },
+   {
+    "unit": "rule-070/sec-001",
+    "kinds": [
+     "prohibition"
+    ],
+    "quote": "The complaint must be verified.The provisions of this rule shall not apply to cases covered by the Agricultural Tenancy Act."
+   }
+  ]
+ }
+]

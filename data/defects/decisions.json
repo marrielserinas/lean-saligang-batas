@@ -6154,5 +6154,41 @@
   "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
   "verified_date": "2026-12-11",
   "basis": "mechanical"
+ },
+ {
+  "law_id": "pd442",
+  "unit_id": "art-133",
+  "matched_text": "discriminate against any",
+  "status": "extractor_error",
+  "citing_quote": "No employer shall discriminate against any woman with respect to terms and conditions of employment on account of her sex",
+  "target_finding": "Not a contradiction: Art. 133 prohibits sex discrimination ('No employer shall discriminate' — classifier polarity artifact labeled it duty); Art. 138 prohibits age discrimination. Complementary prohibitions on different grounds.",
+  "official_dates": "PD 442 pin text data/laws/pd442 (E-Library original fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
+ },
+ {
+  "law_id": "rules",
+  "unit_id": "rule-041/sec-023",
+  "matched_text": "apply",
+  "status": "extractor_error",
+  "citing_quote": "The provisions of this rule shall apply to appeals from the Social Security Commission",
+  "target_finding": "Scope statements of three different Rules (41, 69, 70) collapsed by actor heuristic ('provisions this rule'); Rule 70's exclusion is for Agricultural Tenancy Act cases under Rule 70 itself. No cross-provision clash.",
+  "official_dates": "Rules pin text data/laws/rules (E-Library shelf 11 fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
+ },
+ {
+  "law_id": "ra7160",
+  "unit_id": "sec-138",
+  "matched_text": "levy and collect",
+  "status": "extractor_error",
+  "citing_quote": "may levy and collect not more than ten percent (10%) of fair market value",
+  "target_finding": "Different taxes: Sec. 138 caps quarry-resources tax at 10% of fair market value; Sec. 235 imposes 1% real property tax. Same verb phrase, different objects — no conflicting figure for one duty.",
+  "official_dates": "RA 7160 pin text data/laws/ra7160 (Gazette PDF witness fetched 2026-12-11)",
+  "verified_by": "agent (model) — owner-instructed self-verification 2026-12-11",
+  "verified_date": "2026-12-11",
+  "basis": "reading"
  }
 ]

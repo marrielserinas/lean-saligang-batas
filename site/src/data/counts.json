@@ -7,7 +7,7 @@
  "defects_confirmed": 5,
  "candidates_unverified": 0,
  "corpus_gaps": 436,
- "extractor_errors": 42,
+ "extractor_errors": 45,
  "mutation_score": "695/697",
  "precision": "49/50",
  "amendments_applied": 78,

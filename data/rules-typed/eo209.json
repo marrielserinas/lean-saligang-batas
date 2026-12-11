@@ -1,0 +1,3247 @@
+[
+ {
+  "law": "eo209",
+  "unit": "art-001",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "that marriage settlements",
+  "verb": "fix the property",
+  "conditional": true,
+  "quote": "It is the foundation of the family and an inviolable social institution whose nature, consequences, and incidents are governed by law and not subject to stipulation, except that marriage settlements may fix the property relations during the marriage within the limits provided by this Code."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-004",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "essential formal requisites",
+  "verb": "render the marriage",
+  "conditional": true,
+  "quote": "The absence of any of the essential or formal requisites shall render the marriage void ab initio, except as stated in Article 35 (2)."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-004",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "essential requisites",
+  "verb": "render the marriage",
+  "conditional": true,
+  "quote": "A defect in any of the essential requisites shall render the marriage voidable as provided in Article 45."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-004",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "formal requisites",
+  "verb": "affect the validity",
+  "conditional": false,
+  "quote": "An irregularity in the formal requisites shall not affect the validity of the marriage but the party or parties responsible for the irregularity shall be civilly, criminally and administratively liable."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-005",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "mentioned articles and",
+  "verb": "contract marriage",
+  "conditional": false,
+  "quote": "Any male or female of the age of eighteen years or upwards not under any of the impediments mentioned in Articles 37 and 38, may contract marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-007",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Marriage may be solemnized by: (1) Any incumbent member of the judiciary within the court's jurisdiction;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-008",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "The marriage shall be solemnized publicly in the chambers of the judge or in open court, in the church, chapel or temple, or in the office the consul-general, consul or vice-consul, as the case may be, and not elsewhere, except in cases of marriages contracted on the point of death or in remote places in accordance wit"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-010",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Marriages between Filipino citizens abroad may be solemnized by a consul-general, consul or vice-consul of the Republic of the Philippines."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-011",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "contracting parties",
+  "verb": "file separately",
+  "conditional": false,
+  "quote": "Where a marriage license is required, each of the contracting parties shall file separately a sworn application for such license with the proper local civil registrar which shall specify the following: (1) Full name of the contracting party;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-011",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "their parents guardians",
+  "verb": "not",
+  "conditional": false,
+  "quote": "The applicants, their parents or guardians shall not be required to exhibit their residence certificates in any formality in connection with the securing of the marriage license."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-012",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "receiving such application",
+  "verb": "require the presentation",
+  "conditional": false,
+  "quote": "The local civil registrar, upon receiving such application, shall require the presentation of the original birth certificates or, in default thereof, the baptismal certificates of the contracting parties or copies of such documents duly attested by the persons having custody of the originals."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-012",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "application such party",
+  "verb": "furnish",
+  "conditional": true,
+  "quote": "If either of the contracting parties is unable to produce his birth or baptismal certificate or a certified copy of either because of the destruction or loss of the original or if it is shown by an affidavit of such party or of any other person that such birth or baptismal certificate has not yet been received though t"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-012",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "such instrument",
+  "verb": "contain the sworn",
+  "conditional": true,
+  "quote": "Such instrument shall contain the sworn declaration of two witnesses of lawful age, setting forth the full name, residence and citizenship of such contracting party and of his or her parents, if known, and the place and date of birth of such party."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-012",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "birth baptismal certificate",
+  "verb": "not",
+  "conditional": true,
+  "quote": "The presentation of birth or baptismal certificate shall not be required if the parents of the contracting parties appear personally before the local civil registrar concerned and swear to the correctness of the lawful age of said parties, as stated in the application, or when the local civil registrar shall, by merely"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-013",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "secured the party",
+  "verb": "make",
+  "conditional": true,
+  "quote": "In case the death certificate cannot be secured, the party shall make an affidavit setting forth this circumstance and his or her actual civil status and the name and date of death of the deceased spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-015",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marriage license",
+  "verb": "not",
+  "conditional": true,
+  "quote": "If they do not obtain such advice, or if it be unfavorable, the marriage license shall not be issued till after three months following the completion of the publication of the application therefor."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-016",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "certificates marriage counseling",
+  "verb": "suspend the issuance",
+  "conditional": false,
+  "quote": "Failure to attach said certificates of marriage counseling shall suspend the issuance of the marriage license for a period of three months from the completion of the publication of the application."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-016",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "prohibited period",
+  "verb": "subject the issuing",
+  "conditional": false,
+  "quote": "Issuance of the marriage license within the prohibited period shall subject the issuing officer to administrative sanctions but shall not affect the validity of the marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-017",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "local civil registrar",
+  "verb": "prepare",
+  "conditional": false,
+  "quote": "The local civil registrar shall prepare a notice which shall contain the full names and residences of the applicants for a marriage license and other data given in the applications."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-017",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "this notice",
+  "verb": "request all persons",
+  "conditional": false,
+  "quote": "This notice shall request all persons having knowledge of any impediment to the marriage to advise the local civil registrar thereof."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-018",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "brought his attention",
+  "verb": "note down the",
+  "conditional": true,
+  "quote": "In case of any impediment known to the local civil registrar or brought to his attention, he shall note down the particulars thereof and his findings thereon in the application for marriage license, but shall nonetheless issue said license after the completion of the period of publication, unless ordered otherwise by a"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-019",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "local civil registrar",
+  "verb": "require the payment",
+  "conditional": false,
+  "quote": "The local civil registrar shall require the payment of the fees prescribed by law or regulations before the issuance of the marriage license."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-022",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "which the parties",
+  "verb": "declare that they",
+  "conditional": false,
+  "quote": "The marriage certificate, in which the parties shall declare that they take each other as husband and wife, shall also state: (1) The full name, sex and age of each contracting party;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-023",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "solemnizing officer",
+  "verb": "retain",
+  "conditional": false,
+  "quote": "The solemnizing officer shall retain in his file the quadruplicate copy of the marriage certificate, the copy of the marriage certificate, the original of the marriage license and, in proper cases, the affidavit of the contracting party regarding the solemnization of the marriage in place other than those mentioned in "
+ },
+ {
+  "law": "eo209",
+  "unit": "art-025",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "civil registrar concerned",
+  "verb": "enter all applications",
+  "conditional": false,
+  "quote": "The local civil registrar concerned shall enter all applications for marriage licenses filed with him in a registry book strictly in the order in which the same are received."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-025",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "",
+  "verb": "record",
+  "conditional": false,
+  "quote": "He shall record in said book the names of the applicants, the date on which the marriage license was issued, and such other data as may be necessary."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-026",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "valid there such",
+  "verb": "also",
+  "conditional": true,
+  "quote": "All marriages solemnized outside the Philippines in accordance with the laws in force in the country where they were solemnized, and valid there as such, shall also be valid in this country, except those prohibited under Articles 35(1), (4), (5) and (6), 36, 37 and 38."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-026",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "filipino spouse",
+  "verb": "have capacity",
+  "conditional": false,
+  "quote": "Where a marriage between a Filipino citizen and a foreigner is validly celebrated and a divorce is thereafter validly obtained abroad by the alien spouse capacitating him or her to remarry, the Filipino spouse shall have capacity to remarry under Philippine law."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-027",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marriage license and",
+  "verb": "remain valid even",
+  "conditional": true,
+  "quote": "In case either or both of the contracting parties are at the point of death, the marriage may be solemnized without necessity of a marriage license and shall remain valid even if the ailing party subsequently survives."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-028",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "If the residence of either party is so located that there is no means of transportation to enable such party to appear personally before the local civil registrar, the marriage may be solemnized without necessity of a marriage license."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-029",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "solemnizing officer",
+  "verb": "state",
+  "conditional": true,
+  "quote": "In the cases provided for in the two preceding articles, the solemnizing officer shall state in an affidavit executed before the local civil registrar or any other person legally authorized to administer oaths that the marriage was performed in articulo mortis or that the residence of either party, specifying the barri"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-031",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "passengers crew members",
+  "verb": "also",
+  "conditional": false,
+  "quote": "A marriage in articulo mortis between passengers or crew members may also be solemnized by a ship captain or by an airplane pilot not only while the ship is at sea or the plane is in flight, but also during stopovers at ports of call."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-032",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "who commissioned officer",
+  "verb": "likewise have authority",
+  "conditional": false,
+  "quote": "A military commander of a unit, who is a commissioned officer, shall likewise have authority to solemnize marriages in articulo mortis between persons within the zone of military operation, whether members of the armed forces or civilians."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-033",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "Marriages among Muslims or among members of the ethnic cultural communities may be performed validly without the necessity of marriage license, provided they are solemnized in accordance with their customs, rites or practices."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-034",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "contracting parties",
+  "verb": "state the foregoing",
+  "conditional": false,
+  "quote": "The contracting parties shall state the foregoing facts in an affidavit before any person authorized by law to administer oaths."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-034",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "solemnizing officer",
+  "verb": "also state under",
+  "conditional": false,
+  "quote": "The solemnizing officer shall also state under oath that he ascertained the qualifications of the contracting parties are found no legal impediment to the marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-036",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marital obligations marriage",
+  "verb": "likewise",
+  "conditional": true,
+  "quote": "A marriage contracted by any party who, at the time of the celebration, was psychologically incapacitated to comply with the essential marital obligations of marriage, shall likewise be void even if such incapacity becomes manifest only after its solemnization."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-039",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "absolute nullity marriage",
+  "verb": "prescribe",
+  "conditional": false,
+  "quote": "The action or defense for the declaration of absolute nullity of a marriage shall not prescribe."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-040",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "The absolute nullity of a previous marriage may be invoked for purposes of remarriage on the basis solely of a final judgment declaring such previous marriage void."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-043",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "preceding article",
+  "verb": "produce the following",
+  "conditional": false,
+  "quote": "The termination of the subsequent marriage referred to in the preceding Article shall produce the following effects: (1) The children of the subsequent marriage conceived prior to its termination shall be considered legitimate;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-043",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "(2) The absolute community of property or the conjugal partnership, as the case may be, shall be dissolved and liquidated, but if either spouse contracted said marriage in bad faith, his or her share of the net profits of the community property or conjugal partnership property shall be forfeited in favor of the common "
+ },
+ {
+  "law": "eo209",
+  "unit": "art-043",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "donations reason marriage",
+  "verb": "remain valid",
+  "conditional": true,
+  "quote": "(3) Donations by reason of marriage shall remain valid, except that if the donee contracted the marriage in bad faith, such donations made to said donee are revoked by operation of law;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-043",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "innocent spouse",
+  "verb": "revoke the designation",
+  "conditional": true,
+  "quote": "(4) The innocent spouse may revoke the designation of the other spouse who acted in bad faith as beneficiary in any insurance policy, even if such designation be stipulated as irrevocable;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-045",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "A marriage may be annulled for any of the following causes, existing at the time of the marriage: (1) That the party in whose behalf it is sought to have the marriage annulled was eighteen years of age or over but below twenty-one, and the marriage was solemnized without the consent of the parents, guardian or person h"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-046",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "following circumstances",
+  "verb": "constitute fraud referred",
+  "conditional": false,
+  "quote": "Any of the following circumstances shall constitute fraud referred to in Number 3 of the preceding Article: (1) Non-disclosure of a previous conviction by final judgment of the other party of a crime involving moral turpitude;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-046",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "rank fortune chastity",
+  "verb": "constitute such fraud",
+  "conditional": false,
+  "quote": "No other misrepresentation or deceit as to character, health, rank, fortune or chastity shall constitute such fraud as will give grounds for action for the annulment of marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-048",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marriage the court",
+  "verb": "order the prosecuting",
+  "conditional": false,
+  "quote": "In all cases of annulment or declaration of absolute nullity of marriage, the Court shall order the prosecuting attorney or fiscal assigned to it to appear on behalf of the State to take steps to prevent collusion between the parties and to take care that evidence is not fabricated or suppressed."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-049",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "spouses the court",
+  "verb": "provide for the",
+  "conditional": false,
+  "quote": "During the pendency of the action and in the absence of adequate provisions in a written agreement between the spouses, the Court shall provide for the support of the spouses and the custody and support of their common children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-049",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "court",
+  "verb": "give paramount consideration",
+  "conditional": true,
+  "quote": "The Court shall give paramount consideration to the moral and material welfare of said children and their choice of the parent with whom they wish to remain as provided to in Title IX."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-049",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "",
+  "verb": "also provide for",
+  "conditional": false,
+  "quote": "It shall also provide for appropriate visitation rights of the other parent."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-050",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "article and article",
+  "verb": "also apply",
+  "conditional": true,
+  "quote": "The effects provided for by paragraphs (2), (3), (4) and (5) of Article 43 and by Article 44 shall also apply in the proper cases to marriages which are declared ab initio or annulled by final judgment under Articles 40 and 45."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-050",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "judgment such cases",
+  "verb": "provide for the",
+  "conditional": true,
+  "quote": "The final judgment in such cases shall provide for the liquidation, partition and distribution of the properties of the spouses, the custody and support of the common children, and the delivery of third presumptive legitimes, unless such matters had been adjudicated in previous judicial proceedings."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-051",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "trustee their property",
+  "verb": "ask for the",
+  "conditional": false,
+  "quote": "The children or their guardian or the trustee of their property may ask for the enforcement of the judgment."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-052",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "otherwise the same",
+  "verb": "affect third persons",
+  "conditional": false,
+  "quote": "otherwise, the same shall not affect third persons."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-053",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "former spouses",
+  "verb": "marry again after",
+  "conditional": false,
+  "quote": "Either of the former spouses may marry again after compliance with the requirements of the immediately preceding Article;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-054",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marriage under article",
+  "verb": "likewise",
+  "conditional": false,
+  "quote": "Children conceived or born of the subsequent marriage under Article 53 shall likewise be legitimate."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-055",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "A petition for legal separation may be filed on any of the following grounds: (1) Repeated physical violence or grossly abusive conduct directed against the petitioner, a common child, or a child of the petitioner;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-055",
+  "kinds": [
+   "penalty"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "(4) Final judgment sentencing the respondent to imprisonment of more than six years, even if pardoned;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-055",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "term child",
+  "verb": "include",
+  "conditional": false,
+  "quote": "For purposes of this Article, the term \"child\" shall include a child by nature or by adoption."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-058",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "before six months",
+  "verb": "have elapsed since",
+  "conditional": false,
+  "quote": "An action for legal separation shall in no case be tried before six months shall have elapsed since the filing of the petition."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-059",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "No legal separation may be decreed unless the Court has taken steps toward the reconciliation of the spouses and is fully satisfied, despite such efforts, that reconciliation is highly improbable."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-060",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "case the court",
+  "verb": "order the prosecuting",
+  "conditional": false,
+  "quote": "In any case, the Court shall order the prosecuting attorney or fiscal assigned to it to take steps to prevent collusion between the parties and to take care that the evidence is not fabricated or suppressed."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-061",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "between the spouses",
+  "verb": "designate either",
+  "conditional": false,
+  "quote": "The court, in the absence of a written agreement between the spouses, shall designate either of them or a third person to administer the absolute community or conjugal partnership property."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-061",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "appointed the court",
+  "verb": "have the same",
+  "conditional": false,
+  "quote": "The administrator appointed by the court shall have the same powers and duties as those of a guardian under the Rules of Court."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-062",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "provisions article",
+  "verb": "likewise apply",
+  "conditional": false,
+  "quote": "During the pendency of the action for legal separation, the provisions of Article 49 shall likewise apply to the support of the spouses and the custody and support of the common children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-063",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "decree legal separation",
+  "verb": "have the following",
+  "conditional": false,
+  "quote": "The decree of legal separation shall have the following effects: (1) The spouses shall be entitled to live separately from each other, but the marriage bonds shall not be severed;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-063",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "offending spouse",
+  "verb": "have",
+  "conditional": false,
+  "quote": "(2) The absolute community or the conjugal partnership shall be dissolved and liquidated but the offending spouse shall have no right to any share of the net profits earned by the absolute community or the conjugal partnership, which shall be forfeited in accordance with the provisions of Article 43(2);"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-064",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "innocent spouse",
+  "verb": "revoke the donations",
+  "conditional": true,
+  "quote": "After the finality of the decree of legal separation, the innocent spouse may revoke the donations made by him or by her in favor of the offending spouse, as well as the designation of the latter as beneficiary in any insurance policy, even if such designation be stipulated as irrevocable."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-064",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "insurance beneficiary",
+  "verb": "take effect upon",
+  "conditional": false,
+  "quote": "The revocation of or change in the designation of the insurance beneficiary shall take effect upon written notification thereof to the insured."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-066",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "preceding articles",
+  "verb": "have the following",
+  "conditional": true,
+  "quote": "The reconciliation referred to in the preceding Articles shall have the following consequences: (1) The legal separation proceedings, if still pending, shall thereby be terminated at whatever stage;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-066",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "spouse already effected",
+  "verb": "subsist",
+  "conditional": true,
+  "quote": "and (2) The final decree of legal separation shall be set aside, but the separation of property and any forfeiture of the share of the guilty spouse already effected shall subsist, unless the spouses agree to revive their former property regime."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-067",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "under oath and",
+  "verb": "specify",
+  "conditional": false,
+  "quote": "The agreement to revive the former property regime referred to in the preceding Article shall be executed under oath and shall specify: (1) The properties to be contributed anew to the restored regime;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-067",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "registries property",
+  "verb": "prejudice any creditor",
+  "conditional": true,
+  "quote": "The recording of the ordering in the registries of property shall not prejudice any creditor not listed or not notified, unless the debtor-spouse has sufficient separate properties to satisfy the creditor's claim."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-069",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "husband and wife",
+  "verb": "fix the family",
+  "conditional": false,
+  "quote": "The husband and wife shall fix the family domicile."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-069",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "disagreement the court",
+  "verb": "decide",
+  "conditional": true,
+  "quote": "In case of disagreement, the court shall decide."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-069",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "court",
+  "verb": "exempt one spouse",
+  "conditional": true,
+  "quote": "The court may exempt one spouse from living with the other if the latter should live abroad or there are other valid and compelling reasons for the exemption."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-069",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "however such exemption",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "However, such exemption shall not apply if the same is not compatible with the solidarity of the family."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-072",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "aggrieved party",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "When one of the spouses neglects his or her duties to the conjugal union or commits acts which tend to bring danger, dishonor or injury to the other or to the family, the aggrieved party may apply to the court for relief."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-073",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "either spouse",
+  "verb": "exercise any legitimate",
+  "conditional": false,
+  "quote": "Either spouse may exercise any legitimate profession, occupation, business or activity without the consent of the other."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-073",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "latter",
+  "verb": "object only",
+  "conditional": false,
+  "quote": "The latter may object only on valid, serious, and moral grounds."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-073",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "disagreement the court",
+  "verb": "decide whether",
+  "conditional": true,
+  "quote": "“In case of disagreement, the court shall decide whether or not: “(1) The objection is proper, and “(2) Benefit has accrued to the family prior to the objection or thereafter."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-073",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "foregoing provisions",
+  "verb": "prejudice the rights",
+  "conditional": false,
+  "quote": "“The foregoing provisions shall not prejudice the rights of creditors who acted in good faith."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-075",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "established this code",
+  "verb": "govern",
+  "conditional": true,
+  "quote": "In the absence of a marriage settlement, or when the regime agreed upon is void, the system of absolute community of property as established in this Code shall govern."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-076",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "In order that any modification in the marriage settlements may be valid, it must be made before the celebration of the marriage, subject to the provisions of Articles 66, 67, 128, 135 and 136."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-077",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "they",
+  "verb": "prejudice third persons",
+  "conditional": true,
+  "quote": "They shall not prejudice third persons unless they are registered in the local civil registry where the marriage contract is recorded as well as in the proper registries of properties."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-078",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "who according law",
+  "verb": "contract marriage may",
+  "conditional": true,
+  "quote": "A minor who according to law may contract marriage may also execute his or her marriage settlements, but they shall be valid only if the persons designated in Article 14 to give consent to the marriage are made parties to the agreement, subject to the provisions of Title IX of this Code."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-080",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "this rule",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "This rule shall not apply: (1) Where both spouses are aliens;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-085",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "secured the donee",
+  "verb": "not",
+  "conditional": true,
+  "quote": "In case of foreclosure of the encumbrance and the property is sold for less than the total amount of the obligation secured, the donee shall not be liable for the deficiency."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-086",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "A donation by reason of marriage may be revoked by the donor in the following cases: (1) If the marriage is not celebrated or judicially declared void ab initio except donations made in the marriage settlements, which shall be governed by Article 81;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-087",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "which the spouses",
+  "verb": "give each other",
+  "conditional": true,
+  "quote": "Every donation or grant of gratuitous advantage, direct or indirect, between the spouses during the marriage shall be void, except moderate gifts which the spouses may give each other on the occasion of any family rejoicing."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-087",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "prohibition",
+  "verb": "also apply",
+  "conditional": false,
+  "quote": "The prohibition shall also apply to persons living together as husband and wife without a valid marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-088",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "property between spouses",
+  "verb": "commence",
+  "conditional": false,
+  "quote": "The absolute community of property between spouses shall commence at the precise moment that the marriage is celebrated."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-089",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "annulled the same",
+  "verb": "appear",
+  "conditional": true,
+  "quote": "When the waiver takes place upon a judicial separation of property, or after the marriage has been dissolved or annulled, the same shall appear in a public instrument and shall be recorded as provided in Article 77."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-089",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "made such waiver",
+  "verb": "petition the court",
+  "conditional": false,
+  "quote": "The creditors of the spouse who made such waiver may petition the court to rescind the waiver to the extent of the amount sufficient to cover the amount of their credits."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-090",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "provisions co-ownership",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "The provisions on co-ownership shall apply to the absolute community of property between the spouses in all matters not provided for in this Chapter."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-091",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "community property",
+  "verb": "consist",
+  "conditional": true,
+  "quote": "Unless otherwise provided in this Chapter or in the marriage settlements, the community property shall consist of all the property owned by the spouses at the time of the celebration of the marriage or acquired thereafter."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-092",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "grantor that they",
+  "verb": "form part",
+  "conditional": true,
+  "quote": "The following shall be excluded from the community property: (1) Property acquired during the marriage by gratuitous title by either spouse, and the fruits as well as the income thereof, if any, unless it is expressly provided by the donor, testator or grantor that they shall form part of the community property;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-092",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "however jewelry",
+  "verb": "form part",
+  "conditional": false,
+  "quote": "However, jewelry shall form part of the community property;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-094",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "that the family",
+  "verb": "have been benefited",
+  "conditional": false,
+  "quote": "(3) Debts and obligations contracted by either spouse without the consent of the other to the extent that the family may have been benefited;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-095",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "loser and",
+  "verb": "not",
+  "conditional": false,
+  "quote": "Whatever may be lost during the marriage in any game of chance, betting, sweepstakes, or any other kind of gambling, whether permitted or prohibited by law, shall be borne by the loser and shall not be charged to the community but any winnings therefrom shall form part of the community property."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-096",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "community property",
+  "verb": "belong",
+  "conditional": false,
+  "quote": "The administration and enjoyment of the community property shall belong to both spouses jointly."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-096",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "husband decision",
+  "verb": "prevail",
+  "conditional": true,
+  "quote": "In case of disagreement, the husband's decision shall prevail, subject to recourse to the court by the wife for proper remedy, which must be availed of within five years from the date of the contract implementing such decision."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-096",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "other spouse",
+  "verb": "assume sole powers",
+  "conditional": false,
+  "quote": "In the event that one spouse is incapacitated or otherwise unable to participate in the administration of the common properties, the other spouse may assume sole powers of administration."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-096",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "However, the transaction shall be construed as a continuing offer on the part of the consenting spouse and the third person, and may be perfected as a binding contract upon the acceptance by the other spouse or authorization by the court before the offer is withdrawn by either or both offerors."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-097",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "either spouse",
+  "verb": "dispose",
+  "conditional": false,
+  "quote": "Either spouse may dispose by will of his or her interest in the community property."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-098",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "neither spouse",
+  "verb": "donate any community",
+  "conditional": false,
+  "quote": "Neither spouse may donate any community property without the consent of the other."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-100",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "husband and wife",
+  "verb": "affect the regime",
+  "conditional": true,
+  "quote": "The separation in fact between husband and wife shall not affect the regime of absolute community except that: (1) The spouse who leaves the conjugal home or refuses to live therein, without just cause, shall not have the right to be supported;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-101",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "aggrieved spouse",
+  "verb": "petition the court",
+  "conditional": true,
+  "quote": "If a spouse without just cause abandons the other or fails to comply with his or her obligations to the family, the aggrieved spouse may petition the court for receivership, for judicial separation of property or for authority to be the sole administrator of the absolute community, subject to such precautionary conditi"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-102",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "following procedure",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "Upon dissolution of the absolute community regime, the following procedure shall apply: (1) An inventory shall be prepared, listing separately all the properties of the absolute community and the exclusive properties of each spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-102",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "properties the spouses",
+  "verb": "thereafter",
+  "conditional": false,
+  "quote": "(3) Whatever remains of the exclusive properties of the spouses shall thereafter be delivered to each of them."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-102",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "absolute community",
+  "verb": "constitute its net",
+  "conditional": true,
+  "quote": "(4) The net remainder of the properties of the absolute community shall constitute its net assets, which shall be divided equally between husband and wife, unless a different proportion or division was agreed upon in the marriage settlements, or unless there has been a voluntary waiver of such share provided in this Co"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-102",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "majority the court",
+  "verb": "decide",
+  "conditional": true,
+  "quote": "In case there in no such majority, the court shall decide, taking into consideration the best interests of said children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-103",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "surviving spouse",
+  "verb": "liquidate the community",
+  "conditional": true,
+  "quote": "If no judicial settlement proceeding is instituted, the surviving spouse shall liquidate the community property either judicially or extra-judicially within one year from the death of the deceased spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-103",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "complete separation property",
+  "verb": "govern the property",
+  "conditional": false,
+  "quote": "Should the surviving spouse contract a subsequent marriage without complying with the foregoing requirements, a mandatory regime of complete separation of property shall govern the property relations of the subsequent marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-104",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "Whenever the liquidation of the community properties of two or more marriages contracted by the same person before the effectivity of this Code is carried out simultaneously, the respective capital, fruits and income of each community shall be determined upon such proof as may be considered according to the rules of ev"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-105",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "conjugal partnership gains",
+  "verb": "govern their property",
+  "conditional": true,
+  "quote": "In case the future spouses agree in the marriage settlements that the regime of conjugal partnership gains shall govern their property relations during marriage, the provisions in this Chapter shall be of supplementary application."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-105",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "provisions this chapter",
+  "verb": "also apply",
+  "conditional": true,
+  "quote": "The provisions of this Chapter shall also apply to conjugal partnerships of gains already established between spouses before the effectivity of this Code, without prejudice to vested rights already acquired in accordance with the Civil Code or other laws, as provided in Article 256."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-107",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "provided articles and",
+  "verb": "also apply",
+  "conditional": true,
+  "quote": "The rules provided in Articles 88 and 89 shall also apply to conjugal partnership of gains."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-111",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "spouse age",
+  "verb": "mortgage",
+  "conditional": false,
+  "quote": "A spouse of age may mortgage, encumber, alienate or otherwise dispose of his or her exclusive property, without the consent of the other spouse, and appear alone in court to litigate with regard to the same."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-113",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "designation determinate shares",
+  "verb": "pertain",
+  "conditional": true,
+  "quote": "Property donated or left by will to the spouses, jointly and with designation of determinate shares, shall pertain to the donee-spouses as his or her own exclusive property, and in the absence of designation, share and share alike, without prejudice to the right of accretion when proper."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-115",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Retirement benefits, pensions, annuities, gratuities, usufructs and similar benefits shall be governed by the rules on gratuitous or onerous acquisitions as may be proper in each case."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-119",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "Whenever an amount or credit payable within a period of time belongs to one of the spouses, the sums which may be collected during the marriage in partial payments or by installments on the principal shall be the exclusive property of the spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-119",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marriage the principal",
+  "verb": "belong",
+  "conditional": false,
+  "quote": "However, interests falling due during the marriage on the principal shall belong to the conjugal partnership."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-120",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "either both spouses",
+  "verb": "pertain",
+  "conditional": true,
+  "quote": "The ownership of improvements, whether for utility or adornment, made on the separate property of the spouses at the expense of the partnership or through the acts or efforts of either or both spouses shall pertain to the conjugal partnership, or to the original owner-spouse, subject to the following rules: When the co"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-121",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "that the family",
+  "verb": "have benefited",
+  "conditional": false,
+  "quote": "(3) Debts and obligations contracted by either spouse without the consent of the other to the extent that the family may have benefited;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-122",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "during the marriage",
+  "verb": "not",
+  "conditional": true,
+  "quote": "The payment of personal debts contracted by the husband or the wife before or during the marriage shall not be charged to the conjugal properties partnership except insofar as they redounded to the benefit of the family."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-122",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "neither",
+  "verb": "the fines and",
+  "conditional": false,
+  "quote": "Neither shall the fines and pecuniary indemnities imposed upon them be charged to the partnership."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-122",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "However, the payment of personal debts contracted by either spouse before the marriage, that of fines and indemnities imposed upon them, as well as the support of illegitimate children of either spouse, may be enforced against the partnership assets after the responsibilities enumerated in the preceding Article have be"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-123",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "loser and",
+  "verb": "not",
+  "conditional": false,
+  "quote": "Whatever may be lost during the marriage in any game of chance or in betting, sweepstakes, or any other kind of gambling whether permitted or prohibited by law, shall be borne by the loser and shall not be charged to the conjugal partnership but any winnings therefrom shall form part of the conjugal partnership propert"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-124",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "conjugal partnership",
+  "verb": "belong",
+  "conditional": false,
+  "quote": "The administration and enjoyment of the conjugal partnership shall belong to both spouses jointly."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-124",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "husband decision",
+  "verb": "prevail",
+  "conditional": true,
+  "quote": "In case of disagreement, the husband's decision shall prevail, subject to recourse to the court by the wife for proper remedy, which must be availed of within five years from the date of the contract implementing such decision."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-124",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "other spouse",
+  "verb": "assume sole powers",
+  "conditional": false,
+  "quote": "In the event that one spouse is incapacitated or otherwise unable to participate in the administration of the conjugal properties, the other spouse may assume sole powers of administration."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-124",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "However, the transaction shall be construed as a continuing offer on the part of the consenting spouse and the third person, and may be perfected as a binding contract upon the acceptance by the other spouse or authorization by the court before the offer is withdrawn by either or both offerors."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-125",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "neither spouse",
+  "verb": "donate any conjugal",
+  "conditional": false,
+  "quote": "Neither spouse may donate any conjugal partnership property without the consent of the other."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-127",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "husband and wife",
+  "verb": "affect the regime",
+  "conditional": true,
+  "quote": "The separation in fact between husband and wife shall not affect the regime of conjugal partnership, except that: (1) The spouse who leaves the conjugal home or refuses to live therein, without just cause, shall not have the right to be supported;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-128",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "aggrieved spouse",
+  "verb": "petition the court",
+  "conditional": true,
+  "quote": "If a spouse without just cause abandons the other or fails to comply with his or her obligation to the family, the aggrieved spouse may petition the court for receivership, for judicial separation of property, or for authority to be the sole administrator of the conjugal partnership property, subject to such precaution"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-129",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "following procedure",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "Upon the dissolution of the conjugal partnership regime, the following procedure shall apply: (1) An inventory shall be prepared, listing separately all the properties of the conjugal partnership and the exclusive properties of each spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-129",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "properties the spouses",
+  "verb": "thereafter",
+  "conditional": false,
+  "quote": "(5) Whatever remains of the exclusive properties of the spouses shall thereafter be delivered to each of them."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-129",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "conjugal partnership properties",
+  "verb": "constitute the profits",
+  "conditional": true,
+  "quote": "(7) The net remainder of the conjugal partnership properties shall constitute the profits, which shall be divided equally between husband and wife, unless a different proportion or division was agreed upon in the marriage settlements or unless there has been a voluntary waiver or forfeiture of such share as provided in"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-129",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "majority the court",
+  "verb": "decide",
+  "conditional": true,
+  "quote": "In case there is no such majority, the court shall decide, taking into consideration the best interests of said children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-130",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "surviving spouse",
+  "verb": "liquidate the conjugal",
+  "conditional": true,
+  "quote": "If no judicial settlement proceeding is instituted, the surviving spouse shall liquidate the conjugal partnership property either judicially or extra-judicially within six months from the death of the deceased spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-130",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "complete separation property",
+  "verb": "govern the property",
+  "conditional": false,
+  "quote": "Should the surviving spouse contract a subsequent marriage without compliance with the foregoing requirements, a mandatory regime of complete separation of property shall govern the property relations of the subsequent marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-131",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "Whenever the liquidation of the conjugal partnership properties of two or more marriages contracted by the same person before the effectivity of this Code is carried out simultaneously, the respective capital, fruits and income of each partnership shall be determined upon such proof as may be considered according to th"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-134",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "during the marriage",
+  "verb": "take place except",
+  "conditional": true,
+  "quote": "In the absence of an express declaration in the marriage settlements, the separation of property between spouses during the marriage shall not take place except by judicial order."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-134",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "judicial separation property",
+  "verb": "either",
+  "conditional": false,
+  "quote": "Such judicial separation of property may either be voluntary or for sufficient cause."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-135",
+  "kinds": [
+   "penalty"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Any of the following shall be considered sufficient cause for judicial separation of property: (1) That the spouse of the petitioner has been sentenced to a penalty which carries with it civil interdiction;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-136",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "spouses",
+  "verb": "jointly file",
+  "conditional": false,
+  "quote": "The spouses may jointly file a verified petition with the court for the voluntary dissolution of the absolute community or the conjugal partnership of gains, and for the separation of their common properties."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-136",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "court",
+  "verb": "take measures",
+  "conditional": false,
+  "quote": "The court shall take measures to protect the creditors and other persons with pecuniary interest."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-137",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "conjugal partnership",
+  "verb": "pay for the",
+  "conditional": false,
+  "quote": "During the pendency of the proceedings for separation of property, the absolute community or the conjugal partnership shall pay for the support of the spouses and their children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-138",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "complete separation property",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "After dissolution of the absolute community or of the conjugal partnership, the provisions on complete separation of property shall apply."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-140",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "separation property",
+  "verb": "prejudice the rights",
+  "conditional": false,
+  "quote": "The separation of property shall not prejudice the rights previously acquired by creditors."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-141",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "voluntary separation property",
+  "verb": "thereafter",
+  "conditional": false,
+  "quote": "No voluntary separation of property may thereafter be granted."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-142",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "The administration of all classes of exclusive property of either spouse may be transferred by the court to the other spouse: (1) When one spouse becomes the guardian of the other;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-142",
+  "kinds": [
+   "penalty"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "(3) When one spouse is sentenced to a penalty which carries with it civil interdiction;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-142",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "cause the court",
+  "verb": "appoint",
+  "conditional": true,
+  "quote": "If the other spouse is not qualified by reason of incompetence, conflict of interest, or any other just cause, the court shall appoint a suitable person to be the administrator."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-144",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "separation property",
+  "verb": "refer",
+  "conditional": false,
+  "quote": "Separation of property may refer to present or future property or both."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-144",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "It may be total or partial."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-144",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "agreed upon separate",
+  "verb": "pertain",
+  "conditional": false,
+  "quote": "In the latter case, the property not agreed upon as separate shall pertain to the absolute community."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-145",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "each spouse",
+  "verb": "own",
+  "conditional": false,
+  "quote": "Each spouse shall own, dispose of, possess, administer and enjoy his or her own separate estate, without need of the consent of the other."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-145",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "each spouse",
+  "verb": "belong all earnings",
+  "conditional": false,
+  "quote": "To each spouse shall belong all earnings from his or her profession, business or industry and all fruits, natural, industrial or civil, due or received during the marriage from his or her separate property."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-146",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "both spouses",
+  "verb": "bear the family",
+  "conditional": true,
+  "quote": "Both spouses shall bear the family expenses in proportion to their income, or, in case of insufficiency or default thereof, to the current market value of their separate properties."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-147",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "each vacant share",
+  "verb": "belong",
+  "conditional": true,
+  "quote": "In case of default of or waiver by any or all of the common children or their descendants, each vacant share shall belong to the respective surviving descendants."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-147",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "descendants such share",
+  "verb": "belong",
+  "conditional": false,
+  "quote": "In the absence of descendants, such share shall belong to the innocent party."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-147",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "cases the forfeiture",
+  "verb": "take place upon",
+  "conditional": false,
+  "quote": "In all cases, the forfeiture shall take place upon termination of the cohabitation."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-148",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "rule and presumption",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "The same rule and presumption shall apply to joint deposits of money and evidences of credit."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-148",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "share the co-ownership",
+  "verb": "accrue",
+  "conditional": true,
+  "quote": "If one of the parties is validly married to another, his or her share in the co-ownership shall accrue to the absolute community or conjugal partnership existing in such valid marriage."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-148",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "foregoing rules forfeiture",
+  "verb": "likewise apply even",
+  "conditional": true,
+  "quote": "The foregoing rules on forfeiture shall likewise apply even if both parties are in bad faith."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-151",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "same family",
+  "verb": "prosper unless",
+  "conditional": true,
+  "quote": "No suit between members of the same family shall prosper unless it should appear from the verified complaint or petition that earnest efforts toward a compromise have been made, but that the same have failed."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-151",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "this rules",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "This rules shall not apply to cases which may not be the subject of compromise under the Civil Code."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-156",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "",
+  "verb": "also",
+  "conditional": false,
+  "quote": "It may also be constituted by an unmarried head of a family on his or her own property."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-156",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Nevertheless, property that is the subject of a conditional sale on installments where ownership is reserved by the vendor only to guarantee payment of the purchase price may be constituted as a family home."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-157",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "family home",
+  "verb": "exceed",
+  "conditional": false,
+  "quote": "The actual value of the family home shall not exceed, at the time of its constitution, the amount of the three hundred thousand pesos in urban areas, and two hundred thousand pesos in rural areas, or such amounts as may hereafter be fixed by law."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-158",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "The family home may be sold, alienated, donated, assigned or encumbered by the owner or owners thereof with the written consent of the person constituting the same, the latter's spouse, and a majority of the beneficiaries of legal age."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-158",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "conflict the court",
+  "verb": "decide",
+  "conditional": true,
+  "quote": "In case of conflict, the court shall decide."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-159",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "family home",
+  "verb": "continue despite the",
+  "conditional": true,
+  "quote": "The family home shall continue despite the death of one or both spouses or of the unmarried head of the family for a period of ten years or for as long as there is a minor beneficiary, and the heirs cannot partition the same unless the court finds compelling reasons therefor."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-159",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "this rule",
+  "verb": "apply regardless",
+  "conditional": false,
+  "quote": "This rule shall apply regardless of whoever owns the property or constituted the family home."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-160",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "amount fixed article",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "When a creditor whose claims is not among those mentioned in Article 155 obtains a judgment in his favor, and he has reasonable grounds to believe that the family home is actually worth more than the maximum amount fixed in Article 157, he may apply to the court which rendered the judgment for an order directing the sa"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-160",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "rule and procedure",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "If the increased actual value exceeds the maximum allowed in Article 157 and results from subsequent voluntary improvements introduced by the person or persons constituting the family home, by the owner or owners of the property, or by any of the beneficiaries, the same rule and procedure shall apply."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-161",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "this chapter person",
+  "verb": "constitute",
+  "conditional": true,
+  "quote": "For purposes of availing of the benefits of a family home as provided for in this Chapter, a person may constitute, or be the beneficiary of, only one family home."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-162",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "provisions this chapter",
+  "verb": "also govern existing",
+  "conditional": false,
+  "quote": "The provisions in this Chapter shall also govern existing family residences insofar as said provisions are applicable."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-163",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "The filiation of children may be by nature or by adoption."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-163",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Natural filiation may be legitimate or illegitimate."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-166",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Legitimacy of a child may be impugned only on the following grounds: (1) That it was physically impossible for the husband to have sexual intercourse with his wife within the first 120 days of the 300 days which immediately preceded the birth of the child because of: (a) the physical incapacity of the husband to have s"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-167",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "although the mother",
+  "verb": "have declared against",
+  "conditional": false,
+  "quote": "The child shall be considered legitimate although the mother may have declared against its legitimacy or may have been sentenced as an adulteress."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-168",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "marriage these rules",
+  "verb": "govern",
+  "conditional": true,
+  "quote": "If the marriage is terminated and the mother contracted another marriage within three hundred days after such termination of the former marriage, these rules shall govern in the absence of proof to the contrary: (1) A child born before one hundred eighty days after the solemnization of the subsequent marriage is consid"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-171",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "heirs the husband",
+  "verb": "impugn the filiation",
+  "conditional": true,
+  "quote": "The heirs of the husband may impugn the filiation of the child within the period prescribed in the preceding article only in the following cases: (1) If the husband should died before the expiration of the period fixed for bringing his action;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-173",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "The action to claim legitimacy may be brought by the child during his or her lifetime and shall be transmitted to the heirs should the child die during minority or in a state of insanity."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-173",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "cases the heirs",
+  "verb": "have",
+  "conditional": false,
+  "quote": "In these cases, the heirs shall have a period of five years within which to institute the action."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-173",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "commenced the child",
+  "verb": "survive notwithstanding the",
+  "conditional": false,
+  "quote": "The action already commenced by the child shall survive notwithstanding the death of either or both of the parties."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-174",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "legitimate children",
+  "verb": "have the right",
+  "conditional": false,
+  "quote": "Legitimate children shall have the right: (1) To bear the surnames of the father and the mother, in conformity with the provisions of the Civil Code on Surnames;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-175",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "illegitimate children",
+  "verb": "establish their illegitimate",
+  "conditional": false,
+  "quote": "Illegitimate children may establish their illegitimate filiation in the same way and on the same evidence as legitimate children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-175",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "The action must be brought within the same period specified in Article 173, except when the action is based on the second paragraph of Article 172, in which case the action may be brought during the lifetime of the alleged parent."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-176",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "illegitimate children",
+  "verb": "use the surname",
+  "conditional": false,
+  "quote": "Illegitimate children shall use the surname and shall be under the parental authority of their mother, and shall be entitled to support in conformity with this Code."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-176",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "however illegitimate children",
+  "verb": "use the surname",
+  "conditional": true,
+  "quote": "However, illegitimate children may use the surname of their father if their filiation has been expressly recognized by the father through the record of birth appearing in the civil register, or when an admission in a public document or private handwritten instrument is made by the father."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-176",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "each illegitimate child",
+  "verb": "consist",
+  "conditional": false,
+  "quote": "The legitime of each illegitimate child shall consist of one-half of the legitime of a legitimate child."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-177",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Children conceived and born outside of wedlock of parents who, at the time of the conception of the former, were not disqualified by any impediment to marry each other, or were so disqualified only because either or both of them were below eighteen (18) years of age, may be legitimated.\" \"Art."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-177",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "legitimation",
+  "verb": "take place",
+  "conditional": false,
+  "quote": "Legitimation shall take place by a subsequent valid marriage between parents."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-177",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "annulment voidable marriage",
+  "verb": "affect the legitimation",
+  "conditional": false,
+  "quote": "The annulment of a voidable marriage shall not affect the legitimation."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-178",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "legitimation",
+  "verb": "take place",
+  "conditional": false,
+  "quote": "Legitimation shall take place by a subsequent valid marriage between parents."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-178",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "annulment voidable marriage",
+  "verb": "affect the legitimation",
+  "conditional": false,
+  "quote": "The annulment of a voidable marriage shall not affect the legitimation."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-179",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "legitimated children",
+  "verb": "enjoy the same",
+  "conditional": false,
+  "quote": "Legitimated children shall enjoy the same rights as legitimate children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-180",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "effects legitimation",
+  "verb": "retroact",
+  "conditional": false,
+  "quote": "The effects of legitimation shall retroact to the time of the child's birth."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-181",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "celebration the marriage",
+  "verb": "benefit their descendants",
+  "conditional": false,
+  "quote": "The legitimation of children who died before the celebration of the marriage shall benefit their descendants."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-182",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Legitimation may be impugned only by those who are prejudiced in their rights, within five years from the time their cause of action accrues."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-183",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "legal rights",
+  "verb": "adopt",
+  "conditional": true,
+  "quote": "A person of age and in possession of full civil capacity and legal rights may adopt, provided he is in a position to support and care for his children, legitimate or illegitimate, in keeping with the means of the family."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-183",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "Only minors may be adopted, except in the cases when the adoption of a person of majority age is allowed in this Title."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-184",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "following persons",
+  "verb": "not adopt",
+  "conditional": false,
+  "quote": "The following persons may not adopt: (1) The guardian with respect to the ward prior to the approval of the final accounts rendered upon the termination of their guardianship relation;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-184",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "foregoing exceptions",
+  "verb": "adopt filipino children",
+  "conditional": true,
+  "quote": "Aliens not included in the foregoing exceptions may adopt Filipino children in accordance with the rules on inter-country adoptions as may be provided by law."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-187",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "following",
+  "verb": "not",
+  "conditional": true,
+  "quote": "The following may not be adopted: (1) A person of legal age, unless he or she is a child by nature of the adopter or his or her spouse, or, prior to the adoption, said person has been consistently considered and treated by the adopter as his or her own child during minority."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-189",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "adoption",
+  "verb": "have the following",
+  "conditional": false,
+  "quote": "Adoption shall have the following effects: (1) For civil purposes, the adopted shall be deemed to be a legitimate child of the adopters and both shall acquire the reciprocal rights and obligations arising from the relationship of parent and child, including the right of the adopted to use the surname of the adopters;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-189",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "over the adopted",
+  "verb": "terminate and",
+  "conditional": true,
+  "quote": "(2) The parental authority of the parents by nature over the adopted shall terminate and be vested in the adopters, except that if the adopter is the spouse of the parent by nature of the adopted, parental authority over the adopted shall be exercised jointly by both spouses;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-189",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "the adopted",
+  "verb": "remain",
+  "conditional": false,
+  "quote": "and (3) The adopted shall remain an intestate heir of his parents and other blood relatives."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-190",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "spouse the adopted",
+  "verb": "inherit from the",
+  "conditional": false,
+  "quote": "Legal or intestate succession to the estate of the adopted shall be governed by the following rules: (1) Legitimate and illegitimate children and descendants and the surviving spouse of the adopted shall inherit from the adopted, in accordance with the ordinary rules of legal or intestate succession;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-190",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "adopter they",
+  "verb": "divide the entire",
+  "conditional": true,
+  "quote": "(2) When the parents, legitimate or illegitimate, or the legitimate ascendants of the adopted concur with the adopter, they shall divide the entire estate, one-half to be inherited by the parents or ascendants and the other half, by the adopters;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-190",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "adopters they",
+  "verb": "divide the entire",
+  "conditional": true,
+  "quote": "(3) When the surviving spouse or the illegitimate children of the adopted concur with the adopters, they shall divide the entire estate in equal shares, one-half to be inherited by the spouse or the illegitimate children of the adopted and the other half, by the adopters."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-190",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "adopted they",
+  "verb": "divide the entire",
+  "conditional": true,
+  "quote": "(4) When the adopters concur with the illegitimate children and the surviving spouse of the adopted, they shall divide the entire estate in equal shares, one-third to be inherited by the illegitimate children, one-third by the surviving spouse, and one-third by the adopters;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-190",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "adopters survive they",
+  "verb": "inherit the entire",
+  "conditional": true,
+  "quote": "(5) When only the adopters survive, they shall inherit the entire estate;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-190",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "legal intestate succession",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "and (6) When only collateral blood relatives of the adopted survive, then the ordinary rules of legal or intestate succession shall apply."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-191",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "If the adopted is a minor or otherwise incapacitated, the adoption may be judicially rescinded upon petition of any person authorized by the court or proper government instrumental acting on his behalf, on the same grounds prescribed for loss or suspension of parental authority."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-191",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "eighteen years age",
+  "verb": "petition for judicial",
+  "conditional": true,
+  "quote": "If the adopted is at least eighteen years of age, he may petition for judicial rescission of the adoption on the same grounds prescribed for disinheriting an ascendant."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-192",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "adopters",
+  "verb": "petition the court",
+  "conditional": true,
+  "quote": "The adopters may petition the court for the judicial rescission of the adoption in any of the following cases: (1) If the adopted has committed any act constituting ground for disinheriting a descendant;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-193",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "same proceeding",
+  "verb": "reinstate the parental",
+  "conditional": true,
+  "quote": "If the adopted minor has not reached the age of majority at the time of the judicial rescission of the adoption, the court in the same proceeding shall reinstate the parental authority of the parents by nature, unless the latter are disqualified or incapacitated, in which case the court shall appoint a guardian over th"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-193",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "handicapped the court",
+  "verb": "appoint",
+  "conditional": true,
+  "quote": "If the adopted person is physically or mentally handicapped, the court shall appoint in the same proceeding a guardian over his person or property or both."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-193",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "rescission the adoption",
+  "verb": "extinguish all reciprocal",
+  "conditional": false,
+  "quote": "Judicial rescission of the adoption shall extinguish all reciprocal rights and obligations between the adopters and the adopted arising from the relationship of parent and child."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-193",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "adopted",
+  "verb": "likewise lose the",
+  "conditional": false,
+  "quote": "The adopted shall likewise lose the right to use the surnames of the adopters and shall resume his surname prior to the adoption."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-193",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "court",
+  "verb": "accordingly order the",
+  "conditional": false,
+  "quote": "The court shall accordingly order the amendment of the records in the proper registries."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-194",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "preceding paragraph",
+  "verb": "include his schooling",
+  "conditional": false,
+  "quote": "The education of the person entitled to be supported referred to in the preceding paragraph shall include his schooling or training for some profession, trade or vocation, even beyond the age of majority."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-194",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "transportation",
+  "verb": "include expenses",
+  "conditional": false,
+  "quote": "Transportation shall include expenses in going to and from school, or to and from place of work."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-197",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "partnership financially capable",
+  "verb": "advance the support",
+  "conditional": true,
+  "quote": "and brothers and sisters, whether legitimately or illegitimately related, only the separate property of the person obliged to give support shall be answerable provided that in case the obligor has no separate property, the absolute community or the conjugal partnership, if financially capable, shall advance the support"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-198",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "guilty spouse",
+  "verb": "give support",
+  "conditional": true,
+  "quote": "However, in case of legal separation, the court may order that the guilty spouse shall give support to the innocent one, specifying the terms of such order."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-199",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "support the liability",
+  "verb": "devolve upon the",
+  "conditional": true,
+  "quote": "Whenever two or more persons are obliged to give support, the liability shall devolve upon the following persons in the order herein provided: (1) The spouse;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-200",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "circumstances the judge",
+  "verb": "order only one",
+  "conditional": true,
+  "quote": "However, in case of urgent need and by special circumstances, the judge may order only one of them to furnish the support provisionally, without prejudice to his right to claim from the other obligors the share due from them."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-203",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "for maintenance but",
+  "verb": "not",
+  "conditional": true,
+  "quote": "The obligation to give support shall be demandable from the time the person who has a right to receive the same needs it for maintenance, but it shall not be paid except from the date of judicial or extra-judicial demand."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-203",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Support pendente lite may be claimed in accordance with the Rules of Court."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-203",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "dies his heirs",
+  "verb": "not",
+  "conditional": true,
+  "quote": "Payment shall be made within the first five days of each corresponding month or when the recipient dies, his heirs shall not be obliged to return what he has received in advance."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-204",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "obliged give support",
+  "verb": "have the option",
+  "conditional": false,
+  "quote": "The person obliged to give support shall have the option to fulfill the obligation either by paying the allowance fixed, or by receiving and maintaining in the family dwelling the person who has a right to receive support."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-205",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "obtained such support",
+  "verb": "not",
+  "conditional": false,
+  "quote": "The right to receive support under this Title as well as any money or property obtained as such support shall not be levied upon on attachment or execution."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-206",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "stranger the latter",
+  "verb": "have",
+  "conditional": true,
+  "quote": "When, without the knowledge of the person obliged to give support, it is given by a stranger, the latter shall have a right to claim the same from the former, unless it appears that he gave it without intention of being reimbursed."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-207",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "any third person",
+  "verb": "furnish support",
+  "conditional": true,
+  "quote": "When the person obliged to support another unjustly refuses or fails to give support when urgently needed by the latter, any third person may furnish support to the needy individual, with right of reimbursement from the person obliged to give support."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-207",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "this article",
+  "verb": "particularly apply when",
+  "conditional": true,
+  "quote": "This Article shall particularly apply when the father or mother of a child under the age of majority unjustly refuses to support or fails to give support to the child when urgently needed."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-209",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "authority and responsibility",
+  "verb": "include the caring",
+  "conditional": false,
+  "quote": "Pursuant to the natural right and duty of parents over the person and property of their unemancipated children, parental authority and responsibility shall include the caring for and rearing them for civic consciousness and efficiency and the development of their moral, mental and physical character and well-being."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-210",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "authority and responsibility",
+  "verb": "not",
+  "conditional": true,
+  "quote": "Parental authority and responsibility may not be renounced or transferred except in the cases authorized by law."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-211",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "the mother",
+  "verb": "jointly exercise parental",
+  "conditional": false,
+  "quote": "The father and the mother shall jointly exercise parental authority over the persons of their common children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-211",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "father decision",
+  "verb": "prevail",
+  "conditional": true,
+  "quote": "In case of disagreement, the father's decision shall prevail, unless there is a judicial order to the contrary."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-211",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "children",
+  "verb": "always observe respect",
+  "conditional": false,
+  "quote": "Children shall always observe respect and reverence towards their parents and are obliged to obey them as long as the children are under parental authority."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-212",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "parent present",
+  "verb": "continue exercising parental",
+  "conditional": true,
+  "quote": "In case of absence or death of either parent, the parent present shall continue exercising parental authority."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-212",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "surviving parent",
+  "verb": "affect the parental",
+  "conditional": true,
+  "quote": "The remarriage of the surviving parent shall not affect the parental authority over the children, unless the court appoints another person to be the guardian of the person or property of the children."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-213",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "court",
+  "verb": "take into account",
+  "conditional": true,
+  "quote": "The Court shall take into account all relevant considerations, especially the choice of the child over seven years of age, unless the parent chosen is unfit."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-214",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "preceding article",
+  "verb": "exercise the authority",
+  "conditional": true,
+  "quote": "In case several survive, the one designated by the court, taking into account the same consideration mentioned in the preceding article, shall exercise the authority."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-216",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "following person",
+  "verb": "exercise substitute parental",
+  "conditional": true,
+  "quote": "In default of parents or a judicially appointed guardian, the following person shall exercise substitute parental authority over the child in the order indicated: (1) The surviving grandparent, as provided in Art."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-218",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "engaged child are",
+  "verb": "have special parental",
+  "conditional": false,
+  "quote": "The school, its administrators and teachers, or the individual, entity or institution engaged in child are shall have special parental authority and responsibility over the minor child while under their supervision, instruction or custody."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-218",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "authority and responsibility",
+  "verb": "apply",
+  "conditional": false,
+  "quote": "Authority and responsibility shall apply to all authorized activities whether inside or outside the premises of the school, entity or institution."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-218",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "preceding paragraph",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "The respective liabilities of those referred to in the preceding paragraph shall not apply if it is proved that they exercised the proper diligence required under the particular circumstances."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-220",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "exercising parental authority",
+  "verb": "have with the",
+  "conditional": false,
+  "quote": "The parents and those exercising parental authority shall have with the respect to their unemancipated children on wards the following rights and duties: (1) To keep them in their company, to support, educate and instruct them by right precept and good example, and to provide for their upbringing in keeping with their "
+ },
+ {
+  "law": "eo209",
+  "unit": "art-220",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "(8) To impose discipline on them as may be required under the circumstances;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-222",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "courts",
+  "verb": "appoint",
+  "conditional": true,
+  "quote": "The courts may appoint a guardian of the child's property or a guardian ad litem when the best interests of the child so requires."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-223",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "exercising parental authority",
+  "verb": "petition the proper",
+  "conditional": false,
+  "quote": "The parents or, in their absence or incapacity, the individual, entity or institution exercising parental authority, may petition the proper court of the place where the child resides, for an order providing for disciplinary measures over the child."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-223",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "warrant the court",
+  "verb": "also order the",
+  "conditional": true,
+  "quote": "However, if in the same proceeding the court finds the petitioner at fault, irrespective of the merits of the petition, or when the circumstances so warrant, the court may also order the deprivation or suspension of parental authority or adopt such other measures as it may deem just and proper."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-224",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "preceding article",
+  "verb": "include the commitment",
+  "conditional": false,
+  "quote": "The measures referred to in the preceding article may include the commitment of the child for not more than thirty days in entities or institutions engaged in child care or in children's homes duly accredited by the proper government agency."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-224",
+  "kinds": [
+   "prohibition"
+  ],
+  "actor": "exercising parental authority",
+  "verb": "interfere with the",
+  "conditional": true,
+  "quote": "The parent exercising parental authority shall not interfere with the care of the child whenever committed but shall provide for his support."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-224",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "instance the court",
+  "verb": "terminate the commitment",
+  "conditional": true,
+  "quote": "Upon proper petition or at its own instance, the court may terminate the commitment of the child whenever just and proper."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-225",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "the mother",
+  "verb": "jointly exercise legal",
+  "conditional": false,
+  "quote": "The father and the mother shall jointly exercise legal guardianship over the property of the unemancipated common child without the necessity of a court appointment."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-225",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "father decision",
+  "verb": "prevail",
+  "conditional": true,
+  "quote": "In case of disagreement, the father's decision shall prevail, unless there is a judicial order to the contrary."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-225",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "amount the court",
+  "verb": "determine",
+  "conditional": false,
+  "quote": "Where the market value of the property or the annual income of the child exceeds P50,000, the parent concerned shall be required to furnish a bond in such amount as the court may determine, but not less than ten per centum (10%) of the value of the property or annual income, to guarantee the performance of the obligati"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-225",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "ordinary rules guardianship",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "The ordinary rules on guardianship shall be merely suppletory except when the child is under substitute parental authority, or the guardian is a stranger, or a parent has remarried, in which case the ordinary rules on guardianship shall apply."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-226",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "onerous gratuitous title",
+  "verb": "belong",
+  "conditional": true,
+  "quote": "The property of the unemancipated child earned or acquired with his work or industry or by onerous or gratuitous title shall belong to the child in ownership and shall be devoted exclusively to the latter's support and education, unless the title or transfer provides otherwise."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-227",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "proceeds such property",
+  "verb": "belong",
+  "conditional": true,
+  "quote": "If the parents entrust the management or administration of any of their properties to an unemancipated child, the net proceeds of such property shall belong to the owner."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-227",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "give whole part",
+  "verb": "not",
+  "conditional": false,
+  "quote": "In any case, the proceeds thus give in whole or in part shall not be charged to the child's legitime."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-230",
+  "kinds": [
+   "penalty"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "Parental authority is suspended upon conviction of the parent or the person exercising the same of a crime which carries with it the penalty of civil interdiction."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-230",
+  "kinds": [
+   "penalty"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": false,
+  "quote": "The authority is automatically reinstated upon service of the penalty or upon pardon or amnesty of the offender."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-231",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "purpose related case",
+  "verb": "also suspend parental",
+  "conditional": true,
+  "quote": "The court in an action filed for the purpose in a related case may also suspend parental authority if the parent or the person exercising the same: (1) Treats the child with excessive harshness or cruelty;"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-231",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "demands the court",
+  "verb": "deprive the guilty",
+  "conditional": true,
+  "quote": "If the degree of seriousness so warrants, or the welfare of the child so demands, the court shall deprive the guilty party of parental authority or adopt such other measures as may be proper under the circumstances."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-231",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "The suspension or deprivation may be revoked and the parental authority revived in a case filed for the purpose or in the same proceeding if the court finds that the cause therefor has ceased and will not be repeated."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-233",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "substitute parental authority",
+  "verb": "have the same",
+  "conditional": false,
+  "quote": "The person exercising substitute parental authority shall have the same authority over the person of the child as the parents."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-233",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "case",
+  "verb": "the school administrator",
+  "conditional": false,
+  "quote": "In no case shall the school administrator, teacher of individual engaged in child care exercising special parental authority inflict corporal punishment upon the child."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-235",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "emancipation recorded agreement",
+  "verb": "also apply",
+  "conditional": false,
+  "quote": "The provisions governing emancipation by recorded agreement shall also apply to an orphan minor and the person exercising parental authority but the agreement must be approved by the court before it is recorded."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-236",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "for any cause",
+  "verb": "terminate parental authority",
+  "conditional": false,
+  "quote": "Emancipation for any cause shall terminate parental authority over the person and property of the child who shall then be qualified and responsible for all acts of civil life."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-237",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "articles and",
+  "verb": "revive the parental",
+  "conditional": false,
+  "quote": "Articles 234 and 235 shall revive the parental authority over the minor but shall not affect acts and transactions that took place prior to the recording of the final judgment in the Civil Register."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-238",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "rules this title",
+  "verb": "apply",
+  "conditional": true,
+  "quote": "Until modified by the Supreme Court, the procedural rules in this Title shall apply in all cases provided for in this Code requiring summary court proceedings."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-239",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "When a husband and wife are separated in fact, or one has abandoned the other and one of them seeks judicial authorization for a transaction where the consent of the other spouse is required by law but such consent is withheld or cannot be obtained, a verified petition may be filed in court alleging the foregoing facts"
+ },
+ {
+  "law": "eo209",
+  "unit": "art-239",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "petition",
+  "verb": "attach the proposed",
+  "conditional": true,
+  "quote": "The petition shall attach the proposed deed, if any, embodying the transaction, and, if none, shall describe in detail the said transaction and state the reason why the required consent thereto cannot be secured."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-240",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "Claims for damages by either spouse, except costs of the proceedings, may be litigated only in a separate action."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-242",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "petition the court",
+  "verb": "notify the other",
+  "conditional": false,
+  "quote": "Upon the filing of the petition, the court shall notify the other spouse, whose consent to the transaction is required, of said petition, ordering said spouse to show cause why the petition should not be granted, on or before the date set in said notice for the initial conference."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-243",
+  "kinds": [
+   "permission"
+  ],
+  "actor": null,
+  "verb": null,
+  "conditional": true,
+  "quote": "After the initial conference, if the court deems it useful, the parties may be assisted by counsel at the succeeding conferences and hearings."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-244",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "sought the court",
+  "verb": "inquire into the",
+  "conditional": true,
+  "quote": "In case of non-appearance of the spouse whose consent is sought, the court shall inquire into the reasons for his failure to appear, and shall require such appearance, if possible."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-245",
+  "kinds": [
+   "permission"
+  ],
+  "actor": "secured the court",
+  "verb": "proceed",
+  "conditional": true,
+  "quote": "If, despite all efforts, the attendance of the non-consenting spouse is not secured, the court may proceed ex parte and render judgment as the facts and circumstances may warrant."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-245",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "case the judge",
+  "verb": "endeavor",
+  "conditional": false,
+  "quote": "In any case, the judge shall endeavor to protect the interests of the non-appearing spouse."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-246",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "needed the court",
+  "verb": "specify the witnesses",
+  "conditional": true,
+  "quote": "If testimony is needed, the court shall specify the witnesses to be heard and the subject-matter of their testimonies, directing the parties to present said witnesses."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-248",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "support the family",
+  "verb": "also",
+  "conditional": false,
+  "quote": "The petition for judicial authority to administer or encumber specific separate property of the abandoning spouse and to use the fruits or proceeds thereof for the support of the family shall also be governed by these rules."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-251",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "petition the court",
+  "verb": "notify the parents",
+  "conditional": false,
+  "quote": "Upon the filing of the petition, the court shall notify the parents or, in their absence or incapacity, the individuals, entities or institutions exercising parental authority over the child."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-252",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "rules chapter hereof",
+  "verb": "also govern summary",
+  "conditional": false,
+  "quote": "The rules in Chapter 2 hereof shall also govern summary proceedings under this Chapter insofar as they are applicable."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-253",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "chapters and hereof",
+  "verb": "likewise govern summary",
+  "conditional": false,
+  "quote": "The foregoing rules in Chapters 2 and 3 hereof shall likewise govern summary proceedings filed under Articles 41, 51, 69, 73, 96, 124 and 217, insofar as they are applicable."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-255",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "not affected thereby",
+  "verb": "remain valid",
+  "conditional": true,
+  "quote": "If any provision of this Code is held invalid, all the other provisions not affected thereby shall remain valid."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-256",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "this code",
+  "verb": "have retroactive effect",
+  "conditional": false,
+  "quote": "This Code shall have retroactive effect insofar as it does not prejudice or impair vested or acquired rights in accordance with the Civil Code or other laws."
+ },
+ {
+  "law": "eo209",
+  "unit": "art-257",
+  "kinds": [
+   "duty"
+  ],
+  "actor": "this code",
+  "verb": "take effect one",
+  "conditional": false,
+  "quote": "This Code shall take effect one year after the completion of its publication in a newspaper of general circulation, as certified by the Executive Secretary, Office of the President."
+ }
+]

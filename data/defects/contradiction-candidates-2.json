@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "typed2-duty-vs-prohibition",
+  "law": "pd442",
+  "verb": "discriminate against any",
+  "rules": [
+   {
+    "unit": "art-133",
+    "kinds": [
+     "duty"
+    ],
+    "actor": "employer",
+    "quote": "— No employer shall discriminate against any woman with respect to terms and conditions of employment on account of her sex."
+   },
+   {
+    "unit": "art-138",
+    "kinds": [
+     "prohibition"
+    ],
+    "actor": "employer",
+    "quote": "The employer shall not discriminate against any such person in respect to terms and conditions of employment on account of his age."
+   }
+  ]
+ },
+ {
+  "kind": "typed2-same-verb-two-figures",
+  "law": "ra7160",
+  "verb": "levy and collect",
+  "values": [
+   "1",
+   "10"
+  ],
+  "rules": [
+   {
+    "unit": "sec-138",
+    "kinds": [
+     "permission"
+    ],
+    "actor": "province",
+    "quote": "- The province may levy and collect not more than ten percent (10%) of fair market value in the locality per cubic meter of ordinary stones, sand, gravel, earth, and other quarry resources, as defined under the National Internal Revenue Code, as amended, extracted from public lands or from the beds of seas, lakes, rive"
+   },
+   {
+    "unit": "sec-235",
+    "kinds": [
+     "permission"
+    ],
+    "actor": "metropolitan manila area",
+    "quote": "- A province or city, or a municipality within the Metropolitan Manila Area, may levy and collect an annual tax of one percent (1%) on the assessed value of real property which shall be in addition to the basic real property tax."
+   }
+  ]
+ }
+]
