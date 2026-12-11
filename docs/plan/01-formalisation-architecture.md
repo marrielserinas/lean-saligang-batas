@@ -24,6 +24,8 @@ A provision's characters become a `Nat` (UTF-8 bytes, base 256, least significan
 
 Practical concern (measured in the predecessor project, same kernel): kernel `decide` over `Text.ofString` values gets stuck (well-founded `ByteArray.toList` won't unfold); over `⟨len, code⟩` literals it is fast (~2s baseline per 400-byte text, growing with scans, not size). **All generated proof data is therefore literals**, and the `cite` macro converts quoted strings to literal codes at elaboration time. Phase 3 re-measures and records timings; big codes (Civil Code: 2,267 articles) use per-provision texts and CoyStan's tiered build (size-tiered parallelism, chunked defs, `set_option maxRecDepth` only where measured necessary).
 
+**P3 timing record (2026-12-11, repository machine, `lake env lean` wall time incl. ~2s startup):** literal `⟨len, code⟩` `contains` decide: ~400B 3.26s, ~3,000B 4.42s. `Text.ofString`: ~400B 64.29s, ~3,000B heartbeat timeout at `whnf`. Default `maxRecDepth` (512) fails both forms at ~400B; generated modules therefore carry `set_option maxRecDepth 100000` (measured necessary). Granularity: per provision. Deviation from §2.2 sketch: `Snapshot` also carries `len`/`code` (its text), so `cite … at <day>` can select text by day.
+
 ### 2.2 Provenance and dated snapshots
 
 ```lean

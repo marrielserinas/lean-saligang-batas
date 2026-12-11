@@ -55,6 +55,42 @@ def firstDay (p : Prov) : Option Nat := p.snaps.head?.map Snapshot.day
 /-- Text of the snapshot in force at `d`, if any. -/
 def textAt (p : Prov) (d : Nat) : Option Text := (p.atDay d).map Snapshot.text
 
+/-- Does the text in force at `d` contain `pat`? Before the first
+snapshot: `false` (the day guard — no text is in force yet). -/
+def saysAt (p : Prov) (d : Nat) (pat : Text) : Bool :=
+  match p.textAt d with
+  | some t => t.contains pat
+  | none => false
+
+private theorem foldl_atDay_of_forall_lt (d : Nat) :
+    ∀ (l : List Snapshot) (acc : Option Snapshot),
+      (∀ s ∈ l, d < s.day) →
+      l.foldl (fun acc s => if s.day ≤ d then some s else acc) acc = acc := by
+  intro l
+  induction l with
+  | nil => intro acc _; rfl
+  | cons s rest ih =>
+      intro acc h
+      have hs : d < s.day := h s (by simp)
+      have hrest : ∀ x ∈ rest, d < x.day := fun x hx => h x (List.mem_cons_of_mem _ hx)
+      simp only [List.foldl_cons]
+      have hnd : ¬ s.day ≤ d := by omega
+      simp only [hnd, if_false]
+      exact ih acc hrest
+
+/-- Before every snapshot day, `atDay` is `none`. -/
+theorem atDay_none_of_forall_lt {p : Prov} {d : Nat}
+    (h : ∀ s ∈ p.snaps, d < s.day) : p.atDay d = none := by
+  unfold atDay
+  exact foldl_atDay_of_forall_lt d p.snaps none h
+
+/-- Corollary for `textAt uses`: no snapshot ⇒ no text ⇒ `saysAt` false. -/
+theorem saysAt_false_of_forall_lt {p : Prov} {d : Nat} {pat : Text}
+    (h : ∀ s ∈ p.snaps, d < s.day) : p.saysAt d pat = false := by
+  unfold saysAt
+  rw [textAt, atDay_none_of_forall_lt h]
+  rfl
+
 end Prov
 
 end SuriBatas.Kernel
