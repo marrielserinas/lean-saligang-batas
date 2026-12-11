@@ -38,3 +38,7 @@ Amending laws are their own instruments amending named sections, often one secti
 ## 6. What this project does with the anatomy
 
 Inventory first (P2): pilot-code provision lists from official texts, amendment events traced law-by-law with effectivity basis. Replay second (P5): apply events in order, compare against any official consolidation that exists, publish deltas as findings. Citations third (P6): extract with spans, resolve against the replayed graph *at the citing provision's date* — a citation valid in 1980 may dangle in 2026, and both facts matter.
+
+## 7. P2 observed counts (2026-12-11, computed by tools/parse.py)
+
+Pilot corpus in `data/laws/` (lexifina pin finding aid, re-fingerprinted in `data/fingerprint.json`): **5,107 provisions** — ra386 2,268 (max Art. 2270; Arts. 1691, 2141 absent in pin and present in Gazette PDF witness numbering — recorded finding), pd442 341, act3815 367, ra7160 536, eo292 80 (partial: pin holds sec-001..080 only), eo209 255 (Arts. 150, 219 absent), rules 1,260. Witness containment (whole-body, normalized): ra386 1977/2268, ra7160 217/536, rules 1113/1260 (vs E-Library /373+/374), act3815 121/367, pd442 25/341 (Gazette page is a 1990s amalgam vs 1974 as-made pin), eo209 202/255 present. Amendment inventory: 415 events (title-scan candidates, precision unknown; 0 applied-in-source annotations in pin texts). Effectivity computed from own clause: act3815 1932-01-01, ra7160 1992-01-01; other pilot laws recorded as relative-clause gaps with lexifina in-force days labelled finding-aid (`data/effectivity.json`).

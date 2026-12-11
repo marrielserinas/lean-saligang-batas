@@ -1,0 +1,86 @@
+{
+ "ra386": {
+  "clause_quote": "Laws shall take effect after fifteen days following the completion of their publication either in the Official Gazette or in a newspaper of general circulation in the Philippines, unless it is otherwise provided.",
+  "clause_unit": "art-0002",
+  "publication": {
+   "date": null,
+   "source": "lexifina laws.csv (finding aid)"
+  },
+  "computed_day": null,
+  "basis": null,
+  "lexifina_in_force_day": "1950-08-30",
+  "gap": "clause is relative (publication + offset); publication date not in records read — day not computed"
+ },
+ "pd442": {
+  "clause_quote": "- This Code shall take effect six months after its promulgation.",
+  "clause_unit": "art-002",
+  "publication": {
+   "date": null,
+   "source": "lexifina laws.csv (finding aid)"
+  },
+  "computed_day": null,
+  "basis": null,
+  "lexifina_in_force_day": "1974-11-01",
+  "gap": "clause is relative (publication + offset); publication date not in records read — day not computed"
+ },
+ "act3815": {
+  "clause_quote": "Time when Act takes effect.—This Code shall take effect on the first day of January, nineteen hundred and thirty-two.",
+  "clause_unit": "art-001",
+  "publication": {
+   "date": null,
+   "source": "lexifina laws.csv (finding aid)"
+  },
+  "computed_day": "1932-01-01",
+  "basis": "fixed calendar date in act's own clause",
+  "lexifina_in_force_day": "1932-01-01",
+  "gap": null
+ },
+ "ra7160": {
+  "clause_quote": "- This Code shall take effect on January first, Nineteen Hundred Ninety-Two, unless otherwise provided herein, after its complete publication in at least one (1) newspaper of general circulation.",
+  "clause_unit": "sec-536",
+  "publication": {
+   "date": "1991-10-18",
+   "source": "lexifina laws.csv (finding aid)"
+  },
+  "computed_day": "1992-01-01",
+  "basis": "fixed calendar date in act's own clause",
+  "lexifina_in_force_day": "1992-01-01",
+  "gap": null
+ },
+ "eo292": {
+  "clause_quote": "When Laws Take Effect.",
+  "clause_unit": "sec-018",
+  "publication": {
+   "date": "1987-08-03",
+   "source": "lexifina laws.csv (finding aid)"
+  },
+  "computed_day": null,
+  "basis": null,
+  "lexifina_in_force_day": "1987-08-03",
+  "gap": "clause is relative (publication + offset); publication date not in records read — day not computed"
+ },
+ "eo209": {
+  "clause_quote": "This Code shall take effect one year after the completion of its publication in a newspaper of general circulation, as certified by the Executive Secretary, Office of the President.",
+  "clause_unit": "art-257",
+  "publication": {
+   "date": null,
+   "source": "lexifina laws.csv (finding aid)"
+  },
+  "computed_day": null,
+  "basis": null,
+  "lexifina_in_force_day": "1988-08-03",
+  "gap": "clause is relative (publication + offset); publication date not in records read — day not computed"
+ },
+ "rules": {
+  "clause_quote": null,
+  "clause_unit": null,
+  "publication": {
+   "date": null,
+   "source": null
+  },
+  "computed_day": null,
+  "basis": null,
+  "lexifina_in_force_day": null,
+  "gap": "Rules of Court take effect by Supreme Court promulgation; per-rule effectivity in E-Library shelf text — not extracted in P2"
+ }
+}

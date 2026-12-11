@@ -1,0 +1,54 @@
+{
+ "provision_count": 5107,
+ "laws": {
+  "ra386": {
+   "provisions": 2268,
+   "max_number": 2270,
+   "missing_numbers": [
+    1691,
+    2141
+   ],
+   "dir": "ra/1950/386"
+  },
+  "pd442": {
+   "provisions": 341,
+   "max_number": 341,
+   "missing_numbers": [],
+   "dir": "pd/1974/442"
+  },
+  "act3815": {
+   "provisions": 367,
+   "max_number": 367,
+   "missing_numbers": [],
+   "dir": "act/1932/3815"
+  },
+  "ra7160": {
+   "provisions": 536,
+   "max_number": 536,
+   "missing_numbers": [],
+   "dir": "ra/1992/7160"
+  },
+  "eo292": {
+   "provisions": 80,
+   "max_number": 80,
+   "missing_numbers": [],
+   "dir": "eo/1987/292"
+  },
+  "eo209": {
+   "provisions": 255,
+   "max_number": 257,
+   "missing_numbers": [
+    150,
+    219
+   ],
+   "dir": "eo/1988/209"
+  },
+  "rules": {
+   "provisions": 1260,
+   "max_number": 51,
+   "missing_numbers": [],
+   "dir": "rules-of-court"
+  }
+ },
+ "seed_note": "counts computed by tools/parse.py 2026-12-11"
+}

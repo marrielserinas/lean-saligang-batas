@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "inventory-gap",
+  "law": "ra386",
+  "detail": "missing provision numbers in lexifina pin: [1691, 2141]"
+ },
+ {
+  "kind": "inventory-gap",
+  "law": "eo209",
+  "detail": "missing provision numbers in lexifina pin: [150, 219]"
+ },
+ {
+  "kind": "inventory-gap",
+  "law": "eo292",
+  "detail": "lexifina pin holds only sec-001..sec-080 for EO 292; official Administrative Code continues across Books beyond these (Gazette TOC/chapter pages). Pilot corpus for eo292 is partial."
+ },
+ {
+  "kind": "annotation-observation",
+  "law": "eo209/pd442",
+  "detail": "No '(As amended by ...)' annotations occur in lexifina pilot texts (regex scan, 0 hits); Gazette Family Code page is partially annotated and Labor Code page is an amalgam (manifest notes) \u2014 annotation state is a witness-page claim to verify in P5, not present in as-made pilot texts."
+ },
+ {
+  "kind": "effectivity-gap",
+  "law": "ra386",
+  "detail": "clause is relative (publication + offset); publication date not in records read \u2014 day not computed"
+ },
+ {
+  "kind": "effectivity-gap",
+  "law": "pd442",
+  "detail": "clause is relative (publication + offset); publication date not in records read \u2014 day not computed"
+ },
+ {
+  "kind": "effectivity-gap",
+  "law": "eo292",
+  "detail": "clause is relative (publication + offset); publication date not in records read \u2014 day not computed"
+ },
+ {
+  "kind": "effectivity-gap",
+  "law": "eo209",
+  "detail": "clause is relative (publication + offset); publication date not in records read \u2014 day not computed"
+ },
+ {
+  "kind": "effectivity-gap",
+  "law": "rules",
+  "detail": "Rules of Court take effect by Supreme Court promulgation; per-rule effectivity in E-Library shelf text \u2014 not extracted in P2"
+ }
+]

@@ -1,0 +1,5507 @@
+[
+ {
+  "law": "act3815",
+  "unit_key": "art-001",
+  "file": "0001-art-001.txt",
+  "heading": "Article 1",
+  "sha256": "d426ce8ede2c15c4f780bfb873838444e1ccf0d8b2f50ef63a6801a3f3f2e5f9",
+  "bytes": 130,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 130
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-002",
+  "file": "0002-art-002.txt",
+  "heading": "Article 2",
+  "sha256": "c721bfc6ef782b8776b958a24f3450cc80c06af67dfcfbeae6ec86f91999251c",
+  "bytes": 942,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 942
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-003",
+  "file": "0003-art-003.txt",
+  "heading": "Article 3",
+  "sha256": "19b7b37e4c839b77f5afda72f47e29df66d85c8c5773801592464f0eb8ad9625",
+  "bytes": 354,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 354
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-004",
+  "file": "0004-art-004.txt",
+  "heading": "Article 4",
+  "sha256": "2f1bccc7c90a4efd657e2a90b46ea6dd2b93237fd5ead68148abfa1d265ba075",
+  "bytes": 409,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 409
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-005",
+  "file": "0005-art-005.txt",
+  "heading": "Article 5",
+  "sha256": "7b029cd4f8df9e2d0f33544232b90986ad0cb4ded3d67413cf3b6c620d23bdf3",
+  "bytes": 881,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 881
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-006",
+  "file": "0006-art-006.txt",
+  "heading": "Article 6",
+  "sha256": "f0003b9c60a8aa750314034e73bfcb054ec11d54f9530c738c764ba9a45d75f7",
+  "bytes": 741,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 741
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-007",
+  "file": "0007-art-007.txt",
+  "heading": "Article 7",
+  "sha256": "0e2c2a885552ce95aaa5a13191bbf3973492b2f81c598ca5c0dc2ed063d98ce7",
+  "bytes": 180,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 180
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-008",
+  "file": "0008-art-008.txt",
+  "heading": "Article 8",
+  "sha256": "fcbb9121736adaeaa2dd4cfc2b19e32321bf4473c0048e488c37821ab8473b5d",
+  "bytes": 435,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 435
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-009",
+  "file": "0009-art-009.txt",
+  "heading": "Article 9",
+  "sha256": "83465efaa39a3b662c42fcf443f739ecebcd70703e05e216607c8a6145dbec4b",
+  "bytes": 563,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 563
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-010",
+  "file": "0010-art-010.txt",
+  "heading": "Article 10",
+  "sha256": "007f1ca5e9512b21aaed4e29549d330f39e0f89f333ca6a03978b93ed78aac80",
+  "bytes": 288,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 288
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-011",
+  "file": "0011-art-011.txt",
+  "heading": "Article 11",
+  "sha256": "659ab887db82ceccbf0d719d37f3e81ec0604d43f5220c32e4914ea0510399ee",
+  "bytes": 1704,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1704
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-012",
+  "file": "0012-art-012.txt",
+  "heading": "Article 12",
+  "sha256": "7342a01577936ec58bde1eda0db7eb9b9a0a78f9824a7949213dfd30d16281b7",
+  "bytes": 1539,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1539
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-013",
+  "file": "0013-art-013.txt",
+  "heading": "Article 13",
+  "sha256": "a0055ad79dcfcf71f3901f9037a4c46ae627c699ad023eb3bef1078306b46f5f",
+  "bytes": 1657,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1657
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-014",
+  "file": "0014-art-014.txt",
+  "heading": "Article 14",
+  "sha256": "638673cc98fbb7d9202e09d9f5a00f38cccb5f3d8f5b3124d115feae74ec6bcf",
+  "bytes": 3218,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 3218
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-015",
+  "file": "0015-art-015.txt",
+  "heading": "Article 15",
+  "sha256": "cb08b95945b55edeea7861e963ec57ffef2897652e969c9dd1ce4fb5cafce3fd",
+  "bytes": 933,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 933
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-016",
+  "file": "0016-art-016.txt",
+  "heading": "Article 16",
+  "sha256": "b1b5bc5514c40ae7a845f664ef57cce9d7eb3925805f411b68e1f8376528f842",
+  "bytes": 242,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 242
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-017",
+  "file": "0017-art-017.txt",
+  "heading": "Article 17",
+  "sha256": "866435ca52bf5838e7bdd7689b0fb5797bf1a40ba17e2993c6fef69a6dc3dd4c",
+  "bytes": 305,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 305
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-018",
+  "file": "0018-art-018.txt",
+  "heading": "Article 18",
+  "sha256": "5f324de8ce43e7fbf8fd6254d7321292a8cdb8d234e9f9c253cbf7bf4a343511",
+  "bytes": 168,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 168
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-019",
+  "file": "0019-art-019.txt",
+  "heading": "Article 19",
+  "sha256": "0e75dc2ec3f61a4c6535fdcb0d4e9dd72245db00db0ec154f9c20db3236cca63",
+  "bytes": 809,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 809
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-020",
+  "file": "0020-art-020.txt",
+  "heading": "Article 20",
+  "sha256": "b836a9b833f0512b9a7a824d25fd5cffa4a601889c282dc7211983f2d5f2b616",
+  "bytes": 426,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 426
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-021",
+  "file": "0021-art-021.txt",
+  "heading": "Article 21",
+  "sha256": "7d6771b7313dd647931e2c2012cc7f985f039997b8f7a18044af9530d0ed0ef4",
+  "bytes": 145,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 145
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-022",
+  "file": "0022-art-022.txt",
+  "heading": "Article 22",
+  "sha256": "9188003133ebca638669a4b21fb31d425521de97394364fe4cd4f2de1de3a627",
+  "bytes": 363,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 363
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-023",
+  "file": "0023-art-023.txt",
+  "heading": "Article 23",
+  "sha256": "ca2591a0c4d70de4d191c8b218201282ce272cf18af0277420b1e9f8d9069d0e",
+  "bytes": 273,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 273
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-024",
+  "file": "0024-art-024.txt",
+  "heading": "Article 24",
+  "sha256": "b9232e83e396beee82d13ff4a5e37fc81e37ea1a788ec27494f1b17bc69d7a2f",
+  "bytes": 793,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 793
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-025",
+  "file": "0025-art-025.txt",
+  "heading": "Article 25",
+  "sha256": "2188ef97c70a2426280531ef07825e8b94df99161470fa239e16e75006fe6540",
+  "bytes": 904,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 904
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-026",
+  "file": "0026-art-026.txt",
+  "heading": "Article 26",
+  "sha256": "484d3bffd93450b58867533e9948de6bd539b1a707d4529f092c24ceec14e8fd",
+  "bytes": 342,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 342
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-027",
+  "file": "0027-art-027.txt",
+  "heading": "Article 27",
+  "sha256": "7ad6bbc30d3f58bc0f4bb3553635b84d592cc19d9364e2dbdc69b7ab29a8d2a0",
+  "bytes": 1376,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1376
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-028",
+  "file": "0028-art-028.txt",
+  "heading": "Article 28",
+  "sha256": "e8b89e1661f6adee36eac8e7f4479258371686b3f7b9b8977c9ef180c11e2152",
+  "bytes": 593,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 593
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-029",
+  "file": "0029-art-029.txt",
+  "heading": "Article 29",
+  "sha256": "b929a8f8d6f34a05017b7fb6a7976f706e443522dfce6fd541bbf6a5f01b2603",
+  "bytes": 772,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 772
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-030",
+  "file": "0030-art-030.txt",
+  "heading": "Article 30",
+  "sha256": "4482361fc5f0757c60416c575a5ed0981de5e54000ab7595325a52a31beea0ce",
+  "bytes": 823,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 823
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-031",
+  "file": "0031-art-031.txt",
+  "heading": "Article 31",
+  "sha256": "9b583dafa6fdcdd64cb275de940003c52bc8d1142f1bce683730a62a9c4473fe",
+  "bytes": 480,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 480
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-032",
+  "file": "0032-art-032.txt",
+  "heading": "Article 32",
+  "sha256": "5e33046775854f253ee5cf14f3e333020cc1e7181610cbade98d2144dba83f21",
+  "bytes": 554,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 554
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-033",
+  "file": "0033-art-033.txt",
+  "heading": "Article 33",
+  "sha256": "e66a499fd4fba6dbfc0454d7cf9ee7a1d1f56bcd03c4d01513a6f1e9d171a429",
+  "bytes": 505,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 505
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-034",
+  "file": "0034-art-034.txt",
+  "heading": "Article 34",
+  "sha256": "878c8ad159ef2004a4f8364cfb1b8061647449a32e072e42e892e18167b195f6",
+  "bytes": 356,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 356
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-035",
+  "file": "0035-art-035.txt",
+  "heading": "Article 35",
+  "sha256": "a5e425a2484637d31a82c1a66672a66c91552480ca40570b0bb052fabf894b8d",
+  "bytes": 816,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 816
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-036",
+  "file": "0036-art-036.txt",
+  "heading": "Article 36",
+  "sha256": "65e71cedb0ba9c87afcd7f4f9253c334e43ac8f2420b315a11a2a64e491a8219",
+  "bytes": 321,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 321
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-037",
+  "file": "0037-art-037.txt",
+  "heading": "Article 37",
+  "sha256": "b3e60c78fca0ab41f3417705968dffe59c5f93993634414891146c835e013968",
+  "bytes": 256,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 256
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-038",
+  "file": "0038-art-038.txt",
+  "heading": "Article 38",
+  "sha256": "12c27737dfed3863eb7ca388ccd5f81635dc38ef05c1d73f83a913285d6187a8",
+  "bytes": 341,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 341
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-039",
+  "file": "0039-art-039.txt",
+  "heading": "Article 39",
+  "sha256": "49faaa36be96c283bdb986db83094bb22561a09326cb378a0cd0f94900fdb429",
+  "bytes": 1844,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1844
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-040",
+  "file": "0040-art-040.txt",
+  "heading": "Article 40",
+  "sha256": "877a17d9078ad24ef3b7d927d9f8595d920d95ba6680fa40b0ec69b5bb19dfc1",
+  "bytes": 344,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 344
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-041",
+  "file": "0041-art-041.txt",
+  "heading": "Article 41",
+  "sha256": "e047092cfc337ca96943e48df178b6394da7795f3d72307db34be93ed85a1755",
+  "bytes": 451,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 451
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-042",
+  "file": "0042-art-042.txt",
+  "heading": "Article 42",
+  "sha256": "e709e282e29bfd856a128084fc0263bf37febdc9e7b7c167a9ec8d797340e235",
+  "bytes": 363,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 363
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-043",
+  "file": "0043-art-043.txt",
+  "heading": "Article 43",
+  "sha256": "7db92355a0879fddb1fb295cc53941114a159578ad5a6edfd4b8bef1c585ee71",
+  "bytes": 530,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 530
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-044",
+  "file": "0044-art-044.txt",
+  "heading": "Article 44",
+  "sha256": "45889a7bd539b15fb81303e976e95e3d9d0931a52bac621839fb77fcb5916ed3",
+  "bytes": 194,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 194
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-045",
+  "file": "0045-art-045.txt",
+  "heading": "Article 45",
+  "sha256": "f63fe1868840a727764901c4d4ad2a25b44bae6538bfc89f5e03a41ce677f1bd",
+  "bytes": 655,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 655
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-046",
+  "file": "0046-art-046.txt",
+  "heading": "Article 46",
+  "sha256": "8bc7c96d5431cd6d718d3ae9a9b1b6a4eda599745f58761107c4af151809727f",
+  "bytes": 325,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 325
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-047",
+  "file": "0047-art-047.txt",
+  "heading": "Article 47",
+  "sha256": "323116cb5152d6eaa4f75ce425a0a20bf3b9d4b81af92cae7f28c576a63b7b79",
+  "bytes": 888,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 888
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-048",
+  "file": "0048-art-048.txt",
+  "heading": "Article 48",
+  "sha256": "78ea07fc1ee79eac9226e08dd38abdc930a32d2ec31d65432dfd661001649aa3",
+  "bytes": 257,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 257
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-049",
+  "file": "0049-art-049.txt",
+  "heading": "Article 49",
+  "sha256": "98c7c52cd36b6b59a73b9ebbe6c2da53b7f0d89243051b0c35b0cf772ecb0d82",
+  "bytes": 1052,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1052
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-050",
+  "file": "0050-art-050.txt",
+  "heading": "Article 50",
+  "sha256": "0c5e874897de84eb01b6f0d653847d08f02d6e38f5a684a0461a8b5c371025cc",
+  "bytes": 219,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 219
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-051",
+  "file": "0051-art-051.txt",
+  "heading": "Article 51",
+  "sha256": "3957f8baa255b7b16b5b27475d403d3554d50e69f33750892a48fa8c5a169f60",
+  "bytes": 226,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 226
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-052",
+  "file": "0052-art-052.txt",
+  "heading": "Article 52",
+  "sha256": "50afbe0f46b0e3eb6358e7ed4d25f79e2e3062c3993c69ccc8ed8db805cae72c",
+  "bytes": 242,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 242
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-053",
+  "file": "0053-art-053.txt",
+  "heading": "Article 53",
+  "sha256": "b361ffe5a1c0e6eabef96726c72313efaa5904e7e4dc11ed72220c227237b145",
+  "bytes": 261,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 261
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-054",
+  "file": "0054-art-054.txt",
+  "heading": "Article 54",
+  "sha256": "2d6ce3d3ee815399351e06d481bb2aa151239e9006a8875cc2479e50ef5e5dc1",
+  "bytes": 239,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 239
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-055",
+  "file": "0055-art-055.txt",
+  "heading": "Article 55",
+  "sha256": "ac5beba900e90b356c0d28f44e796b06e524719cb5f51a82a05aa8e80f78418f",
+  "bytes": 239,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 239
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-056",
+  "file": "0056-art-056.txt",
+  "heading": "Article 56",
+  "sha256": "dd0a099923c68fb20cf6febb6c8401ae075c793c878f76b8a861ff7aefcfbb26",
+  "bytes": 241,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 241
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-057",
+  "file": "0057-art-057.txt",
+  "heading": "Article 57",
+  "sha256": "7a3ff67ee00db74af92936a5ee519ae751a880804aaafc7518ca85168248cf18",
+  "bytes": 222,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 222
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-058",
+  "file": "0058-art-058.txt",
+  "heading": "Article 58",
+  "sha256": "4d20771eb70aa5890bc62e29d58156cdedb8554ba7ed90f282b298d3c6398090",
+  "bytes": 437,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 437
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-059",
+  "file": "0059-art-059.txt",
+  "heading": "Article 59",
+  "sha256": "ba480335fb066efead55b42f3cc4acfd539daaa998c329ce2e988c650ff2b286",
+  "bytes": 679,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 679
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-060",
+  "file": "0060-art-060.txt",
+  "heading": "Article 60",
+  "sha256": "8d5de7637eb39f1917438798bcea3af833fd4cdfd715063d44968ecf7e8988a0",
+  "bytes": 318,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 318
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-061",
+  "file": "0061-art-061.txt",
+  "heading": "Article 61",
+  "sha256": "aef94bfb185e82301c24003783c0dff669b2349e3e7e218b3c06d1138331de18",
+  "bytes": 3314,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 3314
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-062",
+  "file": "0062-art-062.txt",
+  "heading": "Article 62",
+  "sha256": "ed97894430e4d1674ba94c5533308f0fc56ecf3912eee76f6bdbbcd3127fe166",
+  "bytes": 2566,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2566
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-063",
+  "file": "0063-art-063.txt",
+  "heading": "Article 63",
+  "sha256": "1aead992fc931def2aaa82a04bfa00f33c2700adf4f91382693263154227b67e",
+  "bytes": 1178,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1178
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-064",
+  "file": "0064-art-064.txt",
+  "heading": "Article 64",
+  "sha256": "9a2a9f7b29c124159729e5c92c12f3712b3a7d98344d0bcb62ea9a034132b328",
+  "bytes": 1757,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1757
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-065",
+  "file": "0065-art-065.txt",
+  "heading": "Article 65",
+  "sha256": "195bb82716e36f1e1ce4b099a0f5c762a153dbdf4a35ae8bb2ed753c97802a96",
+  "bytes": 364,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 364
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-066",
+  "file": "0066-art-066.txt",
+  "heading": "Article 66",
+  "sha256": "194deddf432749b93578661dd0b188cb3526a80c3d3b4cfa2965ccabff7a153f",
+  "bytes": 296,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 296
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-067",
+  "file": "0067-art-067.txt",
+  "heading": "Article 67",
+  "sha256": "88a5b4720f335248e185050b65816cd6a447f3833bbd1e793ba403a0cd5dba01",
+  "bytes": 523,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 523
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-068",
+  "file": "0068-art-068.txt",
+  "heading": "Article 68",
+  "sha256": "77e72189f3c26e95cf87ba8a56d0a46611c5221dc3e46787ca15b9db3c8942c8",
+  "bytes": 748,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 748
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-069",
+  "file": "0069-art-069.txt",
+  "heading": "Article 69",
+  "sha256": "5d08817cc2f8e333316c146274082e1d4a9b69a8c166ac059bec74d8fd4d7488",
+  "bytes": 589,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 589
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-070",
+  "file": "0070-art-070.txt",
+  "heading": "Article 70",
+  "sha256": "041758c9e00674ea26a027dba70e572714e9aea15eb7319dbe2512a57ed76e4f",
+  "bytes": 680,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 680
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-071",
+  "file": "0071-art-071.txt",
+  "heading": "Article 71",
+  "sha256": "7866963ef4d3550ec697bd05693998e53d9913a481c257dbbc5ab47cec357dc7",
+  "bytes": 322,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 322
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-072",
+  "file": "0072-art-072.txt",
+  "heading": "Article 72",
+  "sha256": "5651f2a8f2e2ebb7259630b11e538286770e7a63c2a8ec14895491ad1ff1ac8b",
+  "bytes": 359,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 359
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-073",
+  "file": "0073-art-073.txt",
+  "heading": "Article 73",
+  "sha256": "f08bca25fbe6d2948dd69bac410474dcbc7ab904c5d794e1e6e02cd83d44a492",
+  "bytes": 345,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 345
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-074",
+  "file": "0074-art-074.txt",
+  "heading": "Article 74",
+  "sha256": "86f602f296298ec9a2d2ed2acf3e569bf0dc0f4bd56205dedf9850022ef77713",
+  "bytes": 362,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 362
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-075",
+  "file": "0075-art-075.txt",
+  "heading": "Article 75",
+  "sha256": "4c776cab28686151a11356c5cc094c60a4a13e380ad40ce8cbe20ffa7656f3fe",
+  "bytes": 452,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 452
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-076",
+  "file": "0076-art-076.txt",
+  "heading": "Article 76",
+  "sha256": "d3949bbbaea7794ff4b85333d1662a12bc140b005a37906f6cc485976a22867d",
+  "bytes": 1174,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1174
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-077",
+  "file": "0077-art-077.txt",
+  "heading": "Article 77",
+  "sha256": "dd8c26b6fb37100686eb169552a7eedabeec81450edf648ce4e7833b39dbeb9f",
+  "bytes": 477,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 477
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-078",
+  "file": "0078-art-078.txt",
+  "heading": "Article 78",
+  "sha256": "6a26b0be3d92a7e8c7c493aedc6dbf4bfd242d7374b3f68565c4ca4dec3aa878",
+  "bytes": 898,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 898
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-079",
+  "file": "0079-art-079.txt",
+  "heading": "Article 79",
+  "sha256": "150671a62723c8204b8fb89569210641f17d6774d4e8be4f3cf666abe42383b9",
+  "bytes": 712,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 712
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-080",
+  "file": "0080-art-080.txt",
+  "heading": "Article 80",
+  "sha256": "e5c82d9ce5fe0d7b21fd8a1c64271dc895456089bfc895bc51c8c8e6a156cc21",
+  "bytes": 3562,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 3562
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-081",
+  "file": "0081-art-081.txt",
+  "heading": "Article 81",
+  "sha256": "9dc855b8ffda6585118388595721159ccdf3fa295d90a78dd703c421cf8b32fa",
+  "bytes": 561,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 561
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-082",
+  "file": "0082-art-082.txt",
+  "heading": "Article 82",
+  "sha256": "bb26076c1724c64a5b3e3f9322d05173c24465ed9b1a716dd8ae2a7df2bea451",
+  "bytes": 874,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 874
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-083",
+  "file": "0083-art-083.txt",
+  "heading": "Article 83",
+  "sha256": "722fc80a083bed95cc310b721fa939855980d7cba34bc504eb50c3c8df01619c",
+  "bytes": 398,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 398
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-084",
+  "file": "0084-art-084.txt",
+  "heading": "Article 84",
+  "sha256": "9c9c08faf6c49a820d11fe05e9ed12c766bed86ef548429d73ac381e12afe2b3",
+  "bytes": 446,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 446
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-085",
+  "file": "0085-art-085.txt",
+  "heading": "Article 85",
+  "sha256": "875fd8f370a2abbe797c6893bbb68a2ba0b4c0c87ef8d5d20120b7f7da2f71e3",
+  "bytes": 752,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 752
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-086",
+  "file": "0086-art-086.txt",
+  "heading": "Article 86",
+  "sha256": "d5bbfb155719d7f7399229c8d4f6ee40f59e3f86528a20a3625edb1e65f146be",
+  "bytes": 378,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 378
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-087",
+  "file": "0087-art-087.txt",
+  "heading": "Article 87",
+  "sha256": "01bf77f205f011ffbc412d1981836cff6512de964ae6e4cbb06682d132a92b7e",
+  "bytes": 268,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 268
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-088",
+  "file": "0088-art-088.txt",
+  "heading": "Article 88",
+  "sha256": "67ebb3d0dcd0c21cde29e6c585992a6ac462087fa62d6f350572668ab490da44",
+  "bytes": 333,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 333
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-089",
+  "file": "0089-art-089.txt",
+  "heading": "Article 89",
+  "sha256": "7560a18be79bf047b7ffb71fbf91347acfb7cfad2b6259db0d992dbae8a57e0c",
+  "bytes": 579,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 579
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-090",
+  "file": "0090-art-090.txt",
+  "heading": "Article 90",
+  "sha256": "f9bcc7769f796c33d27eae2217fd2c2633bbc83a165d3af7697d24561c064e73",
+  "bytes": 776,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 776
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-091",
+  "file": "0091-art-091.txt",
+  "heading": "Article 91",
+  "sha256": "51881a273da1cd27d5c12106a9a6b48b5d70ee0c0a38a56d574cb13f199e5bf1",
+  "bytes": 554,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 554
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-092",
+  "file": "0092-art-092.txt",
+  "heading": "Article 92",
+  "sha256": "486a52a03450f5b597196ef9ae42fb41ff4bad7e3e5f355e28152a54ecd34a38",
+  "bytes": 363,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 363
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-093",
+  "file": "0093-art-093.txt",
+  "heading": "Article 93",
+  "sha256": "b205615c70515ca2c8ebe2339c0c9589553d51a9fc6fb1c91404259e36478cac",
+  "bytes": 501,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 501
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-094",
+  "file": "0094-art-094.txt",
+  "heading": "Article 94",
+  "sha256": "566a43829ec07b707189ac6f2c36eabf6af593f98e38a4898f6de17b77816b02",
+  "bytes": 255,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 255
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-095",
+  "file": "0095-art-095.txt",
+  "heading": "Article 95",
+  "sha256": "154b7cefedbffa846794e35e4d18994800198305f3a00edac6f07885639fd05e",
+  "bytes": 391,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 391
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-096",
+  "file": "0096-art-096.txt",
+  "heading": "Article 96",
+  "sha256": "b2ab8c9bb5f405f8c47e08fcfe32baf06f5eba3a22d1d0ea0521854da5cfe15f",
+  "bytes": 214,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 214
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-097",
+  "file": "0097-art-097.txt",
+  "heading": "Article 97",
+  "sha256": "673cf6d607f34ef68526234713e731321885e50edf3c0e6dd1692ad25cf2daf2",
+  "bytes": 764,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 764
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-098",
+  "file": "0098-art-098.txt",
+  "heading": "Article 98",
+  "sha256": "4889ac6a6dc7d87e3fc0899051b62cb92bd696a791e3ed7ec4b30accc0b29ebc",
+  "bytes": 425,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 425
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-099",
+  "file": "0099-art-099.txt",
+  "heading": "Article 99",
+  "sha256": "fef41756c6795952e0f57e0d0fa114cc32cd30d2cb1a0bf81589591564658306",
+  "bytes": 182,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 182
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-100",
+  "file": "0100-art-100.txt",
+  "heading": "Article 100",
+  "sha256": "7f25fc52f00535ae8c59cfa5ebd6dc0581fcbfc5bce1040237e04914863798f0",
+  "bytes": 123,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 123
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-101",
+  "file": "0101-art-101.txt",
+  "heading": "Article 101",
+  "sha256": "fa167eb89694128890bb432ea787169668c4966902279248fc6d34198e82c540",
+  "bytes": 2027,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2027
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-102",
+  "file": "0102-art-102.txt",
+  "heading": "Article 102",
+  "sha256": "166eaa4318da8f6e5ec705cd83c9e54a90da242ab40c3e9402146bc6be290ebe",
+  "bytes": 1092,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1092
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-103",
+  "file": "0103-art-103.txt",
+  "heading": "Article 103",
+  "sha256": "6746f860d1a1a7f76ca3bc3a32f4b0e45dc734fc2c787c9de0f0724966b30c25",
+  "bytes": 341,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 341
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-104",
+  "file": "0104-art-104.txt",
+  "heading": "Article 104",
+  "sha256": "092dfeb40f204ebed5c491c94421818f7117ce99ae74a73ef8ef4c3ab37bc81a",
+  "bytes": 237,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 237
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-105",
+  "file": "0105-art-105.txt",
+  "heading": "Article 105",
+  "sha256": "5ef471209a88f60c255a70828a6fafc5d9d7e1b1fed8429103388a451e3cd6d7",
+  "bytes": 595,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 595
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-106",
+  "file": "0106-art-106.txt",
+  "heading": "Article 106",
+  "sha256": "7efb3728024bd7a92eeb83e39f2ba5a3db3a6dd7349e625ae0f048fc8a674c11",
+  "bytes": 249,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 249
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-107",
+  "file": "0107-art-107.txt",
+  "heading": "Article 107",
+  "sha256": "e0ac34710c937ebd948f2fcf16b9e21c130f13d512cc3818ab7bc9b03c60a3c6",
+  "bytes": 227,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 227
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-108",
+  "file": "0108-art-108.txt",
+  "heading": "Article 108",
+  "sha256": "0f7d095ee30898cb3d8990386273f0b9faa68132538ae2aabf514c4b3d3b6185",
+  "bytes": 440,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 440
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-109",
+  "file": "0109-art-109.txt",
+  "heading": "Article 109",
+  "sha256": "0bda5ce161c1259923b8fc2a27e6cf1427a10c9ec5cd6532bede9a74c74cccb8",
+  "bytes": 177,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 177
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-110",
+  "file": "0110-art-110.txt",
+  "heading": "Article 110",
+  "sha256": "d31b1a1ce3dd60996d946bb016e7909ff07f72a0efa418a3d8d9813a571114b9",
+  "bytes": 787,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 787
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-111",
+  "file": "0111-art-111.txt",
+  "heading": "Article 111",
+  "sha256": "c19e49e40ca537760eedecb98e7475625035348a94599da7e16b9d4b0126e753",
+  "bytes": 229,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 229
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-112",
+  "file": "0112-art-112.txt",
+  "heading": "Article 112",
+  "sha256": "66f12c28391cb8d2d087a242df14838a154273dd9f15d6cba734a53f809867b4",
+  "bytes": 233,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 233
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-113",
+  "file": "0113-art-113.txt",
+  "heading": "Article 113",
+  "sha256": "29979e5f2bbb747ed3daeae31bb5890486c128831e343a8bf2dc9f6eb11a9a11",
+  "bytes": 491,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 491
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-114",
+  "file": "0114-art-114.txt",
+  "heading": "Article 114",
+  "sha256": "f8a8eb647be63e99f9b7c2dc1cfc176a32f0df2510c59d2e766c89c007b7f688",
+  "bytes": 523,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 523
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-115",
+  "file": "0115-art-115.txt",
+  "heading": "Article 115",
+  "sha256": "5f1b862233f7b7bd7cc7e6315bc47c9154623dfc3cadd2c8bdd1f97351305f3e",
+  "bytes": 295,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 295
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-116",
+  "file": "0116-art-116.txt",
+  "heading": "Article 116",
+  "sha256": "7d893fd40e5a41635964ac9f32c9926f712c97ddade37212428a8d9f584fea20",
+  "bytes": 467,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 467
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-117",
+  "file": "0117-art-117.txt",
+  "heading": "Article 117",
+  "sha256": "70a83f532a61ed4c311b926a221217b28e91d7d31082a541c2e0fa97bc330119",
+  "bytes": 711,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 711
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-118",
+  "file": "0118-art-118.txt",
+  "heading": "Article 118",
+  "sha256": "36404e593f1ebc7f40d97807393ef7df166ced53dfdc49ccbc6ce5bb46a13f99",
+  "bytes": 404,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 404
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-119",
+  "file": "0119-art-119.txt",
+  "heading": "Article 119",
+  "sha256": "32b436eb547ecc26177d695f356298c0ce1dd20df80f6bad9708867ce201c2a0",
+  "bytes": 269,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 269
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-120",
+  "file": "0120-art-120.txt",
+  "heading": "Article 120",
+  "sha256": "0f5b5b5e9bd3cc3d89446667cce5db37667880e4c86211f869041a6176c6868f",
+  "bytes": 613,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 613
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-121",
+  "file": "0121-art-121.txt",
+  "heading": "Article 121",
+  "sha256": "339625a9b436b74eed17313c877c86a74293aa7b6b62c94e376eed263425f102",
+  "bytes": 278,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 278
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-122",
+  "file": "0122-art-122.txt",
+  "heading": "Article 122",
+  "sha256": "c5c46d44ac23f939e4d9869c253fa3023d0ed4d1507ba3057e493e518e9a827c",
+  "bytes": 440,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 440
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-123",
+  "file": "0123-art-123.txt",
+  "heading": "Article 123",
+  "sha256": "f5313846bd3dfd69c51be82adac35558180b591aaff4f3feca4441a8b35a2e97",
+  "bytes": 462,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 462
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-124",
+  "file": "0124-art-124.txt",
+  "heading": "Article 124",
+  "sha256": "b41c04131928a73ed97ab02fcdf77abad38a302b536a4688afcb992332f7dcb4",
+  "bytes": 830,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 830
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-125",
+  "file": "0125-art-125.txt",
+  "heading": "Article 125",
+  "sha256": "ac22dd3b233c2366603054c3cd297110c0967b7c072cffecaa79a878c18f2085",
+  "bytes": 349,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 349
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-126",
+  "file": "0126-art-126.txt",
+  "heading": "Article 126",
+  "sha256": "fafd568e8980a5e87c91d7b9c6064577a67e75a8492fd7d6617965f65dba902a",
+  "bytes": 426,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 426
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-127",
+  "file": "0127-art-127.txt",
+  "heading": "Article 127",
+  "sha256": "b73a8f37a151419be443740e46399ca6c6a973c44adbaf90b7fc19326a2297fc",
+  "bytes": 296,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 296
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-128",
+  "file": "0128-art-128.txt",
+  "heading": "Article 128",
+  "sha256": "a0f822d11ea0331bd4e0db8113c138a7a3c29c2bff9c3ead404b776c6b809de8",
+  "bytes": 714,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 714
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-129",
+  "file": "0129-art-129.txt",
+  "heading": "Article 129",
+  "sha256": "908039204d00c7a0bde91894f2610ae47bd9e0d2635fdf9227edb4f8e7139dbc",
+  "bytes": 554,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 554
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-130",
+  "file": "0130-art-130.txt",
+  "heading": "Article 130",
+  "sha256": "ac9f07a044ab45d9e0e8804720232f529d10a684bb63eb1a76c99ff8102c51ab",
+  "bytes": 500,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 500
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-131",
+  "file": "0131-art-131.txt",
+  "heading": "Article 131",
+  "sha256": "2d9b66fbf83b8db232403a105cde68038b52bace35b9775ba2de3c6bc692a17e",
+  "bytes": 777,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 777
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-132",
+  "file": "0132-art-132.txt",
+  "heading": "Article 132",
+  "sha256": "78ea70178ad8ee2abbc113e414f35a64eaba86dcd18458b5c2c0b0810ce93ee3",
+  "bytes": 378,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 378
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-133",
+  "file": "0133-art-133.txt",
+  "heading": "Article 133",
+  "sha256": "d54ee47901c344db47c8d2631f4ab10f56e173ecd1cda4f130db7fd4f2e52dcc",
+  "bytes": 342,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 342
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-134",
+  "file": "0134-art-134.txt",
+  "heading": "Article 134",
+  "sha256": "ecdc0bbed3bcb9dee005e2f4ce567cb6f4b8d07279cdc45917cb292e0072f566",
+  "bytes": 471,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 471
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-135",
+  "file": "0135-art-135.txt",
+  "heading": "Article 135",
+  "sha256": "10f9863dddbe60a518fd2ca0be3fcda9086ea77c1929c3a1a44dd5a3aebce15a",
+  "bytes": 942,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 942
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-136",
+  "file": "0136-art-136.txt",
+  "heading": "Article 136",
+  "sha256": "da2797ffcbaa4fe1d27b2db16c8c51fb924ef156c6b4f7fd29c8d7ecd81529ad",
+  "bytes": 349,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 349
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-137",
+  "file": "0137-art-137.txt",
+  "heading": "Article 137",
+  "sha256": "2331dbcc78306359a6e8583ac9983f1ac5600540beef2ffc1216ddc9835d87e0",
+  "bytes": 376,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 376
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-138",
+  "file": "0138-art-138.txt",
+  "heading": "Article 138",
+  "sha256": "d5b3b9b39f8cfdd37ac5833ae7d0671134d10da1f915887f2ad53892bc485a7f",
+  "bytes": 419,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 419
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-139",
+  "file": "0139-art-139.txt",
+  "heading": "Article 139",
+  "sha256": "66bafbc243ad3f44d6902386ec58dd3c36716a906089c7a232941a17bc732b89",
+  "bytes": 901,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 901
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-140",
+  "file": "0140-art-140.txt",
+  "heading": "Article 140",
+  "sha256": "1e547617e34ffa91fe02dd64dd5d350186a1356d81ad0bce96cd67082bff0980",
+  "bytes": 306,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 306
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-141",
+  "file": "0141-art-141.txt",
+  "heading": "Article 141",
+  "sha256": "feb24a9c6f019a4d1d675df077ef0007abfac8dba39e13b07471d78fef3a23a6",
+  "bytes": 194,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 194
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-142",
+  "file": "0142-art-142.txt",
+  "heading": "Article 142",
+  "sha256": "1f61eed47b5e333c4ee1cfece102118c91c9736a584f9781c01385d302459d16",
+  "bytes": 437,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 437
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-143",
+  "file": "0143-art-143.txt",
+  "heading": "Article 143",
+  "sha256": "e1d88fb3592c86f709a7707dea1be57bbdaa673af0f6116c0607de4b8a6a85b9",
+  "bytes": 342,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 342
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-144",
+  "file": "0144-art-144.txt",
+  "heading": "Article 144",
+  "sha256": "91a67534bd92c750da6eac6c1485da08c45c09cd0bed722b114b45093c0e9a9a",
+  "bytes": 447,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 447
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-145",
+  "file": "0145-art-145.txt",
+  "heading": "Article 145",
+  "sha256": "ede3a4af5a74f3dbf7b853b2fdb8bba8af3da1bd9e0a4642dbcf1015ee19199d",
+  "bytes": 611,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 611
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-146",
+  "file": "0146-art-146.txt",
+  "heading": "Article 146",
+  "sha256": "63431725ea247a8e58c911fc67c4f882c6c49d753c0fa01c8868347067198b25",
+  "bytes": 570,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 570
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-147",
+  "file": "0147-art-147.txt",
+  "heading": "Article 147",
+  "sha256": "23ae1c05116ccce405a52d08128cad4cdd89c601c4d2aa0e88c4751d0d628e63",
+  "bytes": 448,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 448
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-148",
+  "file": "0148-art-148.txt",
+  "heading": "Article 148",
+  "sha256": "073c1401afde08f028f4bd907d0e7bb4ad03c0217a948ee6bcdbc0f04292ef66",
+  "bytes": 868,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 868
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-149",
+  "file": "0149-art-149.txt",
+  "heading": "Article 149",
+  "sha256": "9d1d23caf4246d76b07f23685897de1cc592b53ca589b628fb7af4c968b1fcd7",
+  "bytes": 371,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 371
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-150",
+  "file": "0150-art-150.txt",
+  "heading": "Article 150",
+  "sha256": "703200358d186ab2b16079e56a8f0fc690a1e59dd671615a69006d87bfc7f581",
+  "bytes": 729,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 729
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-151",
+  "file": "0151-art-151.txt",
+  "heading": "Article 151",
+  "sha256": "e519a99c0ab1a25a5bfb1d38bb823c1caae91c86d40c22d9ff64b5ccd10d57bf",
+  "bytes": 590,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 590
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-152",
+  "file": "0152-art-152.txt",
+  "heading": "Article 152",
+  "sha256": "bb70f74a187fca87b0763dfa30fa3b51b16cff3865cb05bae0d446a20920ca92",
+  "bytes": 328,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 328
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-153",
+  "file": "0153-art-153.txt",
+  "heading": "Article 153",
+  "sha256": "fb32a5325e0c526e7d705feb471b4fc41afe450f02dce6d8488d561bc9f45499",
+  "bytes": 1356,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1356
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-154",
+  "file": "0154-art-154.txt",
+  "heading": "Article 154",
+  "sha256": "a866eeb0c7d1d422c1c649dab68317db4dc99242ce1cf798267b71d5aa5f209c",
+  "bytes": 819,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 819
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-155",
+  "file": "0155-art-155.txt",
+  "heading": "Article 155",
+  "sha256": "c55131a06637efb6d1f5c0424b29dfaf95b7b93fe3cfc6245cb62e8bf7510f16",
+  "bytes": 779,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 779
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-156",
+  "file": "0156-art-156.txt",
+  "heading": "Article 156",
+  "sha256": "5ba1146b80440df3aacbf0d9a730716b99aa02c17bc54140ab1c9d55fd557c50",
+  "bytes": 589,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 589
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-157",
+  "file": "0157-art-157.txt",
+  "heading": "Article 157",
+  "sha256": "7cb483ccb67433779e2a5f79a4b66fc3cd36985f391e29759698f1e79d4bce46",
+  "bytes": 636,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 636
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-158",
+  "file": "0158-art-158.txt",
+  "heading": "Article 158",
+  "sha256": "d953ef996d3dab9008b0f5d6e7f0f6499192b24c965d350b95eda7331a189353",
+  "bytes": 971,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 971
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-159",
+  "file": "0159-art-159.txt",
+  "heading": "Article 159",
+  "sha256": "c7dd5fce6062ef217eda1a1d5ee23f907fb678c31dfc39c383eb4441cc2152ff",
+  "bytes": 438,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 438
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-160",
+  "file": "0160-art-160.txt",
+  "heading": "Article 160",
+  "sha256": "0e3dbb3eaff9a475a7c0258eb66dc2d05443b6e42bf026055290b69b48e89012",
+  "bytes": 870,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 870
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-161",
+  "file": "0161-art-161.txt",
+  "heading": "Article 161",
+  "sha256": "77fecfe182e718f988d89a71d19ad15002096852e09952c0155efeea97460939",
+  "bytes": 333,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 333
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-162",
+  "file": "0162-art-162.txt",
+  "heading": "Article 162",
+  "sha256": "537ac5b576274b83c968e702b9a322f520c869f67bed3401444bdbaf20fb40c5",
+  "bytes": 280,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 280
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-163",
+  "file": "0163-art-163.txt",
+  "heading": "Article 163",
+  "sha256": "675722c83c3e7bb7e176dab597da46de1f7d6c3c4a19114c981cbfea86f860cc",
+  "bytes": 709,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 709
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-164",
+  "file": "0164-art-164.txt",
+  "heading": "Article 164",
+  "sha256": "d28dda2b9121e2f3e4652f39f1d4a2f84ee4f188c88d36a4f3c76f21153cf46d",
+  "bytes": 392,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 392
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-165",
+  "file": "0165-art-165.txt",
+  "heading": "Article 165",
+  "sha256": "fff5763cd0dc25061fe943bb517fe6bb7808cb42d0766ac4590d065f34d57450",
+  "bytes": 498,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 498
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-166",
+  "file": "0166-art-166.txt",
+  "heading": "Article 166",
+  "sha256": "a51ca30a5d5bffd7ca22390812c4ac0efaf44457f64c4a41f23bfd42fc13dbd8",
+  "bytes": 1805,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1805
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-167",
+  "file": "0167-art-167.txt",
+  "heading": "Article 167",
+  "sha256": "96e2d497a362f24c797263934d1996c3aa9929faf50cc3a4d631ecdf149c7164",
+  "bytes": 377,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 377
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-168",
+  "file": "0168-art-168.txt",
+  "heading": "Article 168",
+  "sha256": "0adc9a165c61f6c78bbce90f1150eaac0fc4986e0083ee86d3b2e57634039d08",
+  "bytes": 448,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 448
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-169",
+  "file": "0169-art-169.txt",
+  "heading": "Article 169",
+  "sha256": "f419f336493680f95d2503f8e1c5163bb6411ab9503290899c06a7caa2a32d2b",
+  "bytes": 541,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 541
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-170",
+  "file": "0170-art-170.txt",
+  "heading": "Article 170",
+  "sha256": "aeeb5960796af821493b57d8e1e070eb75728eca845e4fd346721c4eb2357a89",
+  "bytes": 381,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 381
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-171",
+  "file": "0171-art-171.txt",
+  "heading": "Article 171",
+  "sha256": "99dd6562a4c4c44d74363d706c77819429780916e61560fb410f12617a8f7b77",
+  "bytes": 1437,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1437
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-172",
+  "file": "0172-art-172.txt",
+  "heading": "Article 172",
+  "sha256": "e726cb8907f96c582eab23e8b9351b8f6e17428d7d904952e625610337ad96d2",
+  "bytes": 972,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 972
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-173",
+  "file": "0173-art-173.txt",
+  "heading": "Article 173",
+  "sha256": "a4ecca6cbe2216bd7e252df85fe86512a694f87f14ca0307a421d43ea16067a9",
+  "bytes": 752,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 752
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-174",
+  "file": "0174-art-174.txt",
+  "heading": "Article 174",
+  "sha256": "8a1318bbff70b8822a7cfc56a66a47594e4642368ab500c931e5db836e4405ee",
+  "bytes": 656,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 656
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-175",
+  "file": "0175-art-175.txt",
+  "heading": "Article 175",
+  "sha256": "0fea8acb42fecb41f63503281528b264898a2be1019dd291b458232412766647",
+  "bytes": 320,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 320
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-176",
+  "file": "0176-art-176.txt",
+  "heading": "Article 176",
+  "sha256": "fbfb78d582411757e704a785e23360ba96c45ea0016295af7f07294d7f91ce62",
+  "bytes": 715,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 715
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-177",
+  "file": "0177-art-177.txt",
+  "heading": "Article 177",
+  "sha256": "6f9687122a9ceb3bf57d7a87b62303daa55e93d3cc414080604a01bde9ab1627",
+  "bytes": 303,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 303
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-178",
+  "file": "0178-art-178.txt",
+  "heading": "Article 178",
+  "sha256": "9fc5ea29304c6805cfc4af65baf7f2afcd637acba0257265cec1f61e9740a911",
+  "bytes": 432,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 432
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-179",
+  "file": "0179-art-179.txt",
+  "heading": "Article 179",
+  "sha256": "d38589dd77f68214d827058ed6c0ca38dd7d9717087b4a676c8d533d0fd87d9d",
+  "bytes": 317,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 317
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-180",
+  "file": "0180-art-180.txt",
+  "heading": "Article 180",
+  "sha256": "ff94493a6d7ce89147d606dcbfc1deabeafba59497fff71083168ee7c562f24a",
+  "bytes": 751,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 751
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-181",
+  "file": "0181-art-181.txt",
+  "heading": "Article 181",
+  "sha256": "c60d839a83640bb21165a63eb211f016fe0715736b38be0b5887fc7eb1beba73",
+  "bytes": 417,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 417
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-182",
+  "file": "0182-art-182.txt",
+  "heading": "Article 182",
+  "sha256": "e8ddbdbf19c1257d4b4c2e53010fbb35b179d91a54ece0e92c4279249a636684",
+  "bytes": 487,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 487
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-183",
+  "file": "0183-art-183.txt",
+  "heading": "Article 183",
+  "sha256": "04022ab967fdcde97431b92e2c5b1a41f95963f3140cc9440248317cd315eac3",
+  "bytes": 727,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 727
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-184",
+  "file": "0184-art-184.txt",
+  "heading": "Article 184",
+  "sha256": "99662facaba885de9d6cb7dd5825bd0c83dd968104c94311d3fee13bbc0f2c1c",
+  "bytes": 282,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 282
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-185",
+  "file": "0185-art-185.txt",
+  "heading": "Article 185",
+  "sha256": "01fd8480fd91a7428c652f074b76b38de5cb9640fc04c60f292a645ee2197cb7",
+  "bytes": 522,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 522
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-186",
+  "file": "0186-art-186.txt",
+  "heading": "Article 186",
+  "sha256": "1e3f99ec22e697f48e59e6d4e963fad93aa09bed77677b02672fb1ef393e6767",
+  "bytes": 2236,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2236
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-187",
+  "file": "0187-art-187.txt",
+  "heading": "Article 187",
+  "sha256": "fa8ec404223003845b48ed2804de6eeadd17d21623ef24e36a57033f962504a2",
+  "bytes": 1135,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1135
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-188",
+  "file": "0188-art-188.txt",
+  "heading": "Article 188",
+  "sha256": "859f99839755152969d736893caebe2d785dafc7b480cfc4b0587ebeaea1eb8f",
+  "bytes": 1175,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1175
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-189",
+  "file": "0189-art-189.txt",
+  "heading": "Article 189",
+  "sha256": "9e4f7a7071cde508263951af2baa073054c9a860c5de3f3bbe4f90482e140dcb",
+  "bytes": 1269,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1269
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-190",
+  "file": "0190-art-190.txt",
+  "heading": "Article 190",
+  "sha256": "3d6a5d7cf8ec705a90b8e2918fa4c56b6de3c7b54b5c41bad9e8b2e7a05d60b1",
+  "bytes": 1016,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1016
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-191",
+  "file": "0191-art-191.txt",
+  "heading": "Article 191",
+  "sha256": "e730dcd136fd90022c7a39e3503f2efbf9510a6ab3cefb1316a5c583602fd33b",
+  "bytes": 446,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 446
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-192",
+  "file": "0192-art-192.txt",
+  "heading": "Article 192",
+  "sha256": "c6d68efbca6469473d70e8fb107a6dc33c58d0b4909966fee9ebd3c86de8a6f0",
+  "bytes": 394,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 394
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-193",
+  "file": "0193-art-193.txt",
+  "heading": "Article 193",
+  "sha256": "7ae513b1d52745309a4640a71ac75970c82a9a186b3e4b0fe9823d6581b1cd4e",
+  "bytes": 531,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 531
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-194",
+  "file": "0194-art-194.txt",
+  "heading": "Article 194",
+  "sha256": "507b45ae5bbc0d96d52f5828091f56f9dba1a8494c3dce1ebb4bb3b647f625c7",
+  "bytes": 298,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 298
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-195",
+  "file": "0195-art-195.txt",
+  "heading": "Article 195",
+  "sha256": "79da883f66172c6822139a4d913848e1914b7454b96e1b73659804c6e1d0a349",
+  "bytes": 1570,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1570
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-196",
+  "file": "0196-art-196.txt",
+  "heading": "Article 196",
+  "sha256": "3536fa7a18e5d29b34459b635cd58f5710cf02ef458a3cd97ffb28c44a6e249b",
+  "bytes": 957,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 957
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-197",
+  "file": "0197-art-197.txt",
+  "heading": "Article 197",
+  "sha256": "6fd7354e580527a91ced9b8a8cde92616b580c81f735278c344688202914845b",
+  "bytes": 285,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 285
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-198",
+  "file": "0198-art-198.txt",
+  "heading": "Article 198",
+  "sha256": "3f894683ca3043d595b4b9b7c492212d06ad4a91b629d29bb48ff45505d5b662",
+  "bytes": 872,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 872
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-199",
+  "file": "0199-art-199.txt",
+  "heading": "Article 199",
+  "sha256": "6597efd4d233bf7c4f1992c2e24341d10ae8eb53225c29e76fd24a3c88979ef4",
+  "bytes": 553,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 553
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-200",
+  "file": "0200-art-200.txt",
+  "heading": "Article 200",
+  "sha256": "9515dbb61908f3f87e69a304d289ffd3383056a90966d69cec87661bfdb00352",
+  "bytes": 252,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 252
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-201",
+  "file": "0201-art-201.txt",
+  "heading": "Article 201",
+  "sha256": "eadbaf297bcaec9a529ce4b6aeaf3784af9d674d88234584929d617e1df7deb0",
+  "bytes": 698,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 698
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-202",
+  "file": "0202-art-202.txt",
+  "heading": "Article 202",
+  "sha256": "463854059f575651f472042f888c336addcf9709197cccd0d1c2a5348c8e603c",
+  "bytes": 1270,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1270
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-203",
+  "file": "0203-art-203.txt",
+  "heading": "Article 203",
+  "sha256": "b5bfd266325d172f96cf9ead5d14b082c05f6d89f09e5c8ea1029f073fb5943c",
+  "bytes": 515,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 515
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-204",
+  "file": "0204-art-204.txt",
+  "heading": "Article 204",
+  "sha256": "b61eff68dfb258e7c0860ae53840def095d02579178bd46ee2a08f665f64633a",
+  "bytes": 223,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 223
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-205",
+  "file": "0205-art-205.txt",
+  "heading": "Article 205",
+  "sha256": "666fb9bcc3944e4c5caca6e01e841bf93f2837525c4ba007dc74390f00462277",
+  "bytes": 273,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 273
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-206",
+  "file": "0206-art-206.txt",
+  "heading": "Article 206",
+  "sha256": "8e3b1509940772518feb179b659c79f1cd713ba5125e7af7abf35159766604b1",
+  "bytes": 365,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 365
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-207",
+  "file": "0207-art-207.txt",
+  "heading": "Article 207",
+  "sha256": "8d950013c9f079a517b4e674e354b4b618462356a9c643ee5e91c4ac88df2a3c",
+  "bytes": 211,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 211
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-208",
+  "file": "0208-art-208.txt",
+  "heading": "Article 208",
+  "sha256": "090accf3b00061aafe4a66b777208bf123bf5d90a5260193ae5d3478e3a1dea7",
+  "bytes": 394,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 394
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-209",
+  "file": "0209-art-209.txt",
+  "heading": "Article 209",
+  "sha256": "88356871a60cce2bd4161634952bd6443fc99d62800e5ca15a5ea1a9cd306f11",
+  "bytes": 869,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 869
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-210",
+  "file": "0210-art-210.txt",
+  "heading": "Article 210",
+  "sha256": "55b78bab6c0dd96f694e05eedf5477dd52d04872fe0787e429bc7cf2e8fbdc76",
+  "bytes": 1677,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1677
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-211",
+  "file": "0211-art-211.txt",
+  "heading": "Article 211",
+  "sha256": "0774e7a2d8dba439d139b88f4b9d79c86c0a1c9a9839f0d15d9ff1ecaf9fe87c",
+  "bytes": 229,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 229
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-212",
+  "file": "0212-art-212.txt",
+  "heading": "Article 212",
+  "sha256": "59b63473598c93b6332e431dac9f136f4eefbeb74ffe2844b0c38fb961242684",
+  "bytes": 294,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 294
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-213",
+  "file": "0213-art-213.txt",
+  "heading": "Article 213",
+  "sha256": "85fa940a9ad35501c3c44dbddac539a50fbee873d1e4160df0c5d7a9ba964b46",
+  "bytes": 1275,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1275
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-214",
+  "file": "0214-art-214.txt",
+  "heading": "Article 214",
+  "sha256": "618b90dcdd93c2f83843295a136b3185d772627fa29f9600f5633c970837b387",
+  "bytes": 406,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 406
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-215",
+  "file": "0215-art-215.txt",
+  "heading": "Article 215",
+  "sha256": "45dc0d98f27ea2b920ddf1aa36ed2f99bfc411d3112cbeb6f823f6ed63ad097a",
+  "bytes": 369,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 369
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-216",
+  "file": "0216-art-216.txt",
+  "heading": "Article 216",
+  "sha256": "365dff646a5a3a6ac95066609e2800fc0871b843d2b0f76d64cffb4e723ed749",
+  "bytes": 745,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 745
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-217",
+  "file": "0217-art-217.txt",
+  "heading": "Article 217",
+  "sha256": "0ac421513bf26b5097b1ba808bc4418326f477bb894e624981481eb8f5d197fa",
+  "bytes": 1713,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1713
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-218",
+  "file": "0218-art-218.txt",
+  "heading": "Article 218",
+  "sha256": "b1fc175fe6458ac6dd2f4355c8cbd3bffd888190b010f1012068fcac6119e77c",
+  "bytes": 479,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 479
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-219",
+  "file": "0219-art-219.txt",
+  "heading": "Article 219",
+  "sha256": "d5e12e8616562e6aa9070998f8dbeb6feb516957df127b81a032004c0d3c2f94",
+  "bytes": 389,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 389
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-220",
+  "file": "0220-art-220.txt",
+  "heading": "Article 220",
+  "sha256": "7e07f8e487d9e8b9f131460961f24fd316812f2248104169e5ee157e5fcb68b1",
+  "bytes": 734,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 734
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-221",
+  "file": "0221-art-221.txt",
+  "heading": "Article 221",
+  "sha256": "bd1d67a321a555f64ab96fd5b0c462d76f8df400c0de72cc0277f35c9092dfd0",
+  "bytes": 614,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 614
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-222",
+  "file": "0222-art-222.txt",
+  "heading": "Article 222",
+  "sha256": "642dad635fc634027b8cb34910a20cce61c71c882f6fd35cb8f317ff01f320b0",
+  "bytes": 401,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 401
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-223",
+  "file": "0223-art-223.txt",
+  "heading": "Article 223",
+  "sha256": "fd2118600a10f57209688b19d9af2eae8b6f76d01d160ec00ec3be419b4dac81",
+  "bytes": 636,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 636
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-224",
+  "file": "0224-art-224.txt",
+  "heading": "Article 224",
+  "sha256": "ee01757a61c6340da6c49b016fead8117b3c6e311f8d4d5dc47cd0fb773fac47",
+  "bytes": 361,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 361
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-225",
+  "file": "0225-art-225.txt",
+  "heading": "Article 225",
+  "sha256": "c7e90e4b1ffd070a77ab6a67200956e8f068eb9c8610878c9cf58dc5a4a07d8f",
+  "bytes": 473,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 473
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-226",
+  "file": "0226-art-226.txt",
+  "heading": "Article 226",
+  "sha256": "72b2805cd80d83e575287807f76ea21db8628a63f88ab95edb0edca6a30a53cf",
+  "bytes": 714,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 714
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-227",
+  "file": "0227-art-227.txt",
+  "heading": "Article 227",
+  "sha256": "508157ca81e0f9db18d376ae7260b3c6c0284dc4ab98bff68bdb1241a07d8280",
+  "bytes": 342,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 342
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-228",
+  "file": "0228-art-228.txt",
+  "heading": "Article 228",
+  "sha256": "131f41c273f7695a38638763063eafa5cfab8d35372bcbc109247a05a51c6b85",
+  "bytes": 414,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 414
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-229",
+  "file": "0229-art-229.txt",
+  "heading": "Article 229",
+  "sha256": "ad5573dd80b183dd01c1963bff8831c34f7f6cce98b2952d2e8a1d6383a7eb73",
+  "bytes": 702,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 702
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-230",
+  "file": "0230-art-230.txt",
+  "heading": "Article 230",
+  "sha256": "c4030b1c1dfe268a8048ad8cd4516add25cea0cd97d6261dcf61f85b13508f6b",
+  "bytes": 289,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 289
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-231",
+  "file": "0231-art-231.txt",
+  "heading": "Article 231",
+  "sha256": "34a90543c486e8db25855b6188a8fe377c1d17822d6e4ce8c03470f5ef60ce11",
+  "bytes": 463,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 463
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-232",
+  "file": "0232-art-232.txt",
+  "heading": "Article 232",
+  "sha256": "4edf798ddf44edcaf67eeb4a5e82bd6e3755908f2127223ac58878fdf76d47c0",
+  "bytes": 411,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 411
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-233",
+  "file": "0233-art-233.txt",
+  "heading": "Article 233",
+  "sha256": "26551b6c8dec333e575b79fa3bf6b651474af4827da92df08d6a4eec73572896",
+  "bytes": 590,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 590
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-234",
+  "file": "0234-art-234.txt",
+  "heading": "Article 234",
+  "sha256": "8c4f657552b98eb5ea8ce1f45353ff2d5445cab9f8a0b9f603b4a3739533efd0",
+  "bytes": 314,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 314
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-235",
+  "file": "0235-art-235.txt",
+  "heading": "Article 235",
+  "sha256": "d699bb15b04f320dad9d486dc38320c295fb5bd049750b65ca94ebb186ada2dc",
+  "bytes": 940,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 940
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-236",
+  "file": "0236-art-236.txt",
+  "heading": "Article 236",
+  "sha256": "e068eedee86026cf8127bf248e7db006fd2f007d4deb35e8d5ae7e9e7813fccc",
+  "bytes": 382,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 382
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-237",
+  "file": "0237-art-237.txt",
+  "heading": "Article 237",
+  "sha256": "a0611cb7e81fe7058fb78877d79230f73996dd9b55a60bcebdf6cc92082fe691",
+  "bytes": 430,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 430
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-238",
+  "file": "0238-art-238.txt",
+  "heading": "Article 238",
+  "sha256": "f44d707bc208f633fbdd076329c2611f81fe9dd591836e7428f6c1354acff978",
+  "bytes": 735,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 735
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-239",
+  "file": "0239-art-239.txt",
+  "heading": "Article 239",
+  "sha256": "76993b58dd72ffc323d62b36216c75e0a0909ff16cac65418a6c50f0302feec1",
+  "bytes": 451,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 451
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-240",
+  "file": "0240-art-240.txt",
+  "heading": "Article 240",
+  "sha256": "58b18df0527d32ace6d20f759291c65be618eb2d0cea16eda96d8c6251009d0e",
+  "bytes": 306,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 306
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-241",
+  "file": "0241-art-241.txt",
+  "heading": "Article 241",
+  "sha256": "852df47aee9dd77fa47df7a83cc09a4669a2e4bff1b55c7cf343a8a32521db52",
+  "bytes": 354,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 354
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-242",
+  "file": "0242-art-242.txt",
+  "heading": "Article 242",
+  "sha256": "f92d6082c816ed54992294d5b34ddaa629ce9c0bc39441a3716e7d613e43b40a",
+  "bytes": 304,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 304
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-243",
+  "file": "0243-art-243.txt",
+  "heading": "Article 243",
+  "sha256": "ab29ab097b51f138c81563e1e0789e9f86dc3df2c7feddd7acc6395aa27bdf62",
+  "bytes": 350,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 350
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-244",
+  "file": "0244-art-244.txt",
+  "heading": "Article 244",
+  "sha256": "47f4fe640ffdda5cfff014485d8bf136b6f15a32ef14e94fe0cebd2f3c82b141",
+  "bytes": 288,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 288
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-245",
+  "file": "0245-art-245.txt",
+  "heading": "Article 245",
+  "sha256": "9fc7ccb0765cc15ed1486c35ec4a15c0725a988127e2ddeffdd300a15326eeaa",
+  "bytes": 910,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 910
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-246",
+  "file": "0246-art-246.txt",
+  "heading": "Article 246",
+  "sha256": "d11dd4cf501fb78629aeb8e0e3ead2b53ec7d6f473b3eab51df6bd41e4baef12",
+  "bytes": 268,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 268
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-247",
+  "file": "0247-art-247.txt",
+  "heading": "Article 247",
+  "sha256": "8e3b9b5afe940da30729e8bb309dd1b7f6521f86d1c1162d9059cc59f9fd0d7c",
+  "bytes": 899,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 899
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-248",
+  "file": "0248-art-248.txt",
+  "heading": "Article 248",
+  "sha256": "1bafbcaf644b856e601a2fd6c1454608b524488c707eddf2528eb06f64c0a52f",
+  "bytes": 1108,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1108
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-249",
+  "file": "0249-art-249.txt",
+  "heading": "Article 249",
+  "sha256": "55131f695b2c2f42dacbb31008c0ea8b1c019f9486fda41fbcfa197e3034f2cf",
+  "bytes": 272,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 272
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-250",
+  "file": "0250-art-250.txt",
+  "heading": "Article 250",
+  "sha256": "c713e8ac695eada885719390efee59ea274cead499a68f50b1ab0a1819522425",
+  "bytes": 531,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 531
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-251",
+  "file": "0251-art-251.txt",
+  "heading": "Article 251",
+  "sha256": "e35e9e7f52a36f7df7f9473bab81ff10f5321441a08a6453ad4cdcb81e065f85",
+  "bytes": 760,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 760
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-252",
+  "file": "0252-art-252.txt",
+  "heading": "Article 252",
+  "sha256": "5687c7f2a66c932b387a8bf303ec7bad34110098cd80663044d69947feb06406",
+  "bytes": 717,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 717
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-253",
+  "file": "0253-art-253.txt",
+  "heading": "Article 253",
+  "sha256": "59ac6af67ef8e2bd44ec02ce7d6ca9b80ebb9ef9809a70033f9a4f0c1ff18421",
+  "bytes": 405,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 405
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-254",
+  "file": "0254-art-254.txt",
+  "heading": "Article 254",
+  "sha256": "44ee44e243386da8f4f6bbbb3229042a7bb1a0af3273200d901c1a8014f42239",
+  "bytes": 439,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 439
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-255",
+  "file": "0255-art-255.txt",
+  "heading": "Article 255",
+  "sha256": "a9689b8aaeadf605d348c8bb0a78b5afe34c44edd3752f621a1ccfd16c0bad1f",
+  "bytes": 538,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 538
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-256",
+  "file": "0256-art-256.txt",
+  "heading": "Article 256",
+  "sha256": "fb88680c0ecf6bac854e018e086e26b72fae4606bcdf66e0ce86e65fcb79cf9e",
+  "bytes": 422,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 422
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-257",
+  "file": "0257-art-257.txt",
+  "heading": "Article 257",
+  "sha256": "40bf80849269810e61d658aae8ec637f0bd0ddd9d00c7221218100b3f46d64a2",
+  "bytes": 200,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 200
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-258",
+  "file": "0258-art-258.txt",
+  "heading": "Article 258",
+  "sha256": "49703fdc15865bff6611afff600fa1af955771876c4fc6c32927f81361703fe3",
+  "bytes": 685,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 685
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-259",
+  "file": "0259-art-259.txt",
+  "heading": "Article 259",
+  "sha256": "29b76a28bf1a632565c796af49cfacb3083a485d360d6693c8140781b934b208",
+  "bytes": 510,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 510
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-260",
+  "file": "0260-art-260.txt",
+  "heading": "Article 260",
+  "sha256": "8e380a964fd17ed71f2a6e4567fbcc9e1345527cbcf32b303e78b993cb6255a5",
+  "bytes": 482,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 482
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-261",
+  "file": "0261-art-261.txt",
+  "heading": "Article 261",
+  "sha256": "1b151688ef85aaf1b730a66bd5e52c34ed98699659afe4c1e514835b2e50a83c",
+  "bytes": 315,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 315
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-262",
+  "file": "0262-art-262.txt",
+  "heading": "Article 262",
+  "sha256": "720ebd84b6f8b2c4e9170a877493148ace54d86ead28bc788a67d95c58baf861",
+  "bytes": 345,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 345
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-263",
+  "file": "0263-art-263.txt",
+  "heading": "Article 263",
+  "sha256": "b1cb25efe629a811ea3becebaa282423e38048201ec2d25205a14ace7450a93f",
+  "bytes": 2177,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2177
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-264",
+  "file": "0264-art-264.txt",
+  "heading": "Article 264",
+  "sha256": "074ea26bac8abd0d2924a6e0077f4cf570cef11950c5f177e1cbd2eb1c5be7f9",
+  "bytes": 392,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 392
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-265",
+  "file": "0265-art-265.txt",
+  "heading": "Article 265",
+  "sha256": "75944dbdbf24b5177c041b7447ba3744f0db0da8612984f67d0b01f88a551541",
+  "bytes": 1019,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1019
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-266",
+  "file": "0266-art-266.txt",
+  "heading": "Article 266",
+  "sha256": "18f6dbef3e876f7e63e110e86667a560be9671853a9404d0f991f220cbca5a03",
+  "bytes": 691,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 691
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-267",
+  "file": "0267-art-267.txt",
+  "heading": "Article 267",
+  "sha256": "88ae5a12e068648d3dff89d261caf791695cdcb72f95c477f16b09af4ab15454",
+  "bytes": 484,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 484
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-268",
+  "file": "0268-art-268.txt",
+  "heading": "Article 268",
+  "sha256": "49a18f6899a6c2b8d24bdfaeb0597c1cfe91b1972622f9b6a8d421d5ab5940d8",
+  "bytes": 716,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 716
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-269",
+  "file": "0269-art-269.txt",
+  "heading": "Article 269",
+  "sha256": "c216a2027c18173349716ee519a3835ef926409b37513b720631302448260ecb",
+  "bytes": 345,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 345
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-270",
+  "file": "0270-art-270.txt",
+  "heading": "Article 270",
+  "sha256": "25256caad6cff1d361d9af219496a2654e1507f22c2a5be0dda4ed93cf6e7374",
+  "bytes": 433,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 433
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-271",
+  "file": "0271-art-271.txt",
+  "heading": "Article 271",
+  "sha256": "5a6e8c6cfd1935c101969ff9b0c549fbcf25d4eb055bbf24850e0b110af71b6f",
+  "bytes": 540,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 540
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-272",
+  "file": "0272-art-272.txt",
+  "heading": "Article 272",
+  "sha256": "fc1bfbda77710445295daa2046662afb9ba265fcea3b47099035c3d800c875ed",
+  "bytes": 361,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 361
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-273",
+  "file": "0273-art-273.txt",
+  "heading": "Article 273",
+  "sha256": "9fd0abdaa87b172b232a46ba39ec2a80ef1e9eb5c41c430d914f04ae09fe177d",
+  "bytes": 375,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 375
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-274",
+  "file": "0274-art-274.txt",
+  "heading": "Article 274",
+  "sha256": "7f9157465bcfc8666ec84d7bc08bd5678bd0f584ebeb49f126b21590dcd8de6b",
+  "bytes": 354,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 354
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-275",
+  "file": "0275-art-275.txt",
+  "heading": "Article 275",
+  "sha256": "a15301f1200f2682f8fed32e8388885cde06b2131b66d116ce8c4330e2dc593f",
+  "bytes": 690,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 690
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-276",
+  "file": "0276-art-276.txt",
+  "heading": "Article 276",
+  "sha256": "68c2672f032c6b392ce0db252a64c45d8f8f7c94cda1c5c9be13502c13aa8e4f",
+  "bytes": 703,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 703
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-277",
+  "file": "0277-art-277.txt",
+  "heading": "Article 277",
+  "sha256": "89d8bd3ce8b6a62f25263766b2ada4c5420253fa2dd8b0a7440da48d45dfe0ac",
+  "bytes": 645,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 645
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-278",
+  "file": "0278-art-278.txt",
+  "heading": "Article 278",
+  "sha256": "ee20759c9fc5364107a8d03b025a071db2a32b01468ad6705ef845ebf43ac9cb",
+  "bytes": 1731,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1731
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-279",
+  "file": "0279-art-279.txt",
+  "heading": "Article 279",
+  "sha256": "7c5be2d26ee97cba11235aa2efa7e502cb10f3ab6f0de7a7033be7ef1981bf73",
+  "bytes": 294,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 294
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-280",
+  "file": "0280-art-280.txt",
+  "heading": "Article 280",
+  "sha256": "0746ba7f0dab89f5b9027d5984a2b5e766c58ccbc79497744203d4b6a86c1bf9",
+  "bytes": 830,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 830
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-281",
+  "file": "0281-art-281.txt",
+  "heading": "Article 281",
+  "sha256": "7de0d93b15a8f1cbaa95efca563039a4a1b8b9992ac610f92591c29b079ff41b",
+  "bytes": 416,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 416
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-282",
+  "file": "0282-art-282.txt",
+  "heading": "Article 282",
+  "sha256": "731a15d225aa37576065beed9da3006366f6e60fcdb6322b30d318a598731a37",
+  "bytes": 815,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 815
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-283",
+  "file": "0283-art-283.txt",
+  "heading": "Article 283",
+  "sha256": "f473f9898945e7bce22aa1a8ffdabcdbf9d629e88d9feada92c06c1fe9f79383",
+  "bytes": 192,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 192
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-284",
+  "file": "0284-art-284.txt",
+  "heading": "Article 284",
+  "sha256": "2c81a5b45ecf82f5c1f25dc34b0970d0dbc251cd4e6546c592ad3d9ffb3df52f",
+  "bytes": 272,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 272
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-285",
+  "file": "0285-art-285.txt",
+  "heading": "Article 285",
+  "sha256": "e41b67ec384b1a60192ed2e9ce5a215bd46f7552523bbb3bc669189c92f8b42f",
+  "bytes": 750,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 750
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-286",
+  "file": "0286-art-286.txt",
+  "heading": "Article 286",
+  "sha256": "67a1a42b46487b53c4eac2541e93d4a0c1028cc8640d72ec96d333747efb5ebb",
+  "bytes": 504,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 504
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-287",
+  "file": "0287-art-287.txt",
+  "heading": "Article 287",
+  "sha256": "305d4e11e3c4a1a25e678fbde712be19a4e958ae24d5f75d01fd6ccb350746d7",
+  "bytes": 447,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 447
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-288",
+  "file": "0288-art-288.txt",
+  "heading": "Article 288",
+  "sha256": "e405645e9a807577df5a12c79bedfbae640e6b0010eca473197ad7dc97b713f8",
+  "bytes": 796,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 796
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-289",
+  "file": "0289-art-289.txt",
+  "heading": "Article 289",
+  "sha256": "4ff19ead2f5fe963cda440875b720572eb23d1a714c2b9ffe8398959dd184e24",
+  "bytes": 608,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 608
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-290",
+  "file": "0290-art-290.txt",
+  "heading": "Article 290",
+  "sha256": "34e6cc3b63f8994512396890ec3f96c3234803bb856240f40854761e6b8acc5c",
+  "bytes": 726,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 726
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-291",
+  "file": "0291-art-291.txt",
+  "heading": "Article 291",
+  "sha256": "34e3c2e9c19fc59b21e64e5516b0526975e6f207be297260013d52049fb171b3",
+  "bytes": 276,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 276
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-292",
+  "file": "0292-art-292.txt",
+  "heading": "Article 292",
+  "sha256": "7d54ba788668baf50f2bffe4df1185b84100ba486f9931df208714d133de2998",
+  "bytes": 361,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 361
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-293",
+  "file": "0293-art-293.txt",
+  "heading": "Article 293",
+  "sha256": "3ced6bdd98954b994fc9dc71bd2d44f793f27c5e9d11a808255aa32b17fa6621",
+  "bytes": 320,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 320
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-294",
+  "file": "0294-art-294.txt",
+  "heading": "Article 294",
+  "sha256": "3585ee36fc7377ed6ddbdbeeec0c7255bf0cc4cfaf82e2d554474bc48a26aadc",
+  "bytes": 1525,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1525
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-295",
+  "file": "0295-art-295.txt",
+  "heading": "Article 295",
+  "sha256": "d4255fdbae66aa5891e36ab22217e5a9d14b7a538c0b2cd05d57105e590ea8e7",
+  "bytes": 635,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 635
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-296",
+  "file": "0296-art-296.txt",
+  "heading": "Article 296",
+  "sha256": "6fe0c685a6b502a7032673fdc9e883e32bcf3dc400aa4a4fb36c200746587eda",
+  "bytes": 464,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 464
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-297",
+  "file": "0297-art-297.txt",
+  "heading": "Article 297",
+  "sha256": "58ecafd97fdeae2568bc061f6a0bc5ce8d360f8c152c0f15176e72f6b07e05de",
+  "bytes": 391,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 391
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-298",
+  "file": "0298-art-298.txt",
+  "heading": "Article 298",
+  "sha256": "c254e5ec2f188c1c3d60cd19432c82cbbfb6f7338f878ce91ee5f9d0a4a25471",
+  "bytes": 392,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 392
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-299",
+  "file": "0299-art-299.txt",
+  "heading": "Article 299",
+  "sha256": "0f4213fa8bdb599faff64a5ebfbe85e39a2961c24cb8fd34b1f67a817f97d207",
+  "bytes": 1784,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1784
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-300",
+  "file": "0300-art-300.txt",
+  "heading": "Article 300",
+  "sha256": "b3d443ad8962fc04274e2a952cab82b2d5e4b9e54c6ea0c6c11fe0f4be7524dd",
+  "bytes": 247,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 247
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-301",
+  "file": "0301-art-301.txt",
+  "heading": "Article 301",
+  "sha256": "c5e3840710d92f75c7609db8a268fdf8a26af48cd1ca7067e6ee5cdafe136751",
+  "bytes": 1079,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1079
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-302",
+  "file": "0302-art-302.txt",
+  "heading": "Article 302",
+  "sha256": "bf9d4e448dc839d67559c7646aab22572f2e40c3d47bc4a931f93851cae20b14",
+  "bytes": 1234,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1234
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-303",
+  "file": "0303-art-303.txt",
+  "heading": "Article 303",
+  "sha256": "7015a3f00022fd8eda5f475934daa454810158293a81a91674ae855c01389731",
+  "bytes": 312,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 312
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-304",
+  "file": "0304-art-304.txt",
+  "heading": "Article 304",
+  "sha256": "0fbf4c2776477b1367d8cd5d9ed7c7c96fbf0fffc46e248c3e807036b1ccf302",
+  "bytes": 506,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 506
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-305",
+  "file": "0305-art-305.txt",
+  "heading": "Article 305",
+  "sha256": "c40449eb05e0cc09eeb2a95cfbfe833535cf9ad297370559ac0676085d407fba",
+  "bytes": 270,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 270
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-306",
+  "file": "0306-art-306.txt",
+  "heading": "Article 306",
+  "sha256": "ee298d2fa1171356c1f107a9c3db1826894bbb06567dc81f7a9f5d4184f8675b",
+  "bytes": 610,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 610
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-307",
+  "file": "0307-art-307.txt",
+  "heading": "Article 307",
+  "sha256": "2fedee7330ee85b12f298f260570a88b6f539b25d7d560fb9da21d591dc29551",
+  "bytes": 697,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 697
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-308",
+  "file": "0308-art-308.txt",
+  "heading": "Article 308",
+  "sha256": "6fe6a028e9609121bf1b3dd8bb6f8c91493a71dbef2caad6ed1e2aab9a3b6b70",
+  "bytes": 809,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 809
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-309",
+  "file": "0309-art-309.txt",
+  "heading": "Article 309",
+  "sha256": "d8877731a1feb4cde4d2725a57d89e0508404324d79b25b822f2f60cb688ea8b",
+  "bytes": 2049,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2049
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-310",
+  "file": "0310-art-310.txt",
+  "heading": "Article 310",
+  "sha256": "7c8f9e917042abe308b22b3e978593f8950f2dee8f58a6a47343070265d15091",
+  "bytes": 349,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 349
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-311",
+  "file": "0311-art-311.txt",
+  "heading": "Article 311",
+  "sha256": "0201c617836906542d0b097aa1127fdca2db443e6c49bce118a98a9cf73a5051",
+  "bytes": 403,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 403
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-312",
+  "file": "0312-art-312.txt",
+  "heading": "Article 312",
+  "sha256": "ac32f119abcad86ce42be5bf87e67c0490a2bc260ef3c6c56bde866deb548119",
+  "bytes": 580,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 580
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-313",
+  "file": "0313-art-313.txt",
+  "heading": "Article 313",
+  "sha256": "e65a66e144d68027a4c62921acaf1fe6059f05bc2ca5fec0edf0118069eeee87",
+  "bytes": 285,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 285
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-314",
+  "file": "0314-art-314.txt",
+  "heading": "Article 314",
+  "sha256": "7e1be07219877f1924c5e2d9d49b66768ed912fe4e06d9da22e301e2cc830931",
+  "bytes": 306,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 306
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-315",
+  "file": "0315-art-315.txt",
+  "heading": "Article 315",
+  "sha256": "3eceb67899dcdbaf1b5cbec7f083bade319d2ccb3a119b359a541ba64c1072ca",
+  "bytes": 3510,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 3510
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-316",
+  "file": "0316-art-316.txt",
+  "heading": "Article 316",
+  "sha256": "3f67fef57e49bdf753b3d3b0c3105618a722f79f6ee75a87d472065e0806e7cb",
+  "bytes": 1298,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1298
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-317",
+  "file": "0317-art-317.txt",
+  "heading": "Article 317",
+  "sha256": "e8b9b470386e628016aaa8fbdae7e92ffaabaca9e4e79bc646b4e3675b378c52",
+  "bytes": 550,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 550
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-318",
+  "file": "0318-art-318.txt",
+  "heading": "Article 318",
+  "sha256": "3896e61d2802dc871e957deadc52c02445b4dff0ef4c5653eecc23a4f4f49ad6",
+  "bytes": 543,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 543
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-319",
+  "file": "0319-art-319.txt",
+  "heading": "Article 319",
+  "sha256": "083dd0452a4a298ab7c13c87b51c77dea8fc7133e8eb56eb1f4ed309dac225a5",
+  "bytes": 807,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 807
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-320",
+  "file": "0320-art-320.txt",
+  "heading": "Article 320",
+  "sha256": "0acb27c05ed0b6d8c84d2600a58f9f12045133d6dc2bbb6784988035cc0bab77",
+  "bytes": 582,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 582
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-321",
+  "file": "0321-art-321.txt",
+  "heading": "Article 321",
+  "sha256": "c35e011c18c1ebdbca452d6857672e0710affe0699cef9c435e99b50a69bfd66",
+  "bytes": 2709,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2709
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-322",
+  "file": "0322-art-322.txt",
+  "heading": "Article 322",
+  "sha256": "8046d0c4b97fe267affc7e230312b1cb6ebf214d2c08381622d7babec41d4009",
+  "bytes": 623,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 623
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-323",
+  "file": "0323-art-323.txt",
+  "heading": "Article 323",
+  "sha256": "96103ece737249ddfee92181d2da6fe151cfc6c89cbb319e3cb8518a3553595e",
+  "bytes": 443,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 443
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-324",
+  "file": "0324-art-324.txt",
+  "heading": "Article 324",
+  "sha256": "ced27b8f6d2f8117d6f1ecc3519033a1d1f99a803faaa93bce29ffc7f34fcb19",
+  "bytes": 685,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 685
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-325",
+  "file": "0325-art-325.txt",
+  "heading": "Article 325",
+  "sha256": "2ba28606fa0b176e1683347b92426cc009a19c6519c80f1861fb6fba6f560992",
+  "bytes": 319,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 319
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-326",
+  "file": "0326-art-326.txt",
+  "heading": "Article 326",
+  "sha256": "f1be01e1052a83695d77590edcb26c03eb598861557036a603669e6e7c7b798d",
+  "bytes": 519,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 519
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-327",
+  "file": "0327-art-327.txt",
+  "heading": "Article 327",
+  "sha256": "fb043c539d9be0f99b540a659d1d6965677ba4346fabeec9872179c3f3e4035c",
+  "bytes": 226,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 226
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-328",
+  "file": "0328-art-328.txt",
+  "heading": "Article 328",
+  "sha256": "8b30ccc00f1cf3459a650f38f3d51da3b215468e67980cdb5de924c5105245bb",
+  "bytes": 725,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 725
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-329",
+  "file": "0329-art-329.txt",
+  "heading": "Article 329",
+  "sha256": "816d70c2e43b230db892dbdfb96a34e9468dc4092ad728f12cb881ed7cbd6097",
+  "bytes": 515,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 515
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-330",
+  "file": "0330-art-330.txt",
+  "heading": "Article 330",
+  "sha256": "fffa2bfde770a5fdb41192c484b2f2ad70404ce12d4ab2681a415c1492176dd6",
+  "bytes": 674,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 674
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-331",
+  "file": "0331-art-331.txt",
+  "heading": "Article 331",
+  "sha256": "45d841910e12da7b6a96a09863a35ad64718bb7cbfd28fcd960b6489c5440313",
+  "bytes": 520,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 520
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-332",
+  "file": "0332-art-332.txt",
+  "heading": "Article 332",
+  "sha256": "9172671052badd5540b195167e30dc713769b36032920a3b303d7c5f384458c2",
+  "bytes": 684,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 684
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-333",
+  "file": "0333-art-333.txt",
+  "heading": "Article 333",
+  "sha256": "e838365e060d9ccc6210f4c5ede8977a18382e2f1ae5182ff8c6c0c31648976b",
+  "bytes": 583,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 583
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-334",
+  "file": "0334-art-334.txt",
+  "heading": "Article 334",
+  "sha256": "c770e7e0e28c45a3bb7a926420d285aeb3103fb36220d8f34095e43a9264fc71",
+  "bytes": 366,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 366
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-335",
+  "file": "0335-art-335.txt",
+  "heading": "Article 335",
+  "sha256": "dea79de8b51e6dba6f79be8bd41b3afc23d342ee50b6410ad8330207ce962f2f",
+  "bytes": 459,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 459
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-336",
+  "file": "0336-art-336.txt",
+  "heading": "Article 336",
+  "sha256": "e8bf5b6724c003c1e77871bb77faec2d882564ee522d6687880a5789eb12faa1",
+  "bytes": 233,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 233
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-337",
+  "file": "0337-art-337.txt",
+  "heading": "Article 337",
+  "sha256": "3a1df9f87b4ada064fa80a5da156ac99d1cceb07e7f7ce3fc30bb22a43405be1",
+  "bytes": 730,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 730
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-338",
+  "file": "0338-art-338.txt",
+  "heading": "Article 338",
+  "sha256": "288ae1f382078afa825bb3ac0b679473856a214bd37caea853d6475923847458",
+  "bytes": 210,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 210
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-339",
+  "file": "0339-art-339.txt",
+  "heading": "Article 339",
+  "sha256": "86f1f4e70c4938668ffd031d96b9740abe44dd9623c0956d78ee5e15af53a18e",
+  "bytes": 263,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 263
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-340",
+  "file": "0340-art-340.txt",
+  "heading": "Article 340",
+  "sha256": "37672d3e127aa68bc58d538985587cc3c7178d6450f92bfec4615f23dd6ae955",
+  "bytes": 403,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 403
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-341",
+  "file": "0341-art-341.txt",
+  "heading": "Article 341",
+  "sha256": "2ff5b10b43264a7ce9e730e75206a936f4f63cc1f1b4a962ae73e2380da461a2",
+  "bytes": 307,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 307
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-342",
+  "file": "0342-art-342.txt",
+  "heading": "Article 342",
+  "sha256": "3236d9dbdd41da0e9fc584a880b48ac9ad069aced636835567ad47bb7fd0d890",
+  "bytes": 240,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 240
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-343",
+  "file": "0343-art-343.txt",
+  "heading": "Article 343",
+  "sha256": "bff1aea13bae8d1cf9bb967cdb96e1d3b64d2eafd97aac6ae1cd657814829fba",
+  "bytes": 247,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 247
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-344",
+  "file": "0344-art-344.txt",
+  "heading": "Article 344",
+  "sha256": "7c7e4baf9c553a393a6717338275a3eec6bf81342c7fe322a7811ed8801a3cb6",
+  "bytes": 1087,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1087
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-345",
+  "file": "0345-art-345.txt",
+  "heading": "Article 345",
+  "sha256": "782e7009df34db9e20fde2693f24451be22e1379b624bfbc9f7665725f87349e",
+  "bytes": 525,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 525
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-346",
+  "file": "0346-art-346.txt",
+  "heading": "Article 346",
+  "sha256": "1c01e27bc0d88543a480358754c19fcca5c7f6753a827ee9d6e94bfd371b0551",
+  "bytes": 846,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 846
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-347",
+  "file": "0347-art-347.txt",
+  "heading": "Article 347",
+  "sha256": "eb8a2ca09bb4c47ed5f80b55026085d1a4f804f23ba962e5fa73727e2410d753",
+  "bytes": 744,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 744
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-348",
+  "file": "0348-art-348.txt",
+  "heading": "Article 348",
+  "sha256": "fd5f8a65339eea140fc1a1139a9319c8865367577db8bfa147634f77d90ef0e3",
+  "bytes": 324,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 324
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-349",
+  "file": "0349-art-349.txt",
+  "heading": "Article 349",
+  "sha256": "18bec93059241ce27cda5dc4ad3daca9daf602553a2e5aea85fe1237da647949",
+  "bytes": 311,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 311
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-350",
+  "file": "0350-art-350.txt",
+  "heading": "Article 350",
+  "sha256": "6335f455c3d43a08992698941c44a8fb4a7284119222f92535ce5f7bfc96f244",
+  "bytes": 612,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 612
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-351",
+  "file": "0351-art-351.txt",
+  "heading": "Article 351",
+  "sha256": "72c8089213396d11de0f4f8065244275db286385b78052857e81f1de64371d16",
+  "bytes": 530,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 530
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-352",
+  "file": "0352-art-352.txt",
+  "heading": "Article 352",
+  "sha256": "619ba3eff9872acac141531d5a05df87a6557d652b01637b3d33e6ec95c24027",
+  "bytes": 272,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 272
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-353",
+  "file": "0353-art-353.txt",
+  "heading": "Article 353",
+  "sha256": "06c1817a814abb568bc52592ecc9f33427e5cb6ac58319f55641b1f60cf15ea9",
+  "bytes": 322,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 322
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-354",
+  "file": "0354-art-354.txt",
+  "heading": "Article 354",
+  "sha256": "b0712411ce17b2b2e89f7f2435fc6e4b2c96439d620804680591f7da584de160",
+  "bytes": 661,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 661
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-355",
+  "file": "0355-art-355.txt",
+  "heading": "Article 355",
+  "sha256": "8f07edab18d5efcbf5421e6cc97c2b7446e759ce58173b1a7e8e92d285de37a7",
+  "bytes": 435,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 435
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-356",
+  "file": "0356-art-356.txt",
+  "heading": "Article 356",
+  "sha256": "76b8ce68e85206d35d4e8fdcae36d6cd4e94b8a14083106bbc2fe60179a13ef5",
+  "bytes": 448,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 448
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-357",
+  "file": "0357-art-357.txt",
+  "heading": "Article 357",
+  "sha256": "d09e29a82030e42b3d475ca974bb5dcb5706129e0ac5894ffe55b76b898ba11f",
+  "bytes": 591,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 591
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-358",
+  "file": "0358-art-358.txt",
+  "heading": "Article 358",
+  "sha256": "687b3272a98dc7b22b214faa8facb1ef7973a40c64b7772fa2dd86c6f8d44ad9",
+  "bytes": 264,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 264
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-359",
+  "file": "0359-art-359.txt",
+  "heading": "Article 359",
+  "sha256": "75d4177670a2889b4d708eae6e75a1f28bab60a7fa2d8a413207b54ff99207cb",
+  "bytes": 481,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 481
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-360",
+  "file": "0360-art-360.txt",
+  "heading": "Article 360",
+  "sha256": "e4c919ca6a737513712ef3139ee7e170c196795c9293e3a7db2a3ab35f785479",
+  "bytes": 990,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 990
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-361",
+  "file": "0361-art-361.txt",
+  "heading": "Article 361",
+  "sha256": "5a122c08147d3dd1b47b699b702d95394f84ec9a7b1b700ec5be709692ccaff7",
+  "bytes": 652,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 652
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-362",
+  "file": "0362-art-362.txt",
+  "heading": "Article 362",
+  "sha256": "8d5a47976596127522adca6efabe5b9d8d17b7de8477bd08ec53124ddfa252ca",
+  "bytes": 263,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 263
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-363",
+  "file": "0363-art-363.txt",
+  "heading": "Article 363",
+  "sha256": "9f75e4b191b389a593a2cee36fa9027e3439b582d7ff981454077e2b0dac8995",
+  "bytes": 217,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 217
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-364",
+  "file": "0364-art-364.txt",
+  "heading": "Article 364",
+  "sha256": "ee927966f099511df9de747a24a106b73e38b6142b7d37cc90abb208e7e4a1a6",
+  "bytes": 216,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 216
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-365",
+  "file": "0365-art-365.txt",
+  "heading": "Article 365",
+  "sha256": "f4594f3cbb982056e88b68298217f25eec6ae7bb6ae5b1dcbff5c8912ee96b9a",
+  "bytes": 2516,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 2516
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-366",
+  "file": "0366-art-366.txt",
+  "heading": "Article 366",
+  "sha256": "a2993740ef715982bffa70dfafaa9f1cf9da6932dec271466bba722b58dca6f8",
+  "bytes": 315,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 315
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ },
+ {
+  "law": "act3815",
+  "unit_key": "art-367",
+  "file": "0367-art-367.txt",
+  "heading": "Article 367",
+  "sha256": "4a1e3c3f2401789f096745e45c311d2fa3c7f67158c94f2c1dfa170f20c9507d",
+  "bytes": 1009,
+  "paragraphs": [
+   {
+    "start": 0,
+    "end": 1009
+   }
+  ],
+  "source": "lexifina-pin finding aid; official re-fingerprint in data/fingerprint.json"
+ }
+]
