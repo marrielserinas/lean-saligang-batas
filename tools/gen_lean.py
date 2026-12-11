@@ -50,59 +50,69 @@ def dup_list(keys):
         seen.add(k)
     return dups
 
-def render_law(law_id: str, mod: str) -> str:
+CHUNK = 400  # provisions per generated file (CI-parallel chunking, CoyStan pattern)
+
+def render_law_files(law_id: str, mod: str) -> dict:
+    """One file per law if <=CHUNK provisions, else chunked <Mod>_1.._n files
+    (same namespace; keys theorems live in chunk 1)."""
     secs = json.loads((DATA / "laws" / law_id / "sections.json").read_text(encoding="utf-8"))
-    lines = [HEADER,
-             "-- Identity tiers: bytes<=4096 full bytes=by decide; larger: len+code identity (tier2).",
-             "import LeanSaligangBatas.Kernel.Scan",
-             "set_option maxRecDepth 100000",
-             "set_option maxHeartbeats 1600000",
-             "",
-             f"namespace SuriBatas.Generated.Laws.{mod}",
-             "",
-             "open SuriBatas.Kernel",
-             ""]
-    keys = []
-    tier2 = tier3 = 0
-    for s in secs:
-        bs = (DATA / "laws" / law_id / s["file"]).read_bytes()
-        name = ident(law_id, s["unit_key"])
-        if len(bs) > 32768:
-            # tier3: giant provision — emitting the code literal OOMs the kernel
-            # (recorded 2026-12-11). Identity is len-only here; full bytes live
-            # in data/laws (sha256 in sections.json). NOT a proved text identity.
-            tier3 += 1
-            import hashlib as _h
-            lines.append(f"-- tier3 ({len(bs)}B): sha256={_h.sha256(bs).hexdigest()} len-only identity")
-            lines.append(f"def {name} : Text := \u27e8{len(bs)}, 0\u27e9")
-            lines.append(f"theorem {name}_id : {name}.len = {len(bs)} := rfl")
-        else:
-            code_hex = format(enc_code(bs), "x")
-            lines.append(f"def {name} : Text := \u27e8{len(bs)}, 0x{code_hex}\u27e9")
-            if len(bs) <= 4096:
-                lines.append(f"theorem {name}_id : {name}.bytes = {list(bs)} := by decide")
-            else:
-                tier2 += 1
+    chunks = [secs[i:i + CHUNK] for i in range(0, len(secs), CHUNK)] or [[]]
+    files = {}
+    all_keys = []
+    for ci, chunk in enumerate(chunks, 1):
+        lines = [HEADER,
+                 "-- Identity tiers: bytes<=4096 full bytes=by decide; larger: len+code identity (tier2).",
+                 "import LeanSaligangBatas.Kernel.Scan",
+                 "set_option maxRecDepth 100000",
+                 "set_option maxHeartbeats 1600000",
+                 "",
+                 f"namespace SuriBatas.Generated.Laws.{mod}",
+                 "",
+                 "open SuriBatas.Kernel",
+                 ""]
+        tier2 = tier3 = 0
+        for s in chunk:
+            bs = (DATA / "laws" / law_id / s["file"]).read_bytes()
+            name = ident(law_id, s["unit_key"])
+            if len(bs) > 32768:
+                # tier3: giant provision — emitting the code literal OOMs the kernel
+                # (recorded 2026-12-11). Identity is len-only here; full bytes live
+                # in data/laws (sha256 in sections.json). NOT a proved text identity.
+                tier3 += 1
+                import hashlib as _h
+                lines.append(f"-- tier3 ({len(bs)}B): sha256={_h.sha256(bs).hexdigest()} len-only identity")
+                lines.append(f"def {name} : Text := \u27e8{len(bs)}, 0\u27e9")
                 lines.append(f"theorem {name}_id : {name}.len = {len(bs)} := rfl")
-                lines.append(f"theorem {name}_code : {name}.code = 0x{code_hex} := rfl")
-        keys.append(unit_number(s["unit_key"]))
-    if tier2 or tier3:
-        print(f"{law_id}: {tier2} tier2 (>{4096}B), {tier3} tier3 (>32768B) provisions")
-    lines.append("")
-    if law_id == "const1987":
-        keys = list(range(len(secs)))  # document order = sections.json order (art shapes vary)
-    else:
-        keys = sorted(keys)  # rules bundles sort into place; document order = sorted keys here
-    lines.append(f"def keys : List Nat := {keys}")
-    lines.append(f"theorem keys_length : keys.length = {len(keys)} := by decide")
-    if len(keys) <= 800:
-        lines.append(f"theorem dup_keys : Scan.dupScan keys = {dup_list(keys)} := by decide")
-    else:
-        lines.append(f"-- dupScan theorem omitted for {len(keys)} keys (kernel OOM/heartbeats, recorded); adjacent check below + python dup list {dup_list(keys)}")
-    lines.append(f"theorem adjacent_keys : Scan.adjacentIncreasing keys = true := by decide")
-    lines.append("")
-    lines.append(f"end SuriBatas.Generated.Laws.{mod}")
-    return "\n".join(lines) + "\n"
+            else:
+                code_hex = format(enc_code(bs), "x")
+                lines.append(f"def {name} : Text := \u27e8{len(bs)}, 0x{code_hex}\u27e9")
+                if len(bs) <= 4096:
+                    lines.append(f"theorem {name}_id : {name}.bytes = {list(bs)} := by decide")
+                else:
+                    tier2 += 1
+                    lines.append(f"theorem {name}_id : {name}.len = {len(bs)} := rfl")
+                    lines.append(f"theorem {name}_code : {name}.code = 0x{code_hex} := rfl")
+            all_keys.append(unit_number(s["unit_key"]))
+        if tier2 or tier3:
+            print(f"{law_id}: {tier2} tier2 (>{4096}B), {tier3} tier3 (>32768B) provisions")
+        lines.append("")
+        fname = f"Laws/{mod}.lean" if len(chunks) == 1 else f"Laws/{mod}_{ci}.lean"
+        if ci == 1:
+            if law_id == "const1987":
+                keys = list(range(len(secs)))
+            else:
+                keys = sorted(unit_number(s["unit_key"]) for s in secs)
+            lines.append(f"def keys : List Nat := {keys}")
+            lines.append(f"theorem keys_length : keys.length = {len(keys)} := by decide")
+            if len(keys) <= 800:
+                lines.append(f"theorem dup_keys : Scan.dupScan keys = {dup_list(keys)} := by decide")
+            else:
+                lines.append(f"-- dupScan theorem omitted for {len(keys)} keys (kernel OOM/heartbeats, recorded); adjacent check below + python dup list {dup_list(keys)}")
+            lines.append(f"theorem adjacent_keys : Scan.adjacentIncreasing keys = true := by decide")
+            lines.append("")
+        lines.append(f"end SuriBatas.Generated.Laws.{mod}")
+        files[fname] = "\n".join(lines) + "\n"
+    return files
 
 def render() -> dict:
     files = {}
@@ -112,15 +122,16 @@ def render() -> dict:
     charter = [HEADER, "import LeanSaligangBatas.Kernel.Scan", "set_option maxRecDepth 100000",
                "set_option maxHeartbeats 1600000", "", "namespace SuriBatas.Charter", ""]
     for law_id, mod, _ in LAWS:
-        files[f"Laws/{mod}.lean"] = render_law(law_id, mod)
+        files.update(render_law_files(law_id, mod))
         secs = json.loads((DATA / "laws" / law_id / "sections.json").read_text(encoding="utf-8"))
         keys = [unit_number(s["unit_key"]) for s in secs]
         total += len(secs)
         inv_lines.append(f"def count_{law_id} : Nat := {len(secs)}")
         inv_lines.append(f"theorem count_{law_id}_eq : count_{law_id} = {len(secs)} := rfl")
-        charter.append(f"def keys_{law_id} : List Nat := {list(range(len(secs))) if law_id == 'const1987' else sorted(keys)}")
-        if len(keys) <= 800:
-            charter.append(f"theorem dup_{law_id} : SuriBatas.Kernel.Scan.dupScan keys_{law_id} = {dup_list(keys)} := by decide")
+        ckeys = list(range(len(secs))) if law_id == 'const1987' else sorted(keys)
+        charter.append(f"def keys_{law_id} : List Nat := {ckeys}")
+        if len(ckeys) <= 800:
+            charter.append(f"theorem dup_{law_id} : SuriBatas.Kernel.Scan.dupScan keys_{law_id} = {dup_list(ckeys)} := by decide")
         else:
             charter.append(f"-- dup_{law_id} omitted ({len(keys)} keys, kernel limits recorded); seq check below")
         charter.append(f"theorem seq_{law_id} : SuriBatas.Kernel.Scan.adjacentIncreasing keys_{law_id} = true := by decide")

@@ -8,13 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NS = {  # file -> namespace prefix for theorem names
-    "Generated/Laws/Ra386.lean": "SuriBatas.Generated.Laws.Ra386",
     "Generated/Laws/Pd442.lean": "SuriBatas.Generated.Laws.Pd442",
     "Generated/Laws/Act3815.lean": "SuriBatas.Generated.Laws.Act3815",
-    "Generated/Laws/Ra7160.lean": "SuriBatas.Generated.Laws.Ra7160",
     "Generated/Laws/Eo292.lean": "SuriBatas.Generated.Laws.Eo292",
     "Generated/Laws/Eo209.lean": "SuriBatas.Generated.Laws.Eo209",
-    "Generated/Laws/Rules.lean": "SuriBatas.Generated.Laws.Rules",
+    "Generated/Laws/Const1987.lean": "SuriBatas.Generated.Laws.Const1987",
     "Generated/Inventory.lean": "SuriBatas.Generated.Inventory",
     "Generated/Replay.lean": "SuriBatas.Generated.Replay",
     "Charter/Structure.lean": "SuriBatas.Charter",
@@ -27,6 +25,9 @@ NS = {  # file -> namespace prefix for theorem names
 REFS_NS = {f"Generated/Refs/{m}.lean": f"SuriBatas.Generated.Refs.{m}"
            for m in ["Ra386", "Pd442", "Act3815", "Ra7160", "Eo292", "Eo209", "Rules"]}
 NS.update(REFS_NS)
+for _mod, _n in [("Ra386", 6), ("Rules", 4), ("Ra7160", 2)]:
+    for _i in range(1, _n + 1):
+        NS[f"Generated/Laws/{_mod}_{_i}.lean"] = f"SuriBatas.Generated.Laws.{_mod}"
 
 def main() -> int:
     names = []

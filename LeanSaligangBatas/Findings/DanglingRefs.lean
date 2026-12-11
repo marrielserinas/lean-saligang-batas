@@ -1,4 +1,4 @@
-import Generated.Laws.Ra386
+import Generated.Laws.Ra386_1
 import Generated.Laws.Pd442
 import Generated.Laws.Rules
 import LeanSaligangBatas.Kernel.Text

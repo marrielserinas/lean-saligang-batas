@@ -22,7 +22,7 @@ def laws_BP : Nat := 865
 theorem laws_BP_eq : laws_BP = 865 := rfl
 def laws_other : Nat := 2
 theorem laws_other_eq : laws_other = 2 := rfl
-def totalProvisions : Nat := 141993
-theorem totalProvisions_eq : totalProvisions = 141993 := rfl
+def totalProvisions : Nat := 142300
+theorem totalProvisions_eq : totalProvisions = 142300 := rfl
 
 end SuriBatas.Generated.Census

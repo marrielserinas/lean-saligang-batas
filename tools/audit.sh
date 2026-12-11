@@ -19,8 +19,12 @@ for t in LeanSaligangBatas.Kernel.Text LeanSaligangBatas.Kernel.Provenance \
          LeanSaligangBatas.Kernel.Search LeanSaligangBatas.Kernel.Examples \
          LeanSaligangBatas.Model.Effectivity LeanSaligangBatas.Lang.Bill \
          Generated.Laws.Eo209 Generated.Laws.Pd442 Generated.Laws.Act3815 \
-         Generated.Laws.Eo292 Generated.Laws.Ra7160 Generated.Laws.Rules \
-         Generated.Laws.Ra386 Generated.Laws.Const1987 Generated.Inventory \
+         Generated.Laws.Eo292 Generated.Laws.Ra7160_1 Generated.Laws.Ra7160_2 \
+         Generated.Laws.Rules_1 Generated.Laws.Rules_2 Generated.Laws.Rules_3 \
+         Generated.Laws.Rules_4 \
+         Generated.Laws.Ra386_1 Generated.Laws.Ra386_2 Generated.Laws.Ra386_3 \
+         Generated.Laws.Ra386_4 Generated.Laws.Ra386_5 Generated.Laws.Ra386_6 \
+         Generated.Laws.Const1987 Generated.Inventory \
          Generated.Census Charter.Structure \
          Generated.Replay \
          Generated.Refs.Eo292 Generated.Refs.Eo209 Generated.Refs.Pd442 \
