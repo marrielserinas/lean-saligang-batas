@@ -1,0 +1,58 @@
+{
+ "law": "irr-ra11962",
+ "pdf_url": "https://www.officialgazette.gov.ph/downloads/2024/03mar/20240312-IRR-RA-11962-FRM.pdf",
+ "pdf_sha256": "24b94d8654302918afb4f02e411c00dc2dd5e1810152c10b39b29195dd7e952d",
+ "text_sha256": "263eee71eff7130fe52174766733f17188711e2804c1b504620ad6da96e13fcb",
+ "chars": 17032,
+ "pages": 11,
+ "sections": [
+  {
+   "unit_key": "sec-001",
+   "file": "sec-001.txt"
+  },
+  {
+   "unit_key": "sec-002",
+   "file": "sec-002.txt"
+  },
+  {
+   "unit_key": "sec-003",
+   "file": "sec-003.txt"
+  },
+  {
+   "unit_key": "sec-004",
+   "file": "sec-004.txt"
+  },
+  {
+   "unit_key": "sec-005",
+   "file": "sec-005.txt"
+  },
+  {
+   "unit_key": "sec-006",
+   "file": "sec-006.txt"
+  },
+  {
+   "unit_key": "sec-007",
+   "file": "sec-007.txt"
+  },
+  {
+   "unit_key": "sec-027",
+   "file": "sec-027.txt"
+  },
+  {
+   "unit_key": "sec-028",
+   "file": "sec-028.txt"
+  },
+  {
+   "unit_key": "sec-029",
+   "file": "sec-029.txt"
+  },
+  {
+   "unit_key": "sec-030",
+   "file": "sec-030.txt"
+  },
+  {
+   "unit_key": "sec-031",
+   "file": "sec-031.txt"
+  }
+ ]
+}

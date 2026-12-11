@@ -1,0 +1,786 @@
+{
+ "law": "irr-ra11966",
+ "pdf_url": "https://www.officialgazette.gov.ph/downloads/2024/03mar/20240321-IRR-RA-11966-FRM.pdf",
+ "pdf_sha256": "e87c070b13d148ec7f8a0751cee3b9b5044c449a68b191a522616613df7a0b7b",
+ "text_sha256": "c15cd25f4949d8fdaa81dc430302cc665f449fa41b53f16c88eee2d10756c09c",
+ "chars": 353411,
+ "pages": 120,
+ "sections": [
+  {
+   "unit_key": "sec-001",
+   "file": "sec-001.txt"
+  },
+  {
+   "unit_key": "sec-002",
+   "file": "sec-002.txt"
+  },
+  {
+   "unit_key": "sec-003",
+   "file": "sec-003.txt"
+  },
+  {
+   "unit_key": "sec-004",
+   "file": "sec-004.txt"
+  },
+  {
+   "unit_key": "sec-005",
+   "file": "sec-005.txt"
+  },
+  {
+   "unit_key": "sec-006",
+   "file": "sec-006.txt"
+  },
+  {
+   "unit_key": "sec-007",
+   "file": "sec-007.txt"
+  },
+  {
+   "unit_key": "sec-008",
+   "file": "sec-008.txt"
+  },
+  {
+   "unit_key": "sec-009",
+   "file": "sec-009.txt"
+  },
+  {
+   "unit_key": "sec-010",
+   "file": "sec-010.txt"
+  },
+  {
+   "unit_key": "sec-011",
+   "file": "sec-011.txt"
+  },
+  {
+   "unit_key": "sec-012",
+   "file": "sec-012.txt"
+  },
+  {
+   "unit_key": "sec-013",
+   "file": "sec-013.txt"
+  },
+  {
+   "unit_key": "sec-014",
+   "file": "sec-014.txt"
+  },
+  {
+   "unit_key": "sec-015",
+   "file": "sec-015.txt"
+  },
+  {
+   "unit_key": "sec-016",
+   "file": "sec-016.txt"
+  },
+  {
+   "unit_key": "sec-017",
+   "file": "sec-017.txt"
+  },
+  {
+   "unit_key": "sec-018",
+   "file": "sec-018.txt"
+  },
+  {
+   "unit_key": "sec-019",
+   "file": "sec-019.txt"
+  },
+  {
+   "unit_key": "sec-020",
+   "file": "sec-020.txt"
+  },
+  {
+   "unit_key": "sec-021",
+   "file": "sec-021.txt"
+  },
+  {
+   "unit_key": "sec-022",
+   "file": "sec-022.txt"
+  },
+  {
+   "unit_key": "sec-023",
+   "file": "sec-023.txt"
+  },
+  {
+   "unit_key": "sec-024",
+   "file": "sec-024.txt"
+  },
+  {
+   "unit_key": "sec-025",
+   "file": "sec-025.txt"
+  },
+  {
+   "unit_key": "sec-026",
+   "file": "sec-026.txt"
+  },
+  {
+   "unit_key": "sec-027",
+   "file": "sec-027.txt"
+  },
+  {
+   "unit_key": "sec-028",
+   "file": "sec-028.txt"
+  },
+  {
+   "unit_key": "sec-029",
+   "file": "sec-029.txt"
+  },
+  {
+   "unit_key": "sec-030",
+   "file": "sec-030.txt"
+  },
+  {
+   "unit_key": "sec-031",
+   "file": "sec-031.txt"
+  },
+  {
+   "unit_key": "sec-032",
+   "file": "sec-032.txt"
+  },
+  {
+   "unit_key": "sec-033",
+   "file": "sec-033.txt"
+  },
+  {
+   "unit_key": "sec-034",
+   "file": "sec-034.txt"
+  },
+  {
+   "unit_key": "sec-035",
+   "file": "sec-035.txt"
+  },
+  {
+   "unit_key": "sec-036",
+   "file": "sec-036.txt"
+  },
+  {
+   "unit_key": "sec-037",
+   "file": "sec-037.txt"
+  },
+  {
+   "unit_key": "sec-038",
+   "file": "sec-038.txt"
+  },
+  {
+   "unit_key": "sec-039",
+   "file": "sec-039.txt"
+  },
+  {
+   "unit_key": "sec-040",
+   "file": "sec-040.txt"
+  },
+  {
+   "unit_key": "sec-041",
+   "file": "sec-041.txt"
+  },
+  {
+   "unit_key": "sec-042",
+   "file": "sec-042.txt"
+  },
+  {
+   "unit_key": "sec-043",
+   "file": "sec-043.txt"
+  },
+  {
+   "unit_key": "sec-044",
+   "file": "sec-044.txt"
+  },
+  {
+   "unit_key": "sec-045",
+   "file": "sec-045.txt"
+  },
+  {
+   "unit_key": "sec-046",
+   "file": "sec-046.txt"
+  },
+  {
+   "unit_key": "sec-047",
+   "file": "sec-047.txt"
+  },
+  {
+   "unit_key": "sec-048",
+   "file": "sec-048.txt"
+  },
+  {
+   "unit_key": "sec-049",
+   "file": "sec-049.txt"
+  },
+  {
+   "unit_key": "sec-050",
+   "file": "sec-050.txt"
+  },
+  {
+   "unit_key": "sec-051",
+   "file": "sec-051.txt"
+  },
+  {
+   "unit_key": "sec-052",
+   "file": "sec-052.txt"
+  },
+  {
+   "unit_key": "sec-053",
+   "file": "sec-053.txt"
+  },
+  {
+   "unit_key": "sec-054",
+   "file": "sec-054.txt"
+  },
+  {
+   "unit_key": "sec-055",
+   "file": "sec-055.txt"
+  },
+  {
+   "unit_key": "sec-056",
+   "file": "sec-056.txt"
+  },
+  {
+   "unit_key": "sec-057",
+   "file": "sec-057.txt"
+  },
+  {
+   "unit_key": "sec-058",
+   "file": "sec-058.txt"
+  },
+  {
+   "unit_key": "sec-059",
+   "file": "sec-059.txt"
+  },
+  {
+   "unit_key": "sec-060",
+   "file": "sec-060.txt"
+  },
+  {
+   "unit_key": "sec-061",
+   "file": "sec-061.txt"
+  },
+  {
+   "unit_key": "sec-062",
+   "file": "sec-062.txt"
+  },
+  {
+   "unit_key": "sec-063",
+   "file": "sec-063.txt"
+  },
+  {
+   "unit_key": "sec-064",
+   "file": "sec-064.txt"
+  },
+  {
+   "unit_key": "sec-065",
+   "file": "sec-065.txt"
+  },
+  {
+   "unit_key": "sec-066",
+   "file": "sec-066.txt"
+  },
+  {
+   "unit_key": "sec-067",
+   "file": "sec-067.txt"
+  },
+  {
+   "unit_key": "sec-068",
+   "file": "sec-068.txt"
+  },
+  {
+   "unit_key": "sec-069",
+   "file": "sec-069.txt"
+  },
+  {
+   "unit_key": "sec-070",
+   "file": "sec-070.txt"
+  },
+  {
+   "unit_key": "sec-071",
+   "file": "sec-071.txt"
+  },
+  {
+   "unit_key": "sec-072",
+   "file": "sec-072.txt"
+  },
+  {
+   "unit_key": "sec-073",
+   "file": "sec-073.txt"
+  },
+  {
+   "unit_key": "sec-074",
+   "file": "sec-074.txt"
+  },
+  {
+   "unit_key": "sec-075",
+   "file": "sec-075.txt"
+  },
+  {
+   "unit_key": "sec-076",
+   "file": "sec-076.txt"
+  },
+  {
+   "unit_key": "sec-077",
+   "file": "sec-077.txt"
+  },
+  {
+   "unit_key": "sec-078",
+   "file": "sec-078.txt"
+  },
+  {
+   "unit_key": "sec-079",
+   "file": "sec-079.txt"
+  },
+  {
+   "unit_key": "sec-080",
+   "file": "sec-080.txt"
+  },
+  {
+   "unit_key": "sec-081",
+   "file": "sec-081.txt"
+  },
+  {
+   "unit_key": "sec-082",
+   "file": "sec-082.txt"
+  },
+  {
+   "unit_key": "sec-083",
+   "file": "sec-083.txt"
+  },
+  {
+   "unit_key": "sec-084",
+   "file": "sec-084.txt"
+  },
+  {
+   "unit_key": "sec-085",
+   "file": "sec-085.txt"
+  },
+  {
+   "unit_key": "sec-086",
+   "file": "sec-086.txt"
+  },
+  {
+   "unit_key": "sec-087",
+   "file": "sec-087.txt"
+  },
+  {
+   "unit_key": "sec-088",
+   "file": "sec-088.txt"
+  },
+  {
+   "unit_key": "sec-089",
+   "file": "sec-089.txt"
+  },
+  {
+   "unit_key": "sec-090",
+   "file": "sec-090.txt"
+  },
+  {
+   "unit_key": "sec-091",
+   "file": "sec-091.txt"
+  },
+  {
+   "unit_key": "sec-092",
+   "file": "sec-092.txt"
+  },
+  {
+   "unit_key": "sec-093",
+   "file": "sec-093.txt"
+  },
+  {
+   "unit_key": "sec-094",
+   "file": "sec-094.txt"
+  },
+  {
+   "unit_key": "sec-095",
+   "file": "sec-095.txt"
+  },
+  {
+   "unit_key": "sec-096",
+   "file": "sec-096.txt"
+  },
+  {
+   "unit_key": "sec-097",
+   "file": "sec-097.txt"
+  },
+  {
+   "unit_key": "sec-098",
+   "file": "sec-098.txt"
+  },
+  {
+   "unit_key": "sec-099",
+   "file": "sec-099.txt"
+  },
+  {
+   "unit_key": "sec-100",
+   "file": "sec-100.txt"
+  },
+  {
+   "unit_key": "sec-101",
+   "file": "sec-101.txt"
+  },
+  {
+   "unit_key": "sec-102",
+   "file": "sec-102.txt"
+  },
+  {
+   "unit_key": "sec-103",
+   "file": "sec-103.txt"
+  },
+  {
+   "unit_key": "sec-104",
+   "file": "sec-104.txt"
+  },
+  {
+   "unit_key": "sec-105",
+   "file": "sec-105.txt"
+  },
+  {
+   "unit_key": "sec-106",
+   "file": "sec-106.txt"
+  },
+  {
+   "unit_key": "sec-107",
+   "file": "sec-107.txt"
+  },
+  {
+   "unit_key": "sec-108",
+   "file": "sec-108.txt"
+  },
+  {
+   "unit_key": "sec-109",
+   "file": "sec-109.txt"
+  },
+  {
+   "unit_key": "sec-110",
+   "file": "sec-110.txt"
+  },
+  {
+   "unit_key": "sec-111",
+   "file": "sec-111.txt"
+  },
+  {
+   "unit_key": "sec-112",
+   "file": "sec-112.txt"
+  },
+  {
+   "unit_key": "sec-113",
+   "file": "sec-113.txt"
+  },
+  {
+   "unit_key": "sec-114",
+   "file": "sec-114.txt"
+  },
+  {
+   "unit_key": "sec-115",
+   "file": "sec-115.txt"
+  },
+  {
+   "unit_key": "sec-116",
+   "file": "sec-116.txt"
+  },
+  {
+   "unit_key": "sec-117",
+   "file": "sec-117.txt"
+  },
+  {
+   "unit_key": "sec-118",
+   "file": "sec-118.txt"
+  },
+  {
+   "unit_key": "sec-119",
+   "file": "sec-119.txt"
+  },
+  {
+   "unit_key": "sec-120",
+   "file": "sec-120.txt"
+  },
+  {
+   "unit_key": "sec-121",
+   "file": "sec-121.txt"
+  },
+  {
+   "unit_key": "sec-122",
+   "file": "sec-122.txt"
+  },
+  {
+   "unit_key": "sec-123",
+   "file": "sec-123.txt"
+  },
+  {
+   "unit_key": "sec-124",
+   "file": "sec-124.txt"
+  },
+  {
+   "unit_key": "sec-125",
+   "file": "sec-125.txt"
+  },
+  {
+   "unit_key": "sec-126",
+   "file": "sec-126.txt"
+  },
+  {
+   "unit_key": "sec-127",
+   "file": "sec-127.txt"
+  },
+  {
+   "unit_key": "sec-128",
+   "file": "sec-128.txt"
+  },
+  {
+   "unit_key": "sec-129",
+   "file": "sec-129.txt"
+  },
+  {
+   "unit_key": "sec-130",
+   "file": "sec-130.txt"
+  },
+  {
+   "unit_key": "sec-131",
+   "file": "sec-131.txt"
+  },
+  {
+   "unit_key": "sec-132",
+   "file": "sec-132.txt"
+  },
+  {
+   "unit_key": "sec-133",
+   "file": "sec-133.txt"
+  },
+  {
+   "unit_key": "sec-134",
+   "file": "sec-134.txt"
+  },
+  {
+   "unit_key": "sec-135",
+   "file": "sec-135.txt"
+  },
+  {
+   "unit_key": "sec-136",
+   "file": "sec-136.txt"
+  },
+  {
+   "unit_key": "sec-137",
+   "file": "sec-137.txt"
+  },
+  {
+   "unit_key": "sec-138",
+   "file": "sec-138.txt"
+  },
+  {
+   "unit_key": "sec-139",
+   "file": "sec-139.txt"
+  },
+  {
+   "unit_key": "sec-140",
+   "file": "sec-140.txt"
+  },
+  {
+   "unit_key": "sec-141",
+   "file": "sec-141.txt"
+  },
+  {
+   "unit_key": "sec-142",
+   "file": "sec-142.txt"
+  },
+  {
+   "unit_key": "sec-143",
+   "file": "sec-143.txt"
+  },
+  {
+   "unit_key": "sec-144",
+   "file": "sec-144.txt"
+  },
+  {
+   "unit_key": "sec-145",
+   "file": "sec-145.txt"
+  },
+  {
+   "unit_key": "sec-146",
+   "file": "sec-146.txt"
+  },
+  {
+   "unit_key": "sec-147",
+   "file": "sec-147.txt"
+  },
+  {
+   "unit_key": "sec-148",
+   "file": "sec-148.txt"
+  },
+  {
+   "unit_key": "sec-149",
+   "file": "sec-149.txt"
+  },
+  {
+   "unit_key": "sec-150",
+   "file": "sec-150.txt"
+  },
+  {
+   "unit_key": "sec-151",
+   "file": "sec-151.txt"
+  },
+  {
+   "unit_key": "sec-152",
+   "file": "sec-152.txt"
+  },
+  {
+   "unit_key": "sec-153",
+   "file": "sec-153.txt"
+  },
+  {
+   "unit_key": "sec-154",
+   "file": "sec-154.txt"
+  },
+  {
+   "unit_key": "sec-155",
+   "file": "sec-155.txt"
+  },
+  {
+   "unit_key": "sec-156",
+   "file": "sec-156.txt"
+  },
+  {
+   "unit_key": "sec-157",
+   "file": "sec-157.txt"
+  },
+  {
+   "unit_key": "sec-158",
+   "file": "sec-158.txt"
+  },
+  {
+   "unit_key": "sec-159",
+   "file": "sec-159.txt"
+  },
+  {
+   "unit_key": "sec-160",
+   "file": "sec-160.txt"
+  },
+  {
+   "unit_key": "sec-161",
+   "file": "sec-161.txt"
+  },
+  {
+   "unit_key": "sec-162",
+   "file": "sec-162.txt"
+  },
+  {
+   "unit_key": "sec-163",
+   "file": "sec-163.txt"
+  },
+  {
+   "unit_key": "sec-164",
+   "file": "sec-164.txt"
+  },
+  {
+   "unit_key": "sec-165",
+   "file": "sec-165.txt"
+  },
+  {
+   "unit_key": "sec-166",
+   "file": "sec-166.txt"
+  },
+  {
+   "unit_key": "sec-167",
+   "file": "sec-167.txt"
+  },
+  {
+   "unit_key": "sec-168",
+   "file": "sec-168.txt"
+  },
+  {
+   "unit_key": "sec-169",
+   "file": "sec-169.txt"
+  },
+  {
+   "unit_key": "sec-170",
+   "file": "sec-170.txt"
+  },
+  {
+   "unit_key": "sec-171",
+   "file": "sec-171.txt"
+  },
+  {
+   "unit_key": "sec-172",
+   "file": "sec-172.txt"
+  },
+  {
+   "unit_key": "sec-173",
+   "file": "sec-173.txt"
+  },
+  {
+   "unit_key": "sec-174",
+   "file": "sec-174.txt"
+  },
+  {
+   "unit_key": "sec-175",
+   "file": "sec-175.txt"
+  },
+  {
+   "unit_key": "sec-176",
+   "file": "sec-176.txt"
+  },
+  {
+   "unit_key": "sec-177",
+   "file": "sec-177.txt"
+  },
+  {
+   "unit_key": "sec-178",
+   "file": "sec-178.txt"
+  },
+  {
+   "unit_key": "sec-179",
+   "file": "sec-179.txt"
+  },
+  {
+   "unit_key": "sec-180",
+   "file": "sec-180.txt"
+  },
+  {
+   "unit_key": "sec-181",
+   "file": "sec-181.txt"
+  },
+  {
+   "unit_key": "sec-182",
+   "file": "sec-182.txt"
+  },
+  {
+   "unit_key": "sec-183",
+   "file": "sec-183.txt"
+  },
+  {
+   "unit_key": "sec-184",
+   "file": "sec-184.txt"
+  },
+  {
+   "unit_key": "sec-185",
+   "file": "sec-185.txt"
+  },
+  {
+   "unit_key": "sec-186",
+   "file": "sec-186.txt"
+  },
+  {
+   "unit_key": "sec-187",
+   "file": "sec-187.txt"
+  },
+  {
+   "unit_key": "sec-188",
+   "file": "sec-188.txt"
+  },
+  {
+   "unit_key": "sec-189",
+   "file": "sec-189.txt"
+  },
+  {
+   "unit_key": "sec-190",
+   "file": "sec-190.txt"
+  },
+  {
+   "unit_key": "sec-191",
+   "file": "sec-191.txt"
+  },
+  {
+   "unit_key": "sec-192",
+   "file": "sec-192.txt"
+  },
+  {
+   "unit_key": "sec-193",
+   "file": "sec-193.txt"
+  },
+  {
+   "unit_key": "sec-194",
+   "file": "sec-194.txt"
+  }
+ ]
+}

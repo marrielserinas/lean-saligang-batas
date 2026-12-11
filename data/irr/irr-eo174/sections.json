@@ -1,0 +1,26 @@
+{
+ "law": "irr-eo174",
+ "pdf_url": "https://www.officialgazette.gov.ph/downloads/2025/04apr/20240801-IRR-EO-174-FRM.pdf",
+ "pdf_sha256": "a47c98fab0bf11790e5f500ec6b7225de4c0827ae327a08710878c0248661807",
+ "text_sha256": "8e20e513836a185cfac4d122c6fbd89b4baff274ce68668b6b4bf72c72f910d1",
+ "chars": 2209,
+ "pages": 16,
+ "sections": [
+  {
+   "unit_key": "sec-001",
+   "file": "sec-001.txt"
+  },
+  {
+   "unit_key": "sec-002",
+   "file": "sec-002.txt"
+  },
+  {
+   "unit_key": "sec-003",
+   "file": "sec-003.txt"
+  },
+  {
+   "unit_key": "sec-004",
+   "file": "sec-004.txt"
+  }
+ ]
+}
