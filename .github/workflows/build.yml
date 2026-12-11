@@ -29,7 +29,6 @@ jobs:
           - LeanSaligangBatas.Kernel.Examples
           - LeanSaligangBatas.Model.Effectivity
           - LeanSaligangBatas.Lang.Bill
-          - Generated.Laws.Eo209
           - Generated.Laws.Pd442_1
           - Generated.Laws.Pd442_2
           - Generated.Laws.Act3815_1

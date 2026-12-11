@@ -1,6 +1,7 @@
 import Generated.Laws.Ra386_1
 import Generated.Laws.Pd442_2
 import Generated.Laws.Rules_1
+import Generated.Laws.Rules_5
 import LeanSaligangBatas.Kernel.Text
 
 /-!
